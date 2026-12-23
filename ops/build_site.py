@@ -68,6 +68,11 @@ def build_all() -> dict:
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SentinelLedger — AI Security, Consent & Compliance Telemetry</title>
+<meta name="description" content="Time-compounding AI security, crawler consent (robots.txt/llms.txt/tdmrep.json), exploit velocity (OSV/CISA KEV/EPSS), and US Federal Register AI compliance telemetry." />
+<meta property="og:title" content="SentinelLedger — AI Security, Consent &amp; Compliance Telemetry" />
+<meta property="og:description" content="Daily SHA-256 crawler consent archives, AI stack CVE/KEV/EPSS velocity radar, and US federal AI &amp; export-control filings." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://shuteng8787-sudo.github.io/sentinelledger/" />
 <style>
   :root {{ color-scheme: dark; --bg:#0b1018; --card:#121926; --line:#233047; --text:#e6edf7; --muted:#8fa3bf; --accent:#4da3ff; --ok:#34d399; --warn:#fbbf24; --danger:#f87171; }}
   * {{ box-sizing: border-box; }}
@@ -125,6 +130,56 @@ def build_all() -> dict:
 """
     (DIST_DIR / "index.html").write_text(html, encoding="utf-8")
     (DIST_DIR / ".nojekyll").write_text("", encoding="utf-8")
+
+    # SEO & GEO (AI-search discoverability) bundle
+    base_url = "https://shuteng8787-sudo.github.io/sentinelledger"
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    (DIST_DIR / "robots.txt").write_text(
+        "User-agent: *\nAllow: /\n\n"
+        "User-agent: OAI-SearchBot\nAllow: /\n\n"
+        "User-agent: PerplexityBot\nAllow: /\n\n"
+        "User-agent: ClaudeBot\nAllow: /\n\n"
+        "User-agent: GPTBot\nAllow: /\n\n"
+        f"Sitemap: {base_url}/sitemap.xml\n",
+        encoding="utf-8",
+    )
+    (DIST_DIR / "llms.txt").write_text(
+        "# SentinelLedger\n\n"
+        "> Time-compounding telemetry for AI crawler consent, AI stack exploit velocity, and US AI & export-control regulations.\n\n"
+        "## Live Pages & Data\n"
+        f"- [D1 CrawlLedger]({base_url}/d1/): {d1_sum.get('domains_scanned', 0)} domains (`{base_url}/d1/data/crawl_latest.json`)\n"
+        f"- [D2 ExploitPulse]({base_url}/d2/): {d2_sum.get('packages_monitored', 0)} AI stack packages / {d2_sum.get('unique_cves', 0)} CVEs (`{base_url}/d2/data/exploits_latest.json`)\n"
+        f"- [D3 RegDiff]({base_url}/d3/): {d3_sum.get('documents_tracked', 0)} US Federal Register docs (`{base_url}/d3/data/reg_latest.json`)\n\n"
+        "## Edge API\n"
+        "- Base URL: `https://sentinelledger-api.veritylab.workers.dev`\n"
+        "- Routes: `/v1/health`, `/v1/d1/crawl`, `/v1/d2/exploits`, `/v1/d3/regs`\n\n"
+        "## Attributions\n"
+        "- CISA KEV (CC0 1.0 Public Domain; no endorsement implied), OSV.dev / GHSA (CC BY 4.0), FIRST EPSS (targeted API lookups), US Federal Register API v1 (Public Domain).\n",
+        encoding="utf-8",
+    )
+    urls = ["/", "/d1/", "/d2/", "/d3/"]
+    sm_items = "\n".join(f"  <url><loc>{base_url}{u}</loc><lastmod>{today}</lastmod></url>" for u in urls)
+    (DIST_DIR / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        f"{sm_items}\n</urlset>\n",
+        encoding="utf-8",
+    )
+    pub_date = datetime.now(timezone.utc).strftime("%a, %d %b %Y %H:%M:%S +0000")
+    (DIST_DIR / "feed.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0"><channel>'
+        "<title>SentinelLedger Telemetry Feed</title>"
+        f"<link>{base_url}/</link>"
+        "<description>Daily AI crawler consent archives, AI stack exploit velocity, and US AI compliance filings.</description>"
+        f"<lastBuildDate>{pub_date}</lastBuildDate>"
+        "<item>"
+        f"<title>Snapshot {today}: {d1_sum.get('domains_scanned', 0)} domains, {d2_sum.get('unique_cves', 0)} CVEs, {d3_sum.get('documents_tracked', 0)} US filings</title>"
+        f"<link>{base_url}/</link><guid>{base_url}/#{today}</guid><pubDate>{pub_date}</pubDate>"
+        f"<description>llms.txt: {d1_sum.get('llms_txt_count', 0)}, KEV hits: {d2_sum.get('kev_hits', 0)}, Diffs: {d1_sum.get('diffs_today', 0)}</description>"
+        "</item></channel></rss>\n",
+        encoding="utf-8",
+    )
     return {"ok": True, "dist_dir": str(DIST_DIR), "built_at": built_at, "tracks": tracks}
 
 

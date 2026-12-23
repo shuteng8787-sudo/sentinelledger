@@ -1,0 +1,15 @@
+# SentinelLedger
+
+> Time-compounding telemetry for AI crawler consent, AI stack exploit velocity, and US AI & export-control regulations.
+
+## Live Pages & Data
+- [D1 CrawlLedger](https://shuteng8787-sudo.github.io/sentinelledger/d1/): 45 domains (`https://shuteng8787-sudo.github.io/sentinelledger/d1/data/crawl_latest.json`)
+- [D2 ExploitPulse](https://shuteng8787-sudo.github.io/sentinelledger/d2/): 30 AI stack packages / 115 CVEs (`https://shuteng8787-sudo.github.io/sentinelledger/d2/data/exploits_latest.json`)
+- [D3 RegDiff](https://shuteng8787-sudo.github.io/sentinelledger/d3/): 100 US Federal Register docs (`https://shuteng8787-sudo.github.io/sentinelledger/d3/data/reg_latest.json`)
+
+## Edge API
+- Base URL: `https://sentinelledger-api.veritylab.workers.dev`
+- Routes: `/v1/health`, `/v1/d1/crawl`, `/v1/d2/exploits`, `/v1/d3/regs`
+
+## Attributions
+- CISA KEV (CC0 1.0 Public Domain; no endorsement implied), OSV.dev / GHSA (CC BY 4.0), FIRST EPSS (targeted API lookups), US Federal Register API v1 (Public Domain).
