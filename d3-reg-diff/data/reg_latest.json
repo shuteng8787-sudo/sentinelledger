@@ -1,15 +1,35 @@
 {
-  "generated_at": "2026-12-23T11:44:31Z",
+  "generated_at": "2026-12-23T17:04:19Z",
   "source": "US Federal Register API v1 (Public Domain)",
   "summary": {
     "documents_tracked": 100,
-    "rules_and_proposed": 61,
+    "rules_and_proposed": 62,
     "open_comments_count": 13,
-    "urgent_deadlines_30d": 13,
+    "urgent_deadlines_30d": 14,
     "export_control_count": 18,
-    "diffs_today": 0
+    "diffs_today": 1
   },
   "documents": [
+    {
+      "document_number": "2026-26205",
+      "title": "Whistleblower Incentives and Protections",
+      "type": "Rule",
+      "publication_date": "2026-12-23",
+      "agencies": [
+        "Treasury Department",
+        "Financial Crimes Enforcement Network"
+      ],
+      "track": "Consumer & Enforcement",
+      "abstract": "FinCEN is issuing this final rule to establish a whistleblower program that offers incentives and protections to encourage individuals who have information about potential violations of the Bank Secrecy Act, International Emergency Economic Powers Act, Trading With the Enemy Act of 1917, and Foreign Narcotics Kingpin D",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": "2027-01-22",
+      "days_to_effective": 30,
+      "html_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections",
+      "cfr_references": [
+        "{'chapter': None, 'citation_url': None, 'part': '1010', 'title': 31}"
+      ]
+    },
     {
       "document_number": "2026-26009",
       "title": "Additions and Revisions to the Entity List",
@@ -913,23 +933,6 @@
       "effective_on": null,
       "days_to_effective": null,
       "html_url": "https://www.federalregister.gov/documents/2026/10/28/2026-21966/internal-revenue-service-advisory-council-public-meeting",
-      "cfr_references": []
-    },
-    {
-      "document_number": "2026-21948",
-      "title": "NCUA Draft 2027-2028 Budget",
-      "type": "Notice",
-      "publication_date": "2026-10-28",
-      "agencies": [
-        "National Credit Union Administration"
-      ],
-      "track": "General AI Policy",
-      "abstract": "NCUA's draft \"detailed business-type budget\" is being made available for public review as required by federal statute. The proposed resources will finance the agency's annual operations and capital projects, both of which are necessary for the agency to accomplish its mission of enabling access to financial services by",
-      "comments_close_on": null,
-      "days_to_comment_close": null,
-      "effective_on": null,
-      "days_to_effective": null,
-      "html_url": "https://www.federalregister.gov/documents/2026/10/28/2026-21948/ncua-draft-2027-2028-budget",
       "cfr_references": []
     },
     {

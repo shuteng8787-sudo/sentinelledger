@@ -3,6 +3,69 @@
     "date": "2026-12-23",
     "domain": "deepmind.google",
     "category": "ai_labs",
+    "prev_sha256": "aa4d1b1ca839140014b82413800d909e9b864a634d6d472b32e7c7f337e728b4",
+    "new_sha256": "643c65de348b76eec85041702ab5ead0ec394ab9e3805e1a17dd63338b13031a",
+    "changed_fields": [
+      "bot_policies"
+    ],
+    "bot_changes": {
+      "GPTBot": {
+        "from": "unspecified",
+        "to": "allow"
+      },
+      "OAI-SearchBot": {
+        "from": "unspecified",
+        "to": "allow"
+      },
+      "ClaudeBot": {
+        "from": "unspecified",
+        "to": "allow"
+      },
+      "PerplexityBot": {
+        "from": "unspecified",
+        "to": "allow"
+      },
+      "Google-Extended": {
+        "from": "unspecified",
+        "to": "allow"
+      },
+      "CCBot": {
+        "from": "unspecified",
+        "to": "allow"
+      },
+      "Applebot-Extended": {
+        "from": "unspecified",
+        "to": "allow"
+      },
+      "Meta-ExternalAgent": {
+        "from": "unspecified",
+        "to": "allow"
+      },
+      "Amazonbot": {
+        "from": "unspecified",
+        "to": "allow"
+      },
+      "Bytespider": {
+        "from": "unspecified",
+        "to": "allow"
+      }
+    }
+  },
+  {
+    "date": "2026-12-23",
+    "domain": "docs.anthropic.com",
+    "category": "ai_labs",
+    "prev_sha256": "a193ddfd3c2ad382fe9ac9c353874f36907e56a130ab3ecaf7767e3b60c6395b",
+    "new_sha256": "218636c4439e1a4975ac2f95248f0d64cf7eb40416c76f30f806e48a7379a81c",
+    "changed_fields": [
+      "llms_txt_content"
+    ],
+    "bot_changes": {}
+  },
+  {
+    "date": "2026-12-23",
+    "domain": "deepmind.google",
+    "category": "ai_labs",
     "prev_sha256": "643c65de348b76eec85041702ab5ead0ec394ab9e3805e1a17dd63338b13031a",
     "new_sha256": "aa4d1b1ca839140014b82413800d909e9b864a634d6d472b32e7c7f337e728b4",
     "changed_fields": [

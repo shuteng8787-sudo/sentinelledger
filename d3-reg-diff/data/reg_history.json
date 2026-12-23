@@ -498,5 +498,10 @@
     "last_seen": "2026-12-23",
     "sig": "Implementation of Additional Export Controls: Certain Advanced Computing Items; Supercomputer and Semiconductor End Use; Updates and Corrections; and Export Controls on Semiconductor Manufacturing Items; Corrections and Clarifications|Rule|None|2024-04-04",
     "schema_version": "d3-reg-v2"
+  },
+  "2026-26205": {
+    "last_seen": "2026-12-23",
+    "sig": "Whistleblower Incentives and Protections|Rule|None|2027-01-22",
+    "schema_version": "d3-reg-v2"
   }
 }
