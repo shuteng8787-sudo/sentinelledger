@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-23T10:19:09Z",
+  "generated_at": "2026-12-23T11:43:14Z",
   "source_note": "Direct public web endpoints on a self-curated seed list (no non-commercial ranking lists redistributed).",
   "summary": {
     "domains_scanned": 45,
     "reachable_count": 44,
-    "strict_block_count": 15,
-    "llms_txt_count": 17,
+    "strict_block_count": 13,
+    "llms_txt_count": 18,
     "tdmrep_count": 1,
     "agent_json_count": 1,
-    "diffs_today": 1
+    "diffs_today": 2
   },
   "domains": [
     {
@@ -101,16 +101,16 @@
       "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
-        "GPTBot": "allow",
-        "OAI-SearchBot": "allow",
-        "ClaudeBot": "allow",
-        "PerplexityBot": "allow",
-        "Google-Extended": "allow",
-        "CCBot": "allow",
-        "Applebot-Extended": "allow",
-        "Meta-ExternalAgent": "allow",
-        "Amazonbot": "allow",
-        "Bytespider": "allow"
+        "GPTBot": "unspecified",
+        "OAI-SearchBot": "unspecified",
+        "ClaudeBot": "unspecified",
+        "PerplexityBot": "unspecified",
+        "Google-Extended": "unspecified",
+        "CCBot": "unspecified",
+        "Applebot-Extended": "unspecified",
+        "Meta-ExternalAgent": "unspecified",
+        "Amazonbot": "unspecified",
+        "Bytespider": "unspecified"
       },
       "strict_blocks": 0,
       "x_robots_tag": null,
@@ -132,7 +132,7 @@
         "present": false,
         "sha256": null
       },
-      "policy_sha256": "643c65de348b76eec85041702ab5ead0ec394ab9e3805e1a17dd63338b13031a"
+      "policy_sha256": "aa4d1b1ca839140014b82413800d909e9b864a634d6d472b32e7c7f337e728b4"
     },
     {
       "domain": "docs.anthropic.com",
@@ -1245,23 +1245,23 @@
       "domain": "techcrunch.com",
       "category": "news_media",
       "reachable": true,
-      "robots_status": 200,
-      "robots_fetch_state": "ok",
-      "robots_present": true,
+      "robots_status": null,
+      "robots_fetch_state": "unreachable",
+      "robots_present": false,
       "bot_policies": {
-        "GPTBot": "disallow",
-        "OAI-SearchBot": "partial",
-        "ClaudeBot": "disallow",
-        "PerplexityBot": "partial",
-        "Google-Extended": "partial",
-        "CCBot": "disallow",
-        "Applebot-Extended": "disallow",
-        "Meta-ExternalAgent": "disallow",
-        "Amazonbot": "partial",
-        "Bytespider": "disallow"
+        "GPTBot": "unspecified",
+        "OAI-SearchBot": "unspecified",
+        "ClaudeBot": "unspecified",
+        "PerplexityBot": "unspecified",
+        "Google-Extended": "unspecified",
+        "CCBot": "unspecified",
+        "Applebot-Extended": "unspecified",
+        "Meta-ExternalAgent": "unspecified",
+        "Amazonbot": "unspecified",
+        "Bytespider": "unspecified"
       },
-      "strict_blocks": 6,
-      "x_robots_tag": "noindex, follow",
+      "strict_blocks": 0,
+      "x_robots_tag": null,
       "content_signal": null,
       "tdmrep": {
         "status": 404,
@@ -1280,7 +1280,7 @@
         "present": false,
         "sha256": null
       },
-      "policy_sha256": "2e5ac512ea825c267acb8e5da196a589fb7a4a183cc07003d3d7f126eba3ceee"
+      "policy_sha256": "702efdb727dcad2c9e6607e4c4b261b49faf1590244e34627ce81f17aed08efb"
     },
     {
       "domain": "theguardian.com",
@@ -1655,42 +1655,42 @@
       "domain": "notion.so",
       "category": "saas_cloud",
       "reachable": true,
-      "robots_status": 200,
-      "robots_fetch_state": "ok",
-      "robots_present": true,
+      "robots_status": null,
+      "robots_fetch_state": "unreachable",
+      "robots_present": false,
       "bot_policies": {
-        "GPTBot": "partial",
-        "OAI-SearchBot": "partial",
-        "ClaudeBot": "partial",
-        "PerplexityBot": "partial",
-        "Google-Extended": "partial",
-        "CCBot": "partial",
-        "Applebot-Extended": "partial",
-        "Meta-ExternalAgent": "partial",
-        "Amazonbot": "disallow",
-        "Bytespider": "partial"
+        "GPTBot": "unspecified",
+        "OAI-SearchBot": "unspecified",
+        "ClaudeBot": "unspecified",
+        "PerplexityBot": "unspecified",
+        "Google-Extended": "unspecified",
+        "CCBot": "unspecified",
+        "Applebot-Extended": "unspecified",
+        "Meta-ExternalAgent": "unspecified",
+        "Amazonbot": "unspecified",
+        "Bytespider": "unspecified"
       },
-      "strict_blocks": 1,
+      "strict_blocks": 0,
       "x_robots_tag": null,
       "content_signal": null,
       "tdmrep": {
-        "status": null,
+        "status": 404,
         "valid_json": false,
         "present": false,
         "sha256": null
       },
       "llms_txt": {
-        "status": null,
-        "present": false,
-        "bytes": 0,
-        "sha256": null
+        "status": 200,
+        "present": true,
+        "bytes": 6780,
+        "sha256": "831abe03df610af9"
       },
       "agent_json": {
-        "status": null,
+        "status": 404,
         "present": false,
         "sha256": null
       },
-      "policy_sha256": "dd6caeb8220d932b16250ac6ec4b4266719e452b614c44f5207f0ae9ce049cfd"
+      "policy_sha256": "2f239ccbe9a2db78551ac4b26bfefdb549b750a0dca209b9b443e05f069a8fff"
     },
     {
       "domain": "shopify.com",

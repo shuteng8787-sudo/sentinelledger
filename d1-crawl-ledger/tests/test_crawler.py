@@ -137,6 +137,29 @@ class TestCrawlLedger(unittest.TestCase):
         }]
         self.assertEqual(collector.diff_snapshots(prev, cur, "2026-12-23"), [])
 
+    def test_403_and_429_never_emit_presence_loss_diff(self) -> None:
+        prev = {
+            "example.com": {
+                "policy_sha256": "oldhash",
+                "robots_fetch_state": "ok",
+                "bot_policies": {"GPTBot": "allow"},
+                "llms_txt_status": 200, "llms_txt_present": True, "llms_txt_sha256": "sha1",
+                "tdmrep_status": 200, "tdmrep_present": True, "tdmrep_sha256": "sha2",
+                "agent_json_status": 404, "agent_json_present": False, "agent_json_sha256": None,
+                "x_robots_tag": None, "content_signal": None,
+            }
+        }
+        cur = [{
+            "domain": "example.com", "category": "ai_labs", "reachable": True, "policy_sha256": "newhash",
+            "robots_fetch_state": "ok",
+            "bot_policies": {"GPTBot": "allow"},
+            "llms_txt": {"status": 429, "present": False, "sha256": None},
+            "tdmrep": {"status": 403, "present": False, "sha256": None},
+            "agent_json": {"status": 404, "present": False, "sha256": None},
+            "x_robots_tag": None, "content_signal": None,
+        }]
+        self.assertEqual(collector.diff_snapshots(prev, cur, "2026-12-23"), [])
+
 
 if __name__ == "__main__":
     unittest.main()

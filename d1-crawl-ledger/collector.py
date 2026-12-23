@@ -166,8 +166,8 @@ def compute_policy_hash(record: dict[str, Any]) -> str:
 
 
 def _clean_aux_status(status: Any) -> bool:
-    """True only when an auxiliary endpoint returned a definitive response (not timeout or 5xx)."""
-    return isinstance(status, int) and status < 500
+    """True ONLY for definitive HTTP existence responses — excludes 403/429 WAF/rate-limit, 5xx, and timeouts."""
+    return isinstance(status, int) and status in (200, 204, 301, 302, 404, 410)
 
 
 def diff_snapshots(prev_history: dict[str, Any], current_records: list[dict[str, Any]], date_str: str) -> list[dict[str, Any]]:
