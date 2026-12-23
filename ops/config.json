@@ -1,0 +1,25 @@
+{
+  "project_name": "SentinelLedger",
+  "project_root": ".",
+  "schedule": {
+    "timezone": "Asia/Shanghai",
+    "start_time": "01:00",
+    "hard_stop_time": "02:50",
+    "enforce_window_range": ["00:45", "03:00"],
+    "max_total_runtime_seconds": 1500
+  },
+  "limits": {
+    "max_retries": 2,
+    "step_timeouts_seconds": {
+      "d1_collect": 240,
+      "d1_test": 90,
+      "d2_collect": 240,
+      "d2_test": 90,
+      "d3_collect": 180,
+      "d3_test": 90,
+      "edge_worker_test": 90,
+      "build_site": 90,
+      "publish_if_enabled": 180
+    }
+  }
+}

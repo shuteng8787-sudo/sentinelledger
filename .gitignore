@@ -1,0 +1,11 @@
+.env
+.env.*
+private/
+reports/
+**/__pycache__/
+*.pyc
+node_modules/
+.wrangler/
+*.log
+.DS_Store
+Thumbs.db

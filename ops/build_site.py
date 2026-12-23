@@ -1,0 +1,132 @@
+"""SentinelLedger (Plan D) static portal builder."""
+
+from __future__ import annotations
+
+import json
+import shutil
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+
+ROOT_DIR = Path(__file__).resolve().parent.parent
+DIST_DIR = ROOT_DIR / "dist-site"
+
+
+def _copy_track(track_dir: str, out_slug: str) -> dict:
+    src = ROOT_DIR / track_dir
+    dst = DIST_DIR / out_slug
+    dst.mkdir(parents=True, exist_ok=True)
+    pub_html = src / "public" / "index.html"
+    if pub_html.exists():
+        shutil.copy2(pub_html, dst / "index.html")
+    data_src = src / "data"
+    if data_src.exists():
+        data_dst = dst / "data"
+        data_dst.mkdir(parents=True, exist_ok=True)
+        for p in data_src.glob("*.json"):
+            shutil.copy2(p, data_dst / p.name)
+    return {"track": out_slug, "has_html": pub_html.exists()}
+
+
+def _read_json(rel: str) -> dict:
+    p = ROOT_DIR / rel
+    if not p.exists():
+        return {}
+    try:
+        obj = json.loads(p.read_text(encoding="utf-8"))
+        return obj if isinstance(obj, dict) else {}
+    except Exception:
+        return {}
+
+
+def build_all() -> dict:
+    if DIST_DIR.exists():
+        shutil.rmtree(DIST_DIR)
+    DIST_DIR.mkdir(parents=True, exist_ok=True)
+
+    tracks = [
+        _copy_track("d1-crawl-ledger", "d1"),
+        _copy_track("d2-exploit-pulse", "d2"),
+        _copy_track("d3-reg-diff", "d3"),
+    ]
+
+    d1 = _read_json("d1-crawl-ledger/data/crawl_latest.json")
+    d2 = _read_json("d2-exploit-pulse/data/exploits_latest.json")
+    d3 = _read_json("d3-reg-diff/data/reg_latest.json")
+    built_at = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+
+    d1_sum = d1.get("summary", {})
+    d2_sum = d2.get("summary", {})
+    d3_sum = d3.get("summary", {})
+
+    html = f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SentinelLedger — AI Security, Consent & Compliance Telemetry</title>
+<style>
+  :root {{ color-scheme: dark; --bg:#0b1018; --card:#121926; --line:#233047; --text:#e6edf7; --muted:#8fa3bf; --accent:#4da3ff; --ok:#34d399; --warn:#fbbf24; --danger:#f87171; }}
+  * {{ box-sizing: border-box; }}
+  body {{ margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background:var(--bg); color:var(--text); line-height:1.55; }}
+  .wrap {{ max-width:1040px; margin:0 auto; padding:42px 20px 64px; }}
+  h1 {{ margin:0 0 10px; font-size:2rem; letter-spacing:-0.02em; }}
+  .sub {{ color:var(--muted); margin:0 0 28px; max-width:740px; }}
+  .grid {{ display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:18px; }}
+  .card {{ background:var(--card); border:1px solid var(--line); border-radius:14px; padding:22px; display:flex; flex-direction:column; gap:10px; }}
+  .badge {{ display:inline-block; width:fit-content; font-size:12px; font-weight:600; color:var(--accent); background:#13233d; border:1px solid #244572; padding:3px 9px; border-radius:999px; }}
+  .card h2 {{ margin:0; font-size:1.2rem; }}
+  .card p {{ margin:0; color:var(--muted); font-size:14px; flex:1; }}
+  .stats {{ font-size:13px; color:var(--text); background:#0d141f; border:1px solid var(--line); border-radius:9px; padding:10px 12px; }}
+  a.btn {{ display:inline-block; margin-top:4px; color:#06111e; background:var(--accent); text-decoration:none; font-weight:600; padding:8px 14px; border-radius:8px; width:fit-content; font-size:14px; }}
+  .api {{ margin-top:28px; background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px; font-size:14px; }}
+  code {{ background:#0d141f; padding:2px 6px; border-radius:5px; color:#9bd1ff; font-size:13px; }}
+  footer {{ margin-top:34px; color:var(--muted); font-size:12px; }}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>SentinelLedger</h1>
+  <p class="sub">Autonomous, time-compounding telemetry for AI crawler consent &amp; EU AI Act TDM reservations, AI production-stack exploit velocity, and US federal AI &amp; export-control regulations. Built strictly on public, commercially clean primary sources.</p>
+  <div class="grid">
+    <div class="card">
+      <span class="badge">D1 · CrawlLedger</span>
+      <h2>AI Crawler Consent &amp; TDM Archive</h2>
+      <p>Daily SHA-256 policy snapshots and diffs of <code>/robots.txt</code> (10 AI bots), <code>/.well-known/tdmrep.json</code>, <code>/llms.txt</code>, and <code>/.well-known/agent.json</code>.</p>
+      <div class="stats">Domains: <strong>{d1_sum.get('domains_scanned', 0)}</strong> · Reachable: <strong>{d1_sum.get('reachable_count', 0)}</strong> · llms.txt: <strong>{d1_sum.get('llms_txt_count', 0)}</strong> · Diffs: <strong>{d1_sum.get('diffs_today', 0)}</strong></div>
+      <a class="btn" href="./d1/">Open CrawlLedger →</a>
+    </div>
+    <div class="card">
+      <span class="badge">D2 · ExploitPulse</span>
+      <h2>AI Stack Exploit Velocity Radar</h2>
+      <p>Tracks 30 core PyPI &amp; npm AI packages across OSV.dev advisories, CISA KEV (CC0), and FIRST EPSS probability spikes before active exploitation.</p>
+      <div class="stats">Packages: <strong>{d2_sum.get('packages_monitored', 0)}</strong> · CVEs: <strong>{d2_sum.get('unique_cves', 0)}</strong> · KEV Hits: <strong>{d2_sum.get('kev_hits', 0)}</strong> · High EPSS: <strong>{d2_sum.get('high_epss_count', 0)}</strong></div>
+      <a class="btn" href="./d2/">Open ExploitPulse →</a>
+    </div>
+    <div class="card">
+      <span class="badge">D3 · RegDiff</span>
+      <h2>US AI &amp; Export-Control Compliance Radar</h2>
+      <p>Structured US Federal Register filings for AI, compute/export controls, and copyright with comment-close &amp; effective-date countdowns.</p>
+      <div class="stats">Filings: <strong>{d3_sum.get('documents_tracked', 0)}</strong> · Rules/PRs: <strong>{d3_sum.get('rules_and_proposed', 0)}</strong> · Open Comments: <strong>{d3_sum.get('open_comments_count', 0)}</strong> · Urgent 30d: <strong>{d3_sum.get('urgent_deadlines_30d', 0)}</strong></div>
+      <a class="btn" href="./d3/">Open RegDiff →</a>
+    </div>
+  </div>
+  <div class="api">
+    <strong>Edge JSON API:</strong> <code>https://sentinelledger-api.veritylab.workers.dev</code><br>
+    Routes: <code>/v1/health</code> · <code>/v1/d1/crawl</code> · <code>/v1/d2/exploits</code> · <code>/v1/d3/regs</code>
+  </div>
+  <footer>Last built: {built_at} · Data attributions: CISA KEV (CC0 1.0, no endorsement implied), OSV.dev / GHSA (CC BY 4.0), FIRST EPSS (targeted API lookups with attribution), US Federal Register API v1 (Public Domain). Informational telemetry only; not legal advice.</footer>
+</div>
+</body>
+</html>
+"""
+    (DIST_DIR / "index.html").write_text(html, encoding="utf-8")
+    (DIST_DIR / ".nojekyll").write_text("", encoding="utf-8")
+    return {"ok": True, "dist_dir": str(DIST_DIR), "built_at": built_at, "tracks": tracks}
+
+
+if __name__ == "__main__":
+    print(json.dumps(build_all(), ensure_ascii=False, indent=2))

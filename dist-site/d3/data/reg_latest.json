@@ -1,0 +1,1757 @@
+{
+  "generated_at": "2026-12-23T01:09:48Z",
+  "source": "US Federal Register API v1 (Public Domain)",
+  "summary": {
+    "documents_tracked": 100,
+    "rules_and_proposed": 61,
+    "open_comments_count": 0,
+    "urgent_deadlines_30d": 0,
+    "export_control_count": 18,
+    "diffs_today": 0
+  },
+  "documents": [
+    {
+      "document_number": "2026-26009",
+      "title": "Additions and Revisions to the Entity List",
+      "type": "Rule",
+      "publication_date": "2026-12-22",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "track": "Compute & Export Control",
+      "abstract": "In this rule, the Bureau of Industry and Security (BIS) amends the Export Administration Regulations (EAR) by adding 47 entities to the Entity List, under the destinations of Brazil, People's Republic of China (China), France, Indonesia, Japan, Malaysia, Pakistan, Singapore, South Korea, Taiwan, Thailand, and the Unite",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-25945",
+      "title": "Notice Announcing Upward Bound Program Competition",
+      "type": "Notice",
+      "publication_date": "2026-12-21",
+      "agencies": [
+        "Education Department"
+      ],
+      "track": "AI Safety & Standards",
+      "abstract": "The Employment and Training Administration at the U.S. Department of Labor (DOL) is soliciting applications in support of the administration of the Fiscal Year (FY) 2027 Upward Bound program, Assistance Listing Number (ALN) 84.047A, on behalf of the U.S. Department of Education (ED).",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25945/notice-announcing-upward-bound-program-competition",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-25906",
+      "title": "Revisions to Occupational Radiation Protection Requirements To Support Reform of Nuclear Reactor Testing",
+      "type": "Proposed Rule",
+      "publication_date": "2026-12-21",
+      "agencies": [
+        "Energy Department"
+      ],
+      "track": "AI Safety & Standards",
+      "abstract": "The Department of Energy (\"DOE\" or in context, \"the Department\") proposes to update its regulations for occupational radiation protection to enable risk-informed, mission-driven radiation protection. The revisions would ensure that DOE's occupational radiation protection program continues to protect workers and members",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25906/revisions-to-occupational-radiation-protection-requirements-to-support-reform-of-nuclear-reactor",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-25733",
+      "title": "Forensic Practices in Deepfake Detection",
+      "type": "Notice",
+      "publication_date": "2026-12-17",
+      "agencies": [
+        "Commerce Department",
+        "National Institute of Standards and Technology"
+      ],
+      "track": "Consumer & Enforcement",
+      "abstract": "The National Institute of Standards and Technology (NIST) at the Department of Commerce requests information from stakeholders in order to gain a better understanding of the operational challenges that super intelligence (SI) (NOTE: See executive order 14434) driven technologies create for forensic examiners, including",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/12/17/2026-25733/forensic-practices-in-deepfake-detection",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-25617",
+      "title": "Notice of Public Meetings of the Maryland Advisory Committee to the U.S. Commission on Civil Rights",
+      "type": "Notice",
+      "publication_date": "2026-12-16",
+      "agencies": [
+        "Civil Rights Commission"
+      ],
+      "track": "AI Safety & Standards",
+      "abstract": "Notice is hereby given, pursuant to the provisions of the rules and regulations of the U.S. Commission on Civil Rights (Commission) and the Federal Advisory Committee Act, that the Maryland Advisory Committee (Committee) to the Commission will hold public meetings via Zoom. The purpose is for the committee to begin hea",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/12/16/2026-25617/notice-of-public-meetings-of-the-maryland-advisory-committee-to-the-us-commission-on-civil-rights",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-25418",
+      "title": "Self-Regulatory Organizations; Investors Exchange LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule 11.190(g)",
+      "type": "Notice",
+      "publication_date": "2026-12-15",
+      "agencies": [
+        "Securities and Exchange Commission"
+      ],
+      "track": "General AI Policy",
+      "abstract": "",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25418/self-regulatory-organizations-investors-exchange-llc-notice-of-filing-and-immediate-effectiveness-of",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-25447",
+      "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
+      "type": "Rule",
+      "publication_date": "2026-12-15",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "track": "Compute & Export Control",
+      "abstract": "The Bureau of Industry and Security (BIS) is implementing a worldwide licensing requirement on certain critical quantum and semiconductor commodities, software, and technologies that are essential to U.S. national security--namely, large-scale helium refrigeration systems, cryogenic electronic computer design automatio",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-25395",
+      "title": "Off-Channel Communications Safe Harbor for Investment Advisers, Broker-Dealers, Security-Based Swap Dealers, Major Security-Based Swap Participants, Municipal Advisors, and Nationally Recognized Statistical Rating Organizations; Investment Adviser Recordkeeping Rule",
+      "type": "Proposed Rule",
+      "publication_date": "2026-12-14",
+      "agencies": [
+        "Securities and Exchange Commission"
+      ],
+      "track": "General AI Policy",
+      "abstract": "The Securities and Exchange Commission (the \"SEC\" or the \"Commission\") proposes amendments to the recordkeeping rules under the Investment Advisers Act of 1940 (the \"Advisers Act\") and the Securities Exchange Act of 1934 (the \"Exchange Act\"), which require the following entities to make and keep certain specified books",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25395/off-channel-communications-safe-harbor-for-investment-advisers-broker-dealers-security-based-swap",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-25385",
+      "title": "NextEra Energy Duane Arnold, LLC; Duane Arnold Energy Center; Environmental Assessment and Finding of No Significant Impact",
+      "type": "Notice",
+      "publication_date": "2026-12-14",
+      "agencies": [
+        "Nuclear Regulatory Commission"
+      ],
+      "track": "General AI Policy",
+      "abstract": "The U.S. Nuclear Regulatory Commission (NRC) is issuing an environmental assessment (EA) and finding of no significant impact (FONSI) evaluating the reasonably foreseeable environmental effects from proposed Federal actions related to reauthorizing power operations at Duane Arnold Energy Center (DAEC). Specifically, th",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25385/nextera-energy-duane-arnold-llc-duane-arnold-energy-center-environmental-assessment-and-finding-of",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-25225",
+      "title": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
+      "type": "Rule",
+      "publication_date": "2026-12-11",
+      "agencies": [
+        "Labor Department",
+        "Employment and Training Administration"
+      ],
+      "track": "AI Safety & Standards",
+      "abstract": "The Department of Labor (Department or DOL) is issuing this final rule to adopt amendments proposed in a Notice of Proposed Rulemaking (NPRM) to revise Employment and Training Administration (ETA) regulations governing the prevailing wages for employment opportunities that United States (U.S.) employers seek to fill wi",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-25172",
+      "title": "Reducing Federal Burden for Head Start Programs",
+      "type": "Rule",
+      "publication_date": "2026-12-11",
+      "agencies": [
+        "Health and Human Services Department",
+        "Children and Families Administration"
+      ],
+      "track": "AI Safety & Standards",
+      "abstract": "In this final rule, the Administration for Children and Families (ACF) rescinds and replaces the Head Start Program Performance Standards (Performance Standards), last revised in 2024. This final rule significantly reduces Federal bureaucratic burden on Head Start programs; defers to State policies wherever possible; r",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25172/reducing-federal-burden-for-head-start-programs",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-25027",
+      "title": "Revisions to Syria's Country Group Status Under the Export Administration Regulations",
+      "type": "Rule",
+      "publication_date": "2026-12-10",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "track": "Compute & Export Control",
+      "abstract": "In recognition of changes in the relationship between the United States and Syria, and to facilitate increased U.S. commercial engagement with Syria in support of U.S. economic and strategic interests, the Department of Commerce (Commerce) is issuing this final rule to ease export controls on Syria. This final rule rem",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-25000",
+      "title": "Prediction Markets; Public Interest Determinations",
+      "type": "Rule",
+      "publication_date": "2026-12-09",
+      "agencies": [
+        "Commodity Futures Trading Commission"
+      ],
+      "track": "Consumer & Enforcement",
+      "abstract": "The Commodity Futures Trading Commission (\"Commission\" or \"CFTC\") is amending its rules concerning event contract derivatives. The markets for these event contracts are commonly referred to as \"prediction markets.\" In particular, the Commission is adopting amendments to further specify the types of event contracts that",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/12/09/2026-25000/prediction-markets-public-interest-determinations",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-24969",
+      "title": "Uniform Financial Institutions Rating System",
+      "type": "Notice",
+      "publication_date": "2026-12-09",
+      "agencies": [
+        "Federal Financial Institutions Examination Council"
+      ],
+      "track": "AI Safety & Standards",
+      "abstract": "The Federal Financial Institutions Examination Council (FFIEC) is revising the Uniform Financial Institutions Rating System (UFIRS), commonly referred to as the CAMELS rating system. The revised framework will strengthen the link between CAMELS ratings and a financial institution's safety and soundness by focusing comp",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24969/uniform-financial-institutions-rating-system",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-24939",
+      "title": "Phasedown of Hydrofluorocarbons: Excluding Road and Intermodal Container Transport Refrigeration Units From the Hydrofluorocarbon Leak Repair Requirements",
+      "type": "Rule",
+      "publication_date": "2026-12-09",
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "track": "AI Safety & Standards",
+      "abstract": "The U.S. Environmental Protection Agency (EPA) is finalizing an exemption for road and intermodal container transport refrigeration units (TRUs) from the leak repair requirements established under the American Innovation and Manufacturing (AIM) Act. In the final rule \"Phasedown of Hydrofluorocarbons: Management of Cert",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24939/phasedown-of-hydrofluorocarbons-excluding-road-and-intermodal-container-transport-refrigeration",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-24702",
+      "title": "Self-Regulatory Organizations: Long-Term Stock Exchange, Inc.; Notice of Filing of Proposed Rule Change To Adopt a Voluntary Listing Segment With Standards Applicable To Operating Companies That Build or Rely Upon Artificial Intelligence Systems",
+      "type": "Notice",
+      "publication_date": "2026-12-07",
+      "agencies": [
+        "Securities and Exchange Commission"
+      ],
+      "track": "General AI Policy",
+      "abstract": "",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/12/07/2026-24702/self-regulatory-organizations-long-term-stock-exchange-inc-notice-of-filing-of-proposed-rule-change",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-24677",
+      "title": "Notice of the Rescission of Guidance Documents",
+      "type": "Notice",
+      "publication_date": "2026-12-04",
+      "agencies": [
+        "Education Department"
+      ],
+      "track": "General AI Policy",
+      "abstract": "The Department of Education (Department) announces the rescission of the following 118 guidance documents because they are outdated or conflict with the law and presidential priorities.",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/12/04/2026-24677/notice-of-the-rescission-of-guidance-documents",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-24372",
+      "title": "Request for Information Regarding Information Technology Exams",
+      "type": "Notice",
+      "publication_date": "2026-12-01",
+      "agencies": [
+        "Federal Deposit Insurance Corporation"
+      ],
+      "track": "General AI Policy",
+      "abstract": "The FDIC recognizes and continues to take actions to respond to the rapidly evolving cyber and operational risk landscape for financial institutions. As part of the agency's ongoing work, this request for information and comment seeks public input on how IT examinations could more appropriately focus on significant tec",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/12/01/2026-24372/request-for-information-regarding-information-technology-exams",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-24266",
+      "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Fraud.gov Tip Intake and Referral Form",
+      "type": "Notice",
+      "publication_date": "2026-11-30",
+      "agencies": [
+        "Treasury Department"
+      ],
+      "track": "General AI Policy",
+      "abstract": "The Department of the Treasury will submit the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995, on or after the date of publication of this notice. The public is invited to submit comments on this reque",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24266/agency-information-collection-activities-submission-for-omb-review-comment-request-fraudgov-tip",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-24107",
+      "title": "American SI Exports Program; On-Demand Consortia for Specific Foreign Opportunities",
+      "type": "Notice",
+      "publication_date": "2026-11-27",
+      "agencies": [
+        "Commerce Department",
+        "International Trade Administration"
+      ],
+      "track": "AI Safety & Standards",
+      "abstract": "The Department of Commerce (the Department), through the International Trade Administration (ITA), establishes the On-Demand Consortia pathway under the Super Intelligence (SI) Exports Program \\1\\ (the Program) authorized by Executive Order 14320: Promoting the Export of the American SI Technology Stack, as laid out in",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/11/27/2026-24107/american-si-exports-program-on-demand-consortia-for-specific-foreign-opportunities",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-23960",
+      "title": "Medicare Program; Contract Year 2028 Policy and Technical Changes to the Medicare Advantage Program, Medicare Prescription Drug Benefit Program, and Programs of All-Inclusive Care for the Elderly",
+      "type": "Proposed Rule",
+      "publication_date": "2026-11-25",
+      "agencies": [
+        "Health and Human Services Department",
+        "Centers for Medicare & Medicaid Services"
+      ],
+      "track": "General AI Policy",
+      "abstract": "This proposed rule would revise the Medicare Advantage (Part C), Medicare Prescription Drug Benefit (Part D), and Programs of All- Inclusive Care for the Elderly regulations to implement changes related to marketing and communications, drug coverage, enrollment processes, special needs plans, and other programmatic are",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/11/25/2026-23960/medicare-program-contract-year-2028-policy-and-technical-changes-to-the-medicare-advantage-program",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-23777",
+      "title": "Employee or Independent Contractor Status Under the Fair Labor Standards Act, Family and Medical Leave Act, and Migrant and Seasonal Agricultural Worker Protection Act",
+      "type": "Rule",
+      "publication_date": "2026-11-23",
+      "agencies": [
+        "Labor Department",
+        "Wage and Hour Division"
+      ],
+      "track": "General AI Policy",
+      "abstract": "This final rule rescinds the analysis for determining employee or independent contractor status under the Fair Labor Standards Act (FLSA or Act) set forth in the Department of Labor's (Department) regulations and replaces it with an analysis similar to what it published in a final rule promulgated in 2021, with several",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/11/23/2026-23777/employee-or-independent-contractor-status-under-the-fair-labor-standards-act-family-and-medical",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-23748",
+      "title": "Self-Regulatory Organizations; 24X National Exchange LLC; Notice of Filing of a Proposed Rule Change To Adopt Rules To Govern the Trading of Options on the Exchange",
+      "type": "Notice",
+      "publication_date": "2026-11-23",
+      "agencies": [
+        "Securities and Exchange Commission"
+      ],
+      "track": "General AI Policy",
+      "abstract": "",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/11/23/2026-23748/self-regulatory-organizations-24x-national-exchange-llc-notice-of-filing-of-a-proposed-rule-change",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-23650",
+      "title": "Self-Regulatory Organizations; MEMX LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend Its Rules To Permit the Listing of Binary Options Overlying Key Performance Indicators",
+      "type": "Notice",
+      "publication_date": "2026-11-20",
+      "agencies": [
+        "Securities and Exchange Commission"
+      ],
+      "track": "General AI Policy",
+      "abstract": "",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/11/20/2026-23650/self-regulatory-organizations-memx-llc-notice-of-filing-and-immediate-effectiveness-of-a-proposed",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-23649",
+      "title": "Self-Regulatory Organizations; Miami International Securities Exchange, LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Permit the Listing of Binary Options Overlying Key Performance Indicators Reported by Certain Issuers of Stock",
+      "type": "Notice",
+      "publication_date": "2026-11-20",
+      "agencies": [
+        "Securities and Exchange Commission"
+      ],
+      "track": "General AI Policy",
+      "abstract": "",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/11/20/2026-23649/self-regulatory-organizations-miami-international-securities-exchange-llc-notice-of-filing-and",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-23555",
+      "title": "Executive Compensation Disclosure Reform",
+      "type": "Proposed Rule",
+      "publication_date": "2026-11-19",
+      "agencies": [
+        "Securities and Exchange Commission"
+      ],
+      "track": "General AI Policy",
+      "abstract": "The Securities and Exchange Commission (\"Commission\") is proposing amendments to its executive and director compensation disclosure rules to make the requirements more principles-based and to reduce compliance burdens for registrants, while maintaining the disclosure of material information to investors. The proposed a",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/11/19/2026-23555/executive-compensation-disclosure-reform",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-23539",
+      "title": "Policies on the Use of Generative Super Intelligence in Agency Adjudication; Request for Comments",
+      "type": "Notice",
+      "publication_date": "2026-11-19",
+      "agencies": [
+        "Administrative Conference of the United States"
+      ],
+      "track": "AI Safety & Standards",
+      "abstract": "The Office of the Chairman of ACUS is requesting public input on the development of policies regarding the use of generative super intelligence, previously referenced as generative artificial intelligence,\\1\\ by agency adjudicators, other agency personnel, parties, representatives, and other participants in federal age",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/11/19/2026-23539/policies-on-the-use-of-generative-super-intelligence-in-agency-adjudication-request-for-comments",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-23529",
+      "title": "Addressing Remote Access to Advanced Semiconductors",
+      "type": "Rule",
+      "publication_date": "2026-11-19",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "track": "Compute & Export Control",
+      "abstract": "In this interim final rule (IFR), the Department of Commerce is establishing new rules to prevent certain foreign actors from leveraging advanced computing power based on U.S. technology to threaten U.S. national security and foreign policy interests. First, this rule establishes new restrictions which will apply for e",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-23506",
+      "title": "Agency Information Collection Activities; Submission for OMB Review; American Time Use Survey (ATUS) Super Intelligence (SI) Questions",
+      "type": "Notice",
+      "publication_date": "2026-11-18",
+      "agencies": [
+        "Labor Department",
+        "Labor Statistics Bureau"
+      ],
+      "track": "General AI Policy",
+      "abstract": "The Department of Labor (DOL) is submitting this Bureau of Labor Statistics (BLS)-sponsored information collection request (ICR) to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995 (PRA). Public comments on the ICR are invited.",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23506/agency-information-collection-activities-submission-for-omb-review-american-time-use-survey-atus",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-23427",
+      "title": "Self-Regulatory Organizations; NYSE Arca, Inc.; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Its Rules its Rules To Permit the Listing of Binary Options Overlying Key Performance Indicators",
+      "type": "Notice",
+      "publication_date": "2026-11-18",
+      "agencies": [
+        "Securities and Exchange Commission"
+      ],
+      "track": "General AI Policy",
+      "abstract": "",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23427/self-regulatory-organizations-nyse-arca-inc-notice-of-filing-and-immediate-effectiveness-of-proposed",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-23425",
+      "title": "Self-Regulatory Organizations; NYSE American LLC; Notice of Filing and Immediate Effectiveness of Proposed Change To Amend Its Rules To Permit the Listing of Binary Options Overlying Key Performance Indicators",
+      "type": "Notice",
+      "publication_date": "2026-11-18",
+      "agencies": [
+        "Securities and Exchange Commission"
+      ],
+      "track": "General AI Policy",
+      "abstract": "",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23425/self-regulatory-organizations-nyse-american-llc-notice-of-filing-and-immediate-effectiveness-of",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-23370",
+      "title": "Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Immigrant Visa Program",
+      "type": "Proposed Rule",
+      "publication_date": "2026-11-17",
+      "agencies": [
+        "Labor Department",
+        "Employment and Training Administration"
+      ],
+      "track": "AI Safety & Standards",
+      "abstract": "The Department of Labor (Department or DOL) proposes to amend its regulations regarding the certification of job opportunities offered by employers seeking to employ aliens on a permanent basis in the United States. This Notice of Proposed Rulemaking (NPRM or proposed rule) strengthens the standards by which the Depart",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/11/17/2026-23370/modernizing-the-labor-market-test-and-improving-protections-for-us-workers-in-the-perm-immigrant",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-23155",
+      "title": "Request for Information",
+      "type": "Notice",
+      "publication_date": "2026-11-13",
+      "agencies": [
+        "Education Department"
+      ],
+      "track": "General AI Policy",
+      "abstract": "The National Center for Education Evaluation (NCEE), a center within the U.S. Department of Education's Institute of Education Sciences (IES), is charged (20 U.S.C. 9561(b)(2)) with evaluating how effectively States and local agencies implement the Individuals with Disabilities Education Act (IDEA) and provide early in",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/11/13/2026-23155/request-for-information",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-22838",
+      "title": "Notice of Intent To Reorganize HUD and Revise Headquarters and Field Operating Model",
+      "type": "Notice",
+      "publication_date": "2026-11-10",
+      "agencies": [
+        "Housing and Urban Development Department"
+      ],
+      "track": "AI Safety & Standards",
+      "abstract": "This notice advises the public that HUD intends to make changes to its Headquarters and Field operational structure. These changes are designed to better enable HUD to address crucial workplace and mission needs by eliminating redundancies, streamlining and increasing flexibility in work processes, and consolidating ad",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/11/10/2026-22838/notice-of-intent-to-reorganize-hud-and-revise-headquarters-and-field-operating-model",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-22799",
+      "title": "Notice of Public Meetings of the Maryland Advisory Committee to the U.S. Commission on Civil Rights",
+      "type": "Notice",
+      "publication_date": "2026-11-09",
+      "agencies": [
+        "Civil Rights Commission"
+      ],
+      "track": "AI Safety & Standards",
+      "abstract": "Notice is hereby given, pursuant to the provisions of the rules and regulations of the U.S. Commission on Civil Rights (Commission) and the Federal Advisory Committee Act, that the Maryland Advisory Committee (Committee) to the Commission will hold public meetings via Zoom. The purpose is for the committee to begin hea",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/11/09/2026-22799/notice-of-public-meetings-of-the-maryland-advisory-committee-to-the-us-commission-on-civil-rights",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-22743",
+      "title": "Medicare and Medicaid Programs; CY 2027 Payment Policies Under the Physician Fee Schedule and Other Changes to Part B Payment and Coverage Policies; Medicare Shared Savings Program Requirements; and Medicare Prescription Drug Inflation Rebate Program",
+      "type": "Rule",
+      "publication_date": "2026-11-09",
+      "agencies": [
+        "Health and Human Services Department",
+        "Centers for Medicare & Medicaid Services"
+      ],
+      "track": "Health & Bio AI",
+      "abstract": "This final rule addresses: changes to the physician fee schedule (PFS); other changes to Medicare Part B payment policies to ensure that payment systems are updated to reflect changes in medical practice, relative value of services, and changes in the statute; codification of establishment of new policies for: the Medi",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/11/09/2026-22743/medicare-and-medicaid-programs-cy-2027-payment-policies-under-the-physician-fee-schedule-and-other",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-22739",
+      "title": "Medicare Program: Hospital Outpatient Prospective Payment and Ambulatory Surgical Center Payment Systems; and Quality Reporting Programs; including the Hospital Outpatient Quality Reporting Program and Ambulatory Surgical Center Quality Program; Request for Information on Strengthening the Standardization and Comparability of Hospital Price Transparency (HPT) Data; Prior Authorization; Accrediting Organization (AO) Deeming for Emergency Medical Treatment and Labor Act (EMTALA); and Notices of Closure of Teaching Hospitals and Opportunities To Apply for Available Slots",
+      "type": "Rule",
+      "publication_date": "2026-11-06",
+      "agencies": [
+        "Health and Human Services Department",
+        "Centers for Medicare & Medicaid Services"
+      ],
+      "track": "AI Safety & Standards",
+      "abstract": "This final rule with comment period revises the Medicare Hospital Outpatient Prospective Payment System (OPPS) and the Medicare Ambulatory Surgical Center (ASC) payment system for calendar year 2027 based on our continuing experience with these systems. We also describe the changes to the amounts and factors used to de",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/11/06/2026-22739/medicare-program-hospital-outpatient-prospective-payment-and-ambulatory-surgical-center-payment",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-22680",
+      "title": "Prohibiting Illegal Discrimination in Registered Apprenticeship Programs",
+      "type": "Rule",
+      "publication_date": "2026-11-06",
+      "agencies": [
+        "Labor Department"
+      ],
+      "track": "General AI Policy",
+      "abstract": "The Department of Labor (DOL or the Department) is issuing this final rule to remove the onerous and legally questionable affirmative action requirements that were previously imposed by the Department on Registered Apprenticeship program sponsors. This final rule also streamlines and simplifies nondiscrimination obliga",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/11/06/2026-22680/prohibiting-illegal-discrimination-in-registered-apprenticeship-programs",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-22615",
+      "title": "Proposed Priorities and Definitions-Secretary's Supplemental Priorities and Definitions",
+      "type": "Proposed Rule",
+      "publication_date": "2026-11-05",
+      "agencies": [
+        "Education Department"
+      ],
+      "track": "General AI Policy",
+      "abstract": "The Secretary proposes to amend the Notice of Final Priorities and Definitions--Secretary's Supplemental Priorities and Definitions on Evidence-Based Literacy, Education Choice, and Returning Education to the States published in the Federal Register on September 9, 2025, the Notice of Final Priority and Definitions--Se",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/11/05/2026-22615/proposed-priorities-and-definitions-secretarys-supplemental-priorities-and-definitions",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-22593",
+      "title": "Medical Devices; Hematology and Pathology Devices; Classification of the Digital Cervical Cytology Slide Imaging System With Artificial Intelligence Algorithm",
+      "type": "Rule",
+      "publication_date": "2026-11-05",
+      "agencies": [
+        "Health and Human Services Department",
+        "Food and Drug Administration"
+      ],
+      "track": "Health & Bio AI",
+      "abstract": "The Food and Drug Administration (FDA) is classifying the digital cervical cytology slide imaging system with artificial intelligence algorithm into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification o",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/11/05/2026-22593/medical-devices-hematology-and-pathology-devices-classification-of-the-digital-cervical-cytology",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-22443",
+      "title": "Streamlining Contested Adjudications in Licensing Proceedings",
+      "type": "Rule",
+      "publication_date": "2026-11-03",
+      "agencies": [
+        "Nuclear Regulatory Commission"
+      ],
+      "track": "General AI Policy",
+      "abstract": "The U.S. Nuclear Regulatory Commission (NRC, agency, or Commission) is revising the agency's rules of practice and procedure to streamline contested adjudications in NRC licensing proceedings in response to the Accelerating Deployment of Versatile, Advanced Nuclear for Clean Energy Act of 2024 (ADVANCE Act) and Executi",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/11/03/2026-22443/streamlining-contested-adjudications-in-licensing-proceedings",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-22396",
+      "title": "Pipeline Safety: Amendments to Liquefied Natural Gas Facilities",
+      "type": "Proposed Rule",
+      "publication_date": "2026-11-03",
+      "agencies": [
+        "Transportation Department",
+        "Pipeline and Hazardous Materials Safety Administration"
+      ],
+      "track": "AI Safety & Standards",
+      "abstract": "PHMSA proposes updating its regulations for liquefied natural gas (LNG) facilities to incorporate by reference the most recent industry safety standards and to make other changes to account for more than two decades of improvements and technological advancements. This rulemaking also responds to congressional mandates ",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/11/03/2026-22396/pipeline-safety-amendments-to-liquefied-natural-gas-facilities",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-22174",
+      "title": "Accreditation, Innovation, and Modernization: The Secretary's Recognition of Accrediting Agencies; Institutional Eligibility Under the Higher Education Act of 1965, as Amended; Student Assistance General Provisions",
+      "type": "Rule",
+      "publication_date": "2026-10-30",
+      "agencies": [
+        "Education Department"
+      ],
+      "track": "AI Safety & Standards",
+      "abstract": "The Department revises the existing accrediting agency recognition regulations to implement the directives set forth in Executive Order 14279, Reforming Accreditation to Strengthen Higher Education, and other Administration priorities, align the regulations more closely with statute, and reduce regulatory burden.",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/10/30/2026-22174/accreditation-innovation-and-modernization-the-secretarys-recognition-of-accrediting-agencies",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-22112",
+      "title": "Eunice Kennedy Shriver National Institute of Child Health & Human Development; Notice of Meeting",
+      "type": "Notice",
+      "publication_date": "2026-10-29",
+      "agencies": [
+        "Health and Human Services Department",
+        "National Institutes of Health"
+      ],
+      "track": "General AI Policy",
+      "abstract": "",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/10/29/2026-22112/eunice-kennedy-shriver-national-institute-of-child-health-and-human-development-notice-of-meeting",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-22047",
+      "title": "Request for Information",
+      "type": "Notice",
+      "publication_date": "2026-10-29",
+      "agencies": [
+        "Education Department"
+      ],
+      "track": "AI Safety & Standards",
+      "abstract": "NCES seeks comment on the strategic redesign of its portfolio of studies, including administrative data collections and sample surveys, both cross-sectional and longitudinal.",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/10/29/2026-22047/request-for-information",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-21989",
+      "title": "ETC Tiger Pipeline, LLC; Notice of Schedule for the Preparation of an Environmental Assessment for the Franklin Farms Project",
+      "type": "Notice",
+      "publication_date": "2026-10-28",
+      "agencies": [
+        "Energy Department",
+        "Federal Energy Regulatory Commission"
+      ],
+      "track": "General AI Policy",
+      "abstract": "",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/10/28/2026-21989/etc-tiger-pipeline-llc-notice-of-schedule-for-the-preparation-of-an-environmental-assessment-for-the",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-21966",
+      "title": "Internal Revenue Service Advisory Council; Public Meeting",
+      "type": "Notice",
+      "publication_date": "2026-10-28",
+      "agencies": [
+        "Treasury Department",
+        "Internal Revenue Service"
+      ],
+      "track": "General AI Policy",
+      "abstract": "The Internal Revenue Service Advisory Council will hold a public meeting.",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/10/28/2026-21966/internal-revenue-service-advisory-council-public-meeting",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-21948",
+      "title": "NCUA Draft 2027-2028 Budget",
+      "type": "Notice",
+      "publication_date": "2026-10-28",
+      "agencies": [
+        "National Credit Union Administration"
+      ],
+      "track": "AI Safety & Standards",
+      "abstract": "NCUA's draft \"detailed business-type budget\" is being made available for public review as required by federal statute. The proposed resources will finance the agency's annual operations and capital projects, both of which are necessary for the agency to accomplish its mission of enabling access to financial services by",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/10/28/2026-21948/ncua-draft-2027-2028-budget",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-21939",
+      "title": "Exemptions To Permit Circumvention of Access Controls on Copyrighted Works",
+      "type": "Proposed Rule",
+      "publication_date": "2026-10-28",
+      "agencies": [
+        "Library of Congress",
+        "Copyright Office, Library of Congress"
+      ],
+      "track": "Copyright & Training Data",
+      "abstract": "The United States Copyright Office is conducting the tenth triennial rulemaking proceeding under the Digital Millennium Copyright Act (\"DMCA\"), concerning temporary exemptions to the DMCA's prohibition against circumvention of technological measures that control access to copyrighted works. Having carefully considered ",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/10/28/2026-21939/exemptions-to-permit-circumvention-of-access-controls-on-copyrighted-works",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-21786",
+      "title": "Outbound Investment Security Program Regulations",
+      "type": "Proposed Rule",
+      "publication_date": "2026-10-26",
+      "agencies": [
+        "Treasury Department",
+        "Investment Security Office"
+      ],
+      "track": "General AI Policy",
+      "abstract": "This proposed rule sets forth regulations that would implement Subtitle C of the Comprehensive Outbound Investment National Security Act, which is codified at Title VIII of the Defense Production Act. The proposed rule would require United States persons to provide notification to the U.S. Department of the Treasury re",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/10/26/2026-21786/outbound-investment-security-program-regulations",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-20537",
+      "title": "Music Streaming Fraud",
+      "type": "Notice",
+      "publication_date": "2026-10-07",
+      "agencies": [
+        "Library of Congress",
+        "Copyright Office, Library of Congress"
+      ],
+      "track": "Copyright & Training Data",
+      "abstract": "Pursuant to a congressional request, the United States Copyright Office is soliciting information from the public regarding issues related to music streaming fraud.",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/10/07/2026-20537/music-streaming-fraud",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-19964",
+      "title": "The Safer Affordable Fuel-Efficient (SAFE) Vehicles Rule III for Model Years 2022 to 2031 Passenger Cars and Light Trucks",
+      "type": "Rule",
+      "publication_date": "2026-09-30",
+      "agencies": [
+        "Transportation Department",
+        "National Highway Traffic Safety Administration"
+      ],
+      "track": "AI Safety & Standards",
+      "abstract": "NHTSA, on behalf of the U.S. Department of Transportation (DOT), is substantially recalibrating the Corporate Average Fuel Economy (CAFE) program to bring the program into compliance with the law and to remove previous regulatory distortions which have induced manufacturers to make design decisions that have neither al",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/09/30/2026-19964/the-safer-affordable-fuel-efficient-safe-vehicles-rule-iii-for-model-years-2022-to-2031-passenger",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-18293",
+      "title": "Self-Regulatory Organizations; Financial Industry Regulatory Authority, Inc.; Notice of Filing of a Proposed Rule Change To Amend FINRA Rules 0150 (Application of Rules to Exempted Securities Except Municipal Securities), 2165 (Financial Exploitation of Specified Adults) and 4512 (Customer Account Information) and To Adopt FINRA Rule 2166 (Temporary Delays for Suspected Fraud)",
+      "type": "Notice",
+      "publication_date": "2026-09-09",
+      "agencies": [
+        "Securities and Exchange Commission"
+      ],
+      "track": "General AI Policy",
+      "abstract": "",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/09/09/2026-18293/self-regulatory-organizations-financial-industry-regulatory-authority-inc-notice-of-filing-of-a",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-16603",
+      "title": "Introduction to the Unified Agenda of Federal Regulatory and Deregulatory Actions-2026",
+      "type": "Notice",
+      "publication_date": "2026-08-14",
+      "agencies": [
+        "Regulatory Information Service Center"
+      ],
+      "track": "General AI Policy",
+      "abstract": "Publication of the 2026 Unified Agenda of Federal Regulatory and Deregulatory Actions represents a key component of the regulatory planning mechanism prescribed in Executive Order (\"E.O.\") 12866, \"Regulatory Planning and Review,\" (58 FR 51735, as amended) and reaffirmed in E.O. 13563, \"Improving Regulation and Regulato",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/08/14/2026-16603/introduction-to-the-unified-agenda-of-federal-regulatory-and-deregulatory-actions-2026",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-15833",
+      "title": "Medicare Program; Hospital Inpatient Prospective Payment Systems for Acute Care Hospitals (IPPS) and the Long-Term Care Hospital Prospective Payment System and Policy Changes and Fiscal Year (FY) 2027 Rates; Requirements for Quality Programs; Other Policy Changes; and Adoption of Updated Versions of Certain Health Information Technology Standards",
+      "type": "Rule",
+      "publication_date": "2026-08-04",
+      "agencies": [
+        "Health and Human Services Department",
+        "Centers for Medicare & Medicaid Services"
+      ],
+      "track": "Health & Bio AI",
+      "abstract": "This final rule will revise the Medicare hospital inpatient prospective payment systems (IPPS) for operating and capital-related costs of acute care hospitals; make changes relating to Medicare graduate medical education (GME) for teaching hospitals; update the payment policies and the annual payment rates for the Medi",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/08/04/2026-15833/medicare-program-hospital-inpatient-prospective-payment-systems-for-acute-care-hospitals-ipps-and",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-14439",
+      "title": "Establishing a Fixed Time Period of Admission and an Extension of Stay Procedure for Nonimmigrant Academic Students, Exchange Visitors, and Representatives of Foreign Information Media",
+      "type": "Rule",
+      "publication_date": "2026-07-17",
+      "agencies": [
+        "Homeland Security Department"
+      ],
+      "track": "General AI Policy",
+      "abstract": "The Department of Homeland Security (DHS) is amending its regulations to change the admission period in the F, J, and I classifications from duration of status to an admission for a fixed time period, and additional changes to admission and extension requirements. This final rule will provide additional protections and",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/07/17/2026-14439/establishing-a-fixed-time-period-of-admission-and-an-extension-of-stay-procedure-for-nonimmigrant",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-14327",
+      "title": "Medicare and Medicaid Programs; CY 2027 Payment Policies Under the Physician Fee Schedule and Other Changes to Part B Payment and Coverage Policies; Medicare Shared Savings Program Requirements; and Medicare Prescription Drug Inflation Rebate Program",
+      "type": "Proposed Rule",
+      "publication_date": "2026-07-16",
+      "agencies": [
+        "Health and Human Services Department",
+        "Centers for Medicare & Medicaid Services"
+      ],
+      "track": "Health & Bio AI",
+      "abstract": "This proposed rule addresses: changes to the physician fee schedule (PFS); other changes to Medicare Part B payment policies to ensure that payment systems are updated to reflect changes in medical practice, relative value of services, and changes in the statute; codification of establishment of new policies for: the M",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/07/16/2026-14327/medicare-and-medicaid-programs-cy-2027-payment-policies-under-the-physician-fee-schedule-and-other",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-14132",
+      "title": "Enhanced Favorable Treatment for the United Arab Emirates Under the Export Administration Regulations",
+      "type": "Rule",
+      "publication_date": "2026-07-14",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "track": "Compute & Export Control",
+      "abstract": "In this final rule, the Bureau of Industry and Security (BIS) amends the Export Administration Regulations (EAR) to provide enhanced favorable treatment for the United Arab Emirates (UAE). Specifically, BIS is removing the UAE from Country Groups D:3 and D:4 and adding the UAE to Country Group A:5. More license excepti",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/07/14/2026-14132/enhanced-favorable-treatment-for-the-united-arab-emirates-under-the-export-administration",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-12440",
+      "title": "Public Notice: Design Challenge for National Memorial to Fallen Highway Workers in Work Zones",
+      "type": "Notice",
+      "publication_date": "2026-06-22",
+      "agencies": [
+        "Transportation Department",
+        "Federal Highway Administration"
+      ],
+      "track": "AI Safety & Standards",
+      "abstract": "FHWA invites detailed proposals for the design, construction, and installation of a National Fallen Highway Workers Memorial. Proposals should demonstrate both a compelling design vision and a feasible approach to implementation. This memorial will honor the American workers who have lost their lives in highway work zo",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/06/22/2026-12440/public-notice-design-challenge-for-national-memorial-to-fallen-highway-workers-in-work-zones",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-12404",
+      "title": "Self-Regulatory Organizations; NYSE Arca, Inc.; Notice of Filing and Immediate Effectiveness of Proposed Rule Changes To Amend Certain Representations Relating to United States Copper Index Fund",
+      "type": "Notice",
+      "publication_date": "2026-06-22",
+      "agencies": [
+        "Securities and Exchange Commission"
+      ],
+      "track": "General AI Policy",
+      "abstract": "",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/06/22/2026-12404/self-regulatory-organizations-nyse-arca-inc-notice-of-filing-and-immediate-effectiveness-of-proposed",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-09266",
+      "title": "Extension of Compliance Dates for Nondiscrimination on the Basis of Disability; Accessibility of Web Content and Mobile Applications of Recipients of Departmental Financial Assistance",
+      "type": "Rule",
+      "publication_date": "2026-05-11",
+      "agencies": [
+        "Health and Human Services Department"
+      ],
+      "track": "General AI Policy",
+      "abstract": "By this interim final rule (\"IFR\"), the Department of Health and Human Services (\"Department\") is revising the Department's regulations implementing section 504 of the Rehabilitation Act (\"section 504\") to extend the compliance dates for the requirements for web content and mobile application (\"app\") accessibility that",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/05/11/2026-09266/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-07663",
+      "title": "Extension of Compliance Dates for Nondiscrimination on the Basis of Disability; Accessibility of Web Information and Services of State and Local Government Entities",
+      "type": "Rule",
+      "publication_date": "2026-04-20",
+      "agencies": [
+        "Justice Department"
+      ],
+      "track": "General AI Policy",
+      "abstract": "By this Interim Final Rule (\"IFR\"), the Department of Justice (\"Department\") is revising the regulations implementing title II of the Americans with Disabilities Act (\"ADA\") to extend the compliance dates for the requirements for web content and mobile application (\"app\") accessibility that were adopted on April 24, 20",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/04/20/2026-07663/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-07087",
+      "title": "Final Priority and Definitions-Secretary's Supplemental Priority and Definitions on Advancing Artificial Intelligence in Education",
+      "type": "Rule",
+      "publication_date": "2026-04-13",
+      "agencies": [
+        "Education Department"
+      ],
+      "track": "General AI Policy",
+      "abstract": "The Department of Education (Department) announces one priority and related definitions for use in currently authorized discretionary grant programs or programs that may be authorized in the future. The Secretary may choose to use an entire priority for a grant program or a particular competition or use one or more of ",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/04/13/2026-07087/final-priority-and-definitions-secretarys-supplemental-priority-and-definitions-on-advancing",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2026-00789",
+      "title": "Revision to License Review Policy for Advanced Computing Commodities",
+      "type": "Rule",
+      "publication_date": "2026-01-15",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "track": "Compute & Export Control",
+      "abstract": "The Bureau of Industry and Security (BIS) is revising its license review policy for exports of certain semiconductors to China and Macau--changing it from a presumption of denial to a case-by-case review. The semiconductors covered by this rule are the Nvidia H200 and its equivalents, as well as less advanced chips--pr",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/01/15/2026-00789/revision-to-license-review-policy-for-advanced-computing-commodities",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2025-23896",
+      "title": "Health Data, Technology, and Interoperability: ASTP/ONC Deregulatory Actions To Unleash Prosperity",
+      "type": "Proposed Rule",
+      "publication_date": "2025-12-29",
+      "agencies": [
+        "Health and Human Services Department"
+      ],
+      "track": "Health & Bio AI",
+      "abstract": "This proposed rule focuses on deregulatory actions identified in HHS regulations regarding Health information technology standards, implementation specifications, and certification criteria and certification programs for health information technology, and information blocking. This proposed rule seeks to reduce burden,",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2025/12/29/2025-23896/health-data-technology-and-interoperability-astponc-deregulatory-actions-to-unleash-prosperity",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2025-21665",
+      "title": "Launching the Genesis Mission",
+      "type": "Presidential Document",
+      "publication_date": "2025-11-28",
+      "agencies": [
+        "Executive Office of the President"
+      ],
+      "track": "General AI Policy",
+      "abstract": "",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2025/11/28/2025-21665/launching-the-genesis-mission",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2025-17893",
+      "title": "Additions and Revisions to the Entity List",
+      "type": "Rule",
+      "publication_date": "2025-09-16",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "track": "Compute & Export Control",
+      "abstract": "In this rule, the Bureau of Industry and Security (BIS) amends the Export Administration Regulations (EAR) by adding 32 entities to the Entity List. These entries are listed on the Entity List under the destination of China, People's Republic of (China) (23), India, (1), Iran (1), Singapore (1), Taiwan (1), Turkey (3),",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2025/09/16/2025-17893/additions-and-revisions-to-the-entity-list",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2025-08853",
+      "title": "Senior Executive Service Positions That Were Career Reserved During Calendar Year 2024",
+      "type": "Notice",
+      "publication_date": "2025-05-20",
+      "agencies": [
+        "Personnel Management Office"
+      ],
+      "track": "General AI Policy",
+      "abstract": "This gives notice of all positions in the Senior Executive Service (SES) that were career reserved during calendar year 2024.",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2025/05/20/2025-08853/senior-executive-service-positions-that-were-career-reserved-during-calendar-year-2024",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2025-06836",
+      "title": "Ensuring National Security and Economic Resilience Through Section 232 Actions on Processed Critical Minerals and Derivative Products",
+      "type": "Presidential Document",
+      "publication_date": "2025-04-18",
+      "agencies": [
+        "Executive Office of the President"
+      ],
+      "track": "General AI Policy",
+      "abstract": "",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2025/04/18/2025-06836/ensuring-national-security-and-economic-resilience-through-section-232-actions-on-processed-critical",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2024-31214",
+      "title": "Energy Conservation Program: Energy Conservation Standards for Commercial Refrigerators, Freezers, and Refrigerator-Freezers",
+      "type": "Rule",
+      "publication_date": "2025-01-21",
+      "agencies": [
+        "Energy Department"
+      ],
+      "track": "Consumer & Enforcement",
+      "abstract": "The Energy Policy and Conservation Act, as amended (\"EPCA\"), prescribes energy conservation standards for various consumer products and certain commercial and industrial equipment, including commercial refrigerators, freezers, and refrigerator-freezers (\"commercial refrigeration equipment\" or \"CRE\"). EPCA also requires",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2025/01/21/2024-31214/energy-conservation-program-energy-conservation-standards-for-commercial-refrigerators-freezers-and",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2025-01395",
+      "title": "Advancing United States Leadership in Artificial Intelligence Infrastructure",
+      "type": "Presidential Document",
+      "publication_date": "2025-01-17",
+      "agencies": [
+        "Executive Office of the President"
+      ],
+      "track": "General AI Policy",
+      "abstract": "",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2025/01/17/2025-01395/advancing-united-states-leadership-in-artificial-intelligence-infrastructure",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2025-00711",
+      "title": "Implementation of Additional Due Diligence Measures for Advanced Computing Integrated Circuits; Amendments and Clarifications; and Extension of Comment Period",
+      "type": "Rule",
+      "publication_date": "2025-01-16",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "track": "Compute & Export Control",
+      "abstract": "BIS is revising the Export Administration Regulations (EAR) in response to requests from the public to provide additional due diligence procedures regarding advanced computing integrated circuits (ICs). This interim final rule (IFR) will protect the national security of the United States and assist foundries and Outsou",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2025/01/16/2025-00711/implementation-of-additional-due-diligence-measures-for-advanced-computing-integrated-circuits",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2025-00592",
+      "title": "Securing the Information and Communications Technology and Services Supply Chain: Connected Vehicles",
+      "type": "Rule",
+      "publication_date": "2025-01-16",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "track": "Compute & Export Control",
+      "abstract": "This final rule, published by the Department of Commerce's (Department) Bureau of Industry and Security (BIS), sets forth regulations and procedures to address undue or unacceptable risks to national security and U.S. persons posed by classes of transactions involving information and communications technology and servi",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2025/01/16/2025-00592/securing-the-information-and-communications-technology-and-services-supply-chain-connected-vehicles",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2025-00636",
+      "title": "Framework for Artificial Intelligence Diffusion",
+      "type": "Rule",
+      "publication_date": "2025-01-15",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "track": "Compute & Export Control",
+      "abstract": "With this interim final rule, the Commerce Department's Bureau of Industry and Security (BIS) revises the Export Administration Regulations' (EAR) controls on advanced computing integrated circuits (ICs) and adds a new control on artificial intelligence (AI) model weights for certain advanced closed-weight dual-use AI ",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2025/01/15/2025-00636/framework-for-artificial-intelligence-diffusion",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2024-31486",
+      "title": "Preventing Access to U.S. Sensitive Personal Data and Government-Related Data by Countries of Concern or Covered Persons",
+      "type": "Rule",
+      "publication_date": "2025-01-08",
+      "agencies": [
+        "Justice Department"
+      ],
+      "track": "General AI Policy",
+      "abstract": "The Department of Justice is issuing a final rule to implement Executive Order 14117 of February 28, 2024 (Preventing Access to Americans' Bulk Sensitive Personal Data and United States Government- Related Data by Countries of Concern), by prohibiting and restricting certain data transactions with certain countries or ",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2025/01/08/2024-31486/preventing-access-to-us-sensitive-personal-data-and-government-related-data-by-countries-of-concern",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2024-30983",
+      "title": "HIPAA Security Rule To Strengthen the Cybersecurity of Electronic Protected Health Information",
+      "type": "Proposed Rule",
+      "publication_date": "2025-01-06",
+      "agencies": [
+        "Health and Human Services Department"
+      ],
+      "track": "Health & Bio AI",
+      "abstract": "The Department of Health and Human Services (HHS or \"Department\") is issuing this notice of proposed rulemaking (NPRM) to solicit comment on its proposal to modify the Security Standards for the Protection of Electronic Protected Health Information (\"Security Rule\") under the Health Insurance Portability and Accountabi",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2025/01/06/2024-30983/hipaa-security-rule-to-strengthen-the-cybersecurity-of-electronic-protected-health-information",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2024-31242",
+      "title": "Practice and Procedure: Rules of General Application, Safeguards, Antidumping and Countervailing Duty Investigations, and Section 337 Adjudication and Enforcement",
+      "type": "Rule",
+      "publication_date": "2025-01-03",
+      "agencies": [
+        "International Trade Commission"
+      ],
+      "track": "Consumer & Enforcement",
+      "abstract": "The United States International Trade Commission (\"Commission\") amends its Rules of Practice and Procedure concerning rules of general application, safeguards, antidumping and countervailing duty investigations, and section 337 adjudication and enforcement. The amendments are necessary to make certain technical correct",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2025/01/03/2024-31242/practice-and-procedure-rules-of-general-application-safeguards-antidumping-and-countervailing-duty",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2024-28335",
+      "title": "Securing the Information and Communications Technology and Services Supply Chain",
+      "type": "Rule",
+      "publication_date": "2024-12-06",
+      "agencies": [
+        "Commerce Department"
+      ],
+      "track": "General AI Policy",
+      "abstract": "On January 19, 2021, the Department of Commerce (Department) issued an interim final rule establishing procedures for its review of transactions involving information and communications technology and services (ICTS) designed, developed, manufactured, or supplied by persons owned by, controlled by, or subject to the ju",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2024/12/06/2024-28335/securing-the-information-and-communications-technology-and-services-supply-chain",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2024-28270",
+      "title": "Foreign-Produced Direct Product Rule Additions, and Refinements to Controls for Advanced Computing and Semiconductor Manufacturing Items",
+      "type": "Rule",
+      "publication_date": "2024-12-05",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "track": "Compute & Export Control",
+      "abstract": "In this interim final rule (IFR), the Bureau of Industry and Security (BIS) makes changes to the Export Administration Regulations (EAR) controls for certain advanced computing items, supercomputers, and semiconductor manufacturing equipment, which includes adding new controls for certain semiconductor manufacturing eq",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2024/12/05/2024-28270/foreign-produced-direct-product-rule-additions-and-refinements-to-controls-for-advanced-computing",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2024-28267",
+      "title": "Additions and Modifications to the Entity List; Removals From the Validated End-User (VEU) Program",
+      "type": "Rule",
+      "publication_date": "2024-12-05",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "track": "Compute & Export Control",
+      "abstract": "In this final rule, the Bureau of Industry and Security (BIS) amends the Export Administration Regulations (EAR) by adding 140 entities to the Entity List. These entries are listed on the Entity List under the destinations of China, People's Republic of (China), Japan, South Korea, and Singapore and have been determine",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2024/12/05/2024-28267/additions-and-modifications-to-the-entity-list-removals-from-the-validated-end-user-veu-program",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2024-28423",
+      "title": "Public Briefing on Changes to Advanced Computing and Semiconductor Manufacturing Items",
+      "type": "Rule",
+      "publication_date": "2024-12-04",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "track": "Compute & Export Control",
+      "abstract": "On December 2, 2024, the Office of the Federal Register posted for public inspection two related Bureau of Industry and Security (BIS) rules: an interim final rule, \"Foreign-Produced Direct Product Rule Additions, and Refinements to Controls for Advanced Computing and Semiconductor Manufacturing Items,\" (RIN 0694-AJ74)",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2024/12/04/2024-28423/public-briefing-on-changes-to-advanced-computing-and-semiconductor-manufacturing-items",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2024-25422",
+      "title": "Provisions Pertaining to U.S. Investments in Certain National Security Technologies and Products in Countries of Concern",
+      "type": "Rule",
+      "publication_date": "2024-11-15",
+      "agencies": [
+        "Treasury Department",
+        "Investment Security Office"
+      ],
+      "track": "General AI Policy",
+      "abstract": "This final rule sets forth the regulations that implement Executive Order 14105 of August 9, 2023, \"Addressing United States Investments in Certain National Security Technologies and Products in Countries of Concern,\" which declares a national emergency to address the threat to the United States posed by countries of c",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2024/11/15/2024-25422/provisions-pertaining-to-us-investments-in-certain-national-security-technologies-and-products-in",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2024-24582",
+      "title": "Provisions Pertaining to Preventing Access to U.S. Sensitive Personal Data and Government-Related Data by Countries of Concern or Covered Persons",
+      "type": "Proposed Rule",
+      "publication_date": "2024-10-29",
+      "agencies": [
+        "Justice Department"
+      ],
+      "track": "General AI Policy",
+      "abstract": "The Department of Justice proposes a rule to implement Executive Order 14117 of February 28, 2024 (Preventing Access to Americans' Bulk Sensitive Personal Data and United States Government- Related Data by Countries of Concern), by prohibiting and restricting certain data transactions with certain countries or persons.",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2024/10/29/2024-24582/provisions-pertaining-to-preventing-access-to-us-sensitive-personal-data-and-government-related-data",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2024-24563",
+      "title": "Exemption to Prohibition on Circumvention of Copyright Protection Systems for Access Control Technologies",
+      "type": "Rule",
+      "publication_date": "2024-10-28",
+      "agencies": [
+        "Library of Congress",
+        "Copyright Office, Library of Congress"
+      ],
+      "track": "Copyright & Training Data",
+      "abstract": "In this final rule, the Librarian of Congress adopts exemptions to the provision of the Digital Millennium Copyright Act (\"DMCA\") that prohibits circumvention of technological measures that control access to copyrighted works. As required under the statute, the Register of Copyrights, following a public proceeding, sub",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2024/10/28/2024-24563/exemption-to-prohibition-on-circumvention-of-copyright-protection-systems-for-access-control",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2024-23857",
+      "title": "Advanced Manufacturing Investment Credit Rules Under Sections 48D and 50",
+      "type": "Rule",
+      "publication_date": "2024-10-23",
+      "agencies": [
+        "Treasury Department",
+        "Internal Revenue Service"
+      ],
+      "track": "Compute & Export Control",
+      "abstract": "This document contains final regulations to implement the advanced manufacturing investment credit established by the CHIPS Act of 2022 to incentivize the manufacture of semiconductors and semiconductor manufacturing equipment within the United States. The final regulations adopt with certain modifications rules propos",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2024/10/23/2024-23857/advanced-manufacturing-investment-credit-rules-under-sections-48d-and-50",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2024-22767",
+      "title": "Rytr LLC; Analysis of Proposed Consent Order To Aid Public Comment",
+      "type": "Notice",
+      "publication_date": "2024-10-03",
+      "agencies": [
+        "Federal Trade Commission"
+      ],
+      "track": "Consumer & Enforcement",
+      "abstract": "The consent agreement in this matter settles alleged violations of Federal law prohibiting unfair or deceptive acts or practices. The attached Analysis of Proposed Consent Order to Aid Public Comment describes both the allegations in the complaint and the terms of the consent order--embodied in the consent agreement--t",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2024/10/03/2024-22767/rytr-llc-analysis-of-proposed-consent-order-to-aid-public-comment",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2024-22587",
+      "title": "Expansion of Validated End User Authorization: Data Center Validated End User Authorization",
+      "type": "Rule",
+      "publication_date": "2024-10-02",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "track": "Compute & Export Control",
+      "abstract": "In this rule, the Department of Commerce, Bureau of Industry and Security (BIS), amends the Export Administration Regulations (EAR) to expand the Validated End User Authorization (VEU) program to include VEU Authorization for data centers located in specified destinations (\"Data Center VEU\" or \"Data Center VEU Authoriz",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2024/10/02/2024-22587/expansion-of-validated-end-user-authorization-data-center-validated-end-user-authorization",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2024-19633",
+      "title": "Commerce Control List Additions and Revisions; Implementation of Controls on Advanced Technologies Consistent With Controls Implemented by International Partners",
+      "type": "Rule",
+      "publication_date": "2024-09-06",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "track": "Compute & Export Control",
+      "abstract": "The Bureau of Industry and Security (BIS) is implementing export controls on several semiconductor, quantum, and additive manufacturing items for national security and foreign policy reasons. This rule adds new Export Control Classification Numbers (ECCNs) to the Commerce Control List, revises existing ECCNs, adds a ne",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2024/09/06/2024-19633/commerce-control-list-additions-and-revisions-implementation-of-controls-on-advanced-technologies",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2024-13923",
+      "title": "Provisions Pertaining to U.S. Investments in Certain National Security Technologies and Products in Countries of Concern",
+      "type": "Proposed Rule",
+      "publication_date": "2024-07-05",
+      "agencies": [
+        "Treasury Department",
+        "Investment Security Office"
+      ],
+      "track": "General AI Policy",
+      "abstract": "This proposed rule sets forth regulations that would implement Executive Order 14105 of August 9, 2023, \"Addressing United States Investments in Certain National Security Technologies and Products in Countries of Concern,\" which declares a national emergency to address the threat to the United States posed by countries",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2024/07/05/2024-13923/provisions-pertaining-to-us-investments-in-certain-national-security-technologies-and-products-in",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2024-13379",
+      "title": "Networking and Information Technology Research and Development Request for Information on Digital Twins Research and Development",
+      "type": "Notice",
+      "publication_date": "2024-06-18",
+      "agencies": [
+        "National Science Foundation"
+      ],
+      "track": "General AI Policy",
+      "abstract": "On behalf of Office of Science and Technology Policy (OSTP), the NITRD National Coordination Office seeks public input for the creation of a National Digital Twins R&D Strategic Plan. The Plan will act as an organizing national document, providing guidance for government investments in digital twins related research an",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2024/06/18/2024-13379/networking-and-information-technology-research-and-development-request-for-information-on-digital",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2024-09205",
+      "title": "Senior Executive Service Positions That Were Career Reserved During Calendar Year 2023",
+      "type": "Notice",
+      "publication_date": "2024-05-22",
+      "agencies": [
+        "Personnel Management Office"
+      ],
+      "track": "General AI Policy",
+      "abstract": "This notice publishes a consolidated list of all positions in the Senior Executive Service (SES) that were career reserved during calendar year 2023.",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2024/05/22/2024-09205/senior-executive-service-positions-that-were-career-reserved-during-calendar-year-2023",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2024-09203",
+      "title": "Senior Executive Service Positions That Were Career Reserved During Calendar Year 2022",
+      "type": "Notice",
+      "publication_date": "2024-05-22",
+      "agencies": [
+        "Personnel Management Office"
+      ],
+      "track": "General AI Policy",
+      "abstract": "This notice publishes a consolidated list of all positions in the Senior Executive Service (SES) that were career reserved during calendar year 2022.",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2024/05/22/2024-09203/senior-executive-service-positions-that-were-career-reserved-during-calendar-year-2022",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2024-10485",
+      "title": "Additions of Entities to the Entity List",
+      "type": "Rule",
+      "publication_date": "2024-05-14",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "track": "Compute & Export Control",
+      "abstract": "In this final rule, the Bureau of Industry and Security (BIS) amends the Export Administration Regulations (EAR) by adding 37 entities under 37 entries to the Entity List. These entries are listed on the Entity List under the destinations of the People's Republic of China (China) and have been determined by the U.S. Go",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2024/05/14/2024-10485/additions-of-entities-to-the-entity-list",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2024-09233",
+      "title": "New Source Performance Standards for Greenhouse Gas Emissions From New, Modified, and Reconstructed Fossil Fuel-Fired Electric Generating Units; Emission Guidelines for Greenhouse Gas Emissions From Existing Fossil Fuel-Fired Electric Generating Units; and Repeal of the Affordable Clean Energy Rule",
+      "type": "Rule",
+      "publication_date": "2024-05-09",
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "track": "General AI Policy",
+      "abstract": "The Environmental Protection Agency (EPA) is finalizing multiple actions under section 111 of the Clean Air Act (CAA) addressing greenhouse gas (GHG) emissions from fossil fuel-fired electric generating units (EGUs). First, the EPA is finalizing the repeal of the Affordable Clean Energy (ACE) Rule. Second, the EPA is f",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2024/05/09/2024-09233/new-source-performance-standards-for-greenhouse-gas-emissions-from-new-modified-and-reconstructed",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2024-09171",
+      "title": "Non-Compete Clause Rule",
+      "type": "Rule",
+      "publication_date": "2024-05-07",
+      "agencies": [
+        "Federal Trade Commission"
+      ],
+      "track": "Consumer & Enforcement",
+      "abstract": "Pursuant to the Federal Trade Commission Act (\"FTC Act\"), the Federal Trade Commission (\"Commission\") is issuing the Non- Compete Clause Rule (\"the final rule\"). The final rule provides that it is an unfair method of competition for persons to, among other things, enter into non-compete clauses (\"non-competes\") with wo",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2024/05/07/2024-09171/non-compete-clause-rule",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2024-07413",
+      "title": "Revisions and Confidentiality Determinations for Data Elements Under the Greenhouse Gas Reporting Rule",
+      "type": "Rule",
+      "publication_date": "2024-04-25",
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "track": "General AI Policy",
+      "abstract": "The EPA is amending specific provisions in the Greenhouse Gas Reporting Rule to improve data quality and consistency. This action updates the General Provisions to reflect revised global warming potentials; expands reporting to additional sectors; improves the calculation, recordkeeping, and reporting requirements by u",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2024/04/25/2024-07413/revisions-and-confidentiality-determinations-for-data-elements-under-the-greenhouse-gas-reporting",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2024-07480",
+      "title": "Energy Conservation Program: Energy Conservation Standards for Distribution Transformers",
+      "type": "Rule",
+      "publication_date": "2024-04-22",
+      "agencies": [
+        "Energy Department"
+      ],
+      "track": "Consumer & Enforcement",
+      "abstract": "The Energy Policy and Conservation Act, as amended (EPCA), prescribes energy conservation standards for various consumer products and certain commercial and industrial equipment, including distribution transformers. EPCA also requires the U.S. Department of Energy (DOE) to periodically review its existing standards to ",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2024/04/22/2024-07480/energy-conservation-program-energy-conservation-standards-for-distribution-transformers",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2024-06809",
+      "title": "Greenhouse Gas Emissions Standards for Heavy-Duty Vehicles-Phase 3",
+      "type": "Rule",
+      "publication_date": "2024-04-22",
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "track": "General AI Policy",
+      "abstract": "The Environmental Protection Agency (EPA) is promulgating new greenhouse gas (GHG) emissions standards for model year (MY) 2032 and later heavy-duty highway vehicles that phase in starting as early MY 2027 for certain vehicle categories. The phase in revises certain MY 2027 GHG standards that were established previousl",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2024/04/22/2024-06809/greenhouse-gas-emissions-standards-for-heavy-duty-vehicles-phase-3",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2024-06214",
+      "title": "Multi-Pollutant Emissions Standards for Model Years 2027 and Later Light-Duty and Medium-Duty Vehicles",
+      "type": "Rule",
+      "publication_date": "2024-04-18",
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "track": "General AI Policy",
+      "abstract": "Under the Clean Air Act, the Environmental Protection Agency (EPA) is establishing new, more protective emissions standards for criteria pollutants and greenhouse gases (GHG) for light-duty vehicles and Class 2b and 3 (\"medium-duty\") vehicles that will phase-in over model years 2027 through 2032. In addition, EPA is fi",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2024/04/18/2024-06214/multi-pollutant-emissions-standards-for-model-years-2027-and-later-light-duty-and-medium-duty",
+      "cfr_references": []
+    },
+    {
+      "document_number": "2024-07004",
+      "title": "Implementation of Additional Export Controls: Certain Advanced Computing Items; Supercomputer and Semiconductor End Use; Updates and Corrections; and Export Controls on Semiconductor Manufacturing Items; Corrections and Clarifications",
+      "type": "Rule",
+      "publication_date": "2024-04-04",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "track": "Compute & Export Control",
+      "abstract": "On October 25, 2023, the Bureau of Industry and Security (BIS) published in the Federal Register the interim final rules (IFR), \"Export Controls on Semiconductor Manufacturing Items\" (SME IFR) and \"Implementation of Additional Export Controls: Certain Advanced Computing Items; Supercomputer and Semiconductor End Use; U",
+      "comments_close_on": null,
+      "days_to_comment_close": null,
+      "effective_on": null,
+      "days_to_effective": null,
+      "html_url": "https://www.federalregister.gov/documents/2024/04/04/2024-07004/implementation-of-additional-export-controls-certain-advanced-computing-items-supercomputer-and",
+      "cfr_references": []
+    }
+  ]
+}

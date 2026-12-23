@@ -1,0 +1,91 @@
+"""Offline unit tests for D1 CrawlLedger."""
+
+from __future__ import annotations
+
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+import collector  # noqa: E402
+
+
+class TestCrawlLedger(unittest.TestCase):
+    def test_parse_robots_bot_override_and_wildcard(self) -> None:
+        robots = """
+        # Comment line
+        User-agent: *
+        Allow: /
+
+        User-agent: GPTBot
+        Disallow: /
+
+        User-agent: ClaudeBot
+        Disallow: /private/
+        """
+        parsed = collector.parse_robots_txt(robots, ["GPTBot", "ClaudeBot", "OAI-SearchBot"])
+        self.assertEqual(parsed["GPTBot"], "disallow")
+        self.assertEqual(parsed["ClaudeBot"], "partial")
+        self.assertEqual(parsed["OAI-SearchBot"], "allow")
+
+    def test_diff_snapshots_detects_policy_change(self) -> None:
+        prev = {
+            "example.com": {
+                "policy_sha256": "oldhash",
+                "bot_policies": {"GPTBot": "allow"},
+                "llms_txt_present": False,
+                "llms_txt_sha256": None,
+                "tdmrep_present": False,
+                "tdmrep_sha256": None,
+                "agent_json_present": False,
+                "agent_json_sha256": None,
+            }
+        }
+        cur = [
+            {
+                "domain": "example.com",
+                "category": "ai_labs",
+                "reachable": True,
+                "policy_sha256": "newhash",
+                "bot_policies": {"GPTBot": "disallow"},
+                "llms_txt": {"present": True, "sha256": "abc"},
+                "tdmrep": {"present": False, "sha256": None},
+                "agent_json": {"present": False, "sha256": None},
+            }
+        ]
+        diffs = collector.diff_snapshots(prev, cur, "2026-12-23")
+        self.assertEqual(len(diffs), 1)
+        self.assertIn("bot_policies", diffs[0]["changed_fields"])
+        self.assertIn("llms_txt_presence", diffs[0]["changed_fields"])
+
+    def test_render_html_contains_kpis(self) -> None:
+        payload = {
+            "generated_at": "2026-12-23T00:00:00Z",
+            "summary": {
+                "domains_scanned": 1,
+                "reachable_count": 1,
+                "strict_block_count": 1,
+                "llms_txt_count": 0,
+                "tdmrep_count": 0,
+                "agent_json_count": 0,
+                "diffs_today": 0,
+            },
+            "domains": [
+                {
+                    "domain": "example.com",
+                    "category": "ai_labs",
+                    "bot_policies": {"GPTBot": "disallow", "ClaudeBot": "allow", "OAI-SearchBot": "allow"},
+                    "llms_txt": {"present": False},
+                    "tdmrep": {"present": False},
+                    "agent_json": {"present": False},
+                    "policy_sha256": "1234567890abcdef",
+                }
+            ],
+        }
+        out = collector.render_html(payload)
+        self.assertIn("CrawlLedger", out)
+        self.assertIn("example.com", out)
+
+
+if __name__ == "__main__":
+    unittest.main()

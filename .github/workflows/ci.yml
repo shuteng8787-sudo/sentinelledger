@@ -1,0 +1,35 @@
+name: SentinelLedger CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Test D1 (CrawlLedger)
+        run: python -m unittest discover -s d1-crawl-ledger/tests -v
+
+      - name: Test D2 (ExploitPulse)
+        run: python -m unittest discover -s d2-exploit-pulse/tests -v
+
+      - name: Test D3 (RegDiff)
+        run: python -m unittest discover -s d3-reg-diff/tests -v
+
+      - name: Test Unified Edge Worker
+        run: node --test edge-worker/test/worker.test.js

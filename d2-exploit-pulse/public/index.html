@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>D2 · ExploitPulse — AI Stack Exploit Velocity</title>
+<style>
+  :root { color-scheme:dark; --bg:#0b1018; --card:#121926; --line:#233047; --text:#e6edf7; --muted:#8fa3bf; --accent:#4da3ff; }
+  body { margin:0; font-family:system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--text); }
+  .wrap { max-width:1180px; margin:0 auto; padding:28px 18px 56px; }
+  a { color:var(--accent); text-decoration:none; }
+  .kpi { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; margin:18px 0 22px; }
+  .box { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px; }
+  .box small { color:var(--muted); display:block; font-size:12px; }
+  .box strong { font-size:1.35rem; }
+  .tbl-wrap { overflow-x:auto; background:var(--card); border:1px solid var(--line); border-radius:12px; }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th, td { padding:9px 10px; border-bottom:1px solid var(--line); text-align:left; }
+  th { color:var(--muted); background:#0f1623; white-space:nowrap; }
+  code { color:#9bd1ff; }
+  footer { margin-top:18px; color:var(--muted); font-size:12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p><a href="../">← SentinelLedger Home</a></p>
+  <h1>D2 · ExploitPulse — AI Production-Stack Exploit Velocity</h1>
+  <p style="color:var(--muted)">Monitors 30 core AI stack packages (PyPI &amp; npm) against OSV.dev advisories, CISA KEV, and FIRST EPSS velocity spikes. Generated: 2026-12-23T01:09:12Z</p>
+  <div class="kpi">
+    <div class="box"><small>Packages Monitored</small><strong>30</strong></div>
+    <div class="box"><small>Advisories (2024+)</small><strong>150</strong></div>
+    <div class="box"><small>Unique CVEs</small><strong>115</strong></div>
+    <div class="box"><small>CISA KEV Hits</small><strong>1</strong></div>
+    <div class="box"><small>High EPSS (≥10%)</small><strong>3</strong></div>
+    <div class="box"><small>Velocity Spikes</small><strong>0</strong></div>
+  </div>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>CVE / ID</th><th>Package</th><th>EPSS</th><th>Delta</th><th>KEV</th><th>Spike</th><th>Fixed</th><th>Published</th><th>Summary</th></tr></thead>
+      <tbody><tr><td><code>CVE-2026-0770</code></td><td><strong>PyPI:langflow</strong></td><td>62.56%</td><td>-</td><td>KEV</td><td>-</td><td>-</td><td>2026-07-07</td><td>Langflow affected by Remote Code Execution via validate_code() exec()</td></tr>
+<tr><td><code>CVE-2026-21445</code></td><td><strong>PyPI:langflow</strong></td><td>35.04%</td><td>-</td><td>-</td><td>-</td><td>1.7.1</td><td>2026-07-07</td><td>Langflow Missing Authentication on Critical API Endpoints</td></tr>
+<tr><td><code>CVE-2024-8309</code></td><td><strong>PyPI:langchain</strong></td><td>13.63%</td><td>-</td><td>-</td><td>-</td><td>0.2.0</td><td>2026-07-07</td><td>Langchain SQL Injection vulnerability</td></tr>
+<tr><td><code>CVE-2025-68477</code></td><td><strong>PyPI:langflow</strong></td><td>6.75%</td><td>-</td><td>-</td><td>-</td><td>1.7.1</td><td>2026-07-07</td><td>Langflow vulnerable to Server-Side Request Forgery</td></tr>
+<tr><td><code>CVE-2026-8505</code></td><td><strong>PyPI:langflow</strong></td><td>3.46%</td><td>-</td><td>-</td><td>-</td><td>1.9.1</td><td>2026-10-15</td><td>Langflow: Unauthenticated Flow Execution via Webhook Authentication Bypass</td></tr>
+<tr><td><code>CVE-2026-8505</code></td><td><strong>PyPI:langflow</strong></td><td>3.46%</td><td>-</td><td>-</td><td>-</td><td>1.9.1</td><td>2026-10-05</td><td>Langflow: Unauthenticated Flow Execution via Webhook Authentication Bypass</td></tr>
+<tr><td><code>CVE-2026-54236</code></td><td><strong>PyPI:vllm</strong></td><td>2.89%</td><td>-</td><td>-</td><td>-</td><td>-</td><td>2026-07-13</td><td>vLLM: incomplete CVE-2026-22778 fix leaks PIL repr addresses via Anthropic router</td></tr>
+<tr><td><code>CVE-2024-3571</code></td><td><strong>PyPI:langchain</strong></td><td>1.86%</td><td>-</td><td>-</td><td>-</td><td>0.0.353</td><td>2026-07-07</td><td>langchain vulnerable to path traversal</td></tr>
+<tr><td><code>CVE-2025-6984</code></td><td><strong>PyPI:langchain-community</strong></td><td>1.80%</td><td>-</td><td>-</td><td>-</td><td>0.3.27</td><td>2026-07-07</td><td>Langchain Community Vulnerable to XML External Entity (XXE) Attacks</td></tr>
+<tr><td><code>CVE-2024-48061</code></td><td><strong>PyPI:langflow</strong></td><td>1.54%</td><td>-</td><td>-</td><td>-</td><td>-</td><td>2026-07-07</td><td>Langflow vulnerable to remote code execution</td></tr>
+<tr><td><code>CVE-2026-105697</code></td><td><strong>PyPI:langflow</strong></td><td>1.49%</td><td>-</td><td>-</td><td>-</td><td>1.10.3</td><td>2026-10-15</td><td>Langflow: OS command injection (RCE) via arbitrary command in MCP stdio server configuration</td></tr>
+<tr><td><code>CVE-2026-105697</code></td><td><strong>PyPI:langflow</strong></td><td>1.49%</td><td>-</td><td>-</td><td>-</td><td>1.10.3</td><td>2026-10-07</td><td>Langflow: OS command injection (RCE) via arbitrary command in MCP stdio server configuration</td></tr>
+<tr><td><code>CVE-2026-22807</code></td><td><strong>PyPI:vllm</strong></td><td>1.05%</td><td>-</td><td>-</td><td>-</td><td>0.14.0</td><td>2026-07-07</td><td>vLLM affected by RCE via auto_map dynamic module loading during model initialization</td></tr>
+<tr><td><code>CVE-2025-62164</code></td><td><strong>PyPI:vllm</strong></td><td>0.98%</td><td>-</td><td>-</td><td>-</td><td>0.11.1</td><td>2026-07-07</td><td>vLLM deserialization vulnerability leading to DoS and potential RCE</td></tr>
+<tr><td><code>CVE-2024-9277</code></td><td><strong>PyPI:langflow</strong></td><td>0.95%</td><td>-</td><td>-</td><td>-</td><td>-</td><td>2026-07-07</td><td>Inefficient Regular Expression Complexity in langflow</td></tr>
+<tr><td><code>CVE-2026-10561</code></td><td><strong>PyPI:langflow</strong></td><td>0.82%</td><td>-</td><td>-</td><td>-</td><td>1.10.1</td><td>2026-10-15</td><td>Langflow: PythonREPLComponent executes unsandboxed Python code, enabling authenticated RCE and </td></tr>
+<tr><td><code>CVE-2026-10561</code></td><td><strong>PyPI:langflow</strong></td><td>0.82%</td><td>-</td><td>-</td><td>-</td><td>1.10.1</td><td>2026-10-06</td><td>Langflow: PythonREPLComponent executes unsandboxed Python code, enabling authenticated RCE and </td></tr>
+<tr><td><code>CVE-2026-51886</code></td><td><strong>PyPI:langflow</strong></td><td>0.77%</td><td>-</td><td>-</td><td>-</td><td>1.10.1</td><td>2026-10-15</td><td>Langflow: Title Authenticated Remote Code Execution in  validate_code  via Malicious Decorators</td></tr>
+<tr><td><code>CVE-2026-51886</code></td><td><strong>PyPI:langflow</strong></td><td>0.77%</td><td>-</td><td>-</td><td>-</td><td>1.10.1</td><td>2026-10-05</td><td>Langflow: Title Authenticated Remote Code Execution in  validate_code  via Malicious Decorators</td></tr>
+<tr><td><code>CVE-2024-1455</code></td><td><strong>PyPI:langchain-core</strong></td><td>0.76%</td><td>-</td><td>-</td><td>-</td><td>0.1.35</td><td>2026-07-07</td><td>LangChain&#x27;s XMLOutputParser vulnerable to XML Entity Expansion</td></tr>
+<tr><td><code>CVE-2025-66448</code></td><td><strong>PyPI:vllm</strong></td><td>0.72%</td><td>-</td><td>-</td><td>-</td><td>0.11.1</td><td>2026-07-07</td><td>vLLM vulnerable to remote code execution via transformers_utils/get_config</td></tr>
+<tr><td><code>CVE-2026-103241</code></td><td><strong>PyPI:vllm</strong></td><td>0.71%</td><td>-</td><td>-</td><td>-</td><td>0.27.0</td><td>2026-09-30</td><td>A flaw has been found in vllm-project vLLM up to 0.26.0. This vulnerability affects unknown cod</td></tr>
+<tr><td><code>CVE-2023-32786</code></td><td><strong>PyPI:langchain</strong></td><td>0.71%</td><td>-</td><td>-</td><td>-</td><td>0.0.329</td><td>2026-07-07</td><td>Langchain Server-Side Request Forgery vulnerability</td></tr>
+<tr><td><code>CVE-2026-57173</code></td><td><strong>PyPI:vllm</strong></td><td>0.70%</td><td>-</td><td>-</td><td>-</td><td>0.24.0</td><td>2026-10-01</td><td>vLLM: Unauthenticated audio decompression-bomb DoS in /v1/chat/completions</td></tr>
+<tr><td><code>CVE-2026-57173</code></td><td><strong>PyPI:vllm</strong></td><td>0.70%</td><td>-</td><td>-</td><td>-</td><td>0.24.0</td><td>2026-09-16</td><td>vLLM: Unauthenticated audio decompression-bomb DoS in /v1/chat/completions</td></tr>
+<tr><td><code>CVE-2024-3095</code></td><td><strong>PyPI:langchain-community</strong></td><td>0.69%</td><td>-</td><td>-</td><td>-</td><td>0.2.9</td><td>2026-07-07</td><td>Server-Side Request Forgery in langchain-community.retrievers.web_research.WebResearchRetriever</td></tr>
+<tr><td><code>CVE-2025-62426</code></td><td><strong>PyPI:vllm</strong></td><td>0.68%</td><td>-</td><td>-</td><td>-</td><td>0.11.1</td><td>2026-07-07</td><td>vLLM vulnerable to DoS via large Chat Completion or Tokenization requests with specially crafte</td></tr>
+<tr><td><code>CVE-2026-100650</code></td><td><strong>PyPI:vllm</strong></td><td>0.65%</td><td>-</td><td>-</td><td>-</td><td>0.30.0</td><td>2026-09-26</td><td>vLLM through 0.29.0 fetches and fully materializes remote or inline media before enforcing its </td></tr>
+<tr><td><code>CVE-2026-115915</code></td><td><strong>PyPI:vllm</strong></td><td>0.65%</td><td>-</td><td>-</td><td>-</td><td>0.32.0</td><td>2026-10-28</td><td>vLLM: Untrusted EPS inputs can trigger denial of service or Ghostscript RCE</td></tr>
+<tr><td><code>CVE-2026-115915</code></td><td><strong>PyPI:vllm</strong></td><td>0.65%</td><td>-</td><td>-</td><td>-</td><td>0.32.0</td><td>2026-10-26</td><td>vLLM is an inference and serving engine for large language models. Prior to 0.32.0, ImageMediaI</td></tr>
+<tr><td><code>CVE-2025-30202</code></td><td><strong>PyPI:vllm</strong></td><td>0.62%</td><td>-</td><td>-</td><td>-</td><td>0.8.5</td><td>2026-07-07</td><td>Data exposure via ZeroMQ on multi-node vLLM deployment</td></tr>
+<tr><td><code>CVE-2025-48956</code></td><td><strong>PyPI:vllm</strong></td><td>0.62%</td><td>-</td><td>-</td><td>-</td><td>0.10.1.1</td><td>2026-07-07</td><td>vllm API endpoints vulnerable to Denial of Service Attacks</td></tr>
+<tr><td><code>CVE-2026-25960</code></td><td><strong>PyPI:vllm</strong></td><td>0.60%</td><td>-</td><td>-</td><td>-</td><td>0.17.0</td><td>2026-07-13</td><td>vLLM has SSRF Protection Bypass</td></tr>
+<tr><td><code>CVE-2026-24779</code></td><td><strong>PyPI:vllm</strong></td><td>0.57%</td><td>-</td><td>-</td><td>-</td><td>0.14.1</td><td>2026-07-07</td><td>vLLM vulnerable to Server-Side Request Forgery (SSRF) through MediaConnector</td></tr>
+<tr><td><code>CVE-2025-30165</code></td><td><strong>PyPI:vllm</strong></td><td>0.56%</td><td>-</td><td>-</td><td>-</td><td>0.10.0</td><td>2026-07-07</td><td>Remote Code Execution Vulnerability in vLLM Multi-Node Cluster Configuration</td></tr>
+<tr><td><code>CVE-2026-114053</code></td><td><strong>PyPI:vllm</strong></td><td>0.56%</td><td>-</td><td>-</td><td>-</td><td>0.31.0</td><td>2026-10-27</td><td>vLLM: Request-controlled mm_processor_kwargs.code_revision allows remote code execution</td></tr>
+<tr><td><code>CVE-2026-115912</code></td><td><strong>PyPI:vllm</strong></td><td>0.55%</td><td>-</td><td>-</td><td>-</td><td>0.32.0</td><td>2026-10-28</td><td>vLLM: Public multimodal SHM handle forgery reaches worker-side `pickle.loads()` with insecure s</td></tr>
+<tr><td><code>CVE-2026-115912</code></td><td><strong>PyPI:vllm</strong></td><td>0.55%</td><td>-</td><td>-</td><td>-</td><td>0.32.0</td><td>2026-10-26</td><td>vLLM is an inference and serving engine for large language models. Prior to 0.32.0, an authenti</td></tr>
+<tr><td><code>CVE-2025-46560</code></td><td><strong>PyPI:vllm</strong></td><td>0.54%</td><td>-</td><td>-</td><td>-</td><td>0.8.5</td><td>2026-07-07</td><td>phi4mm: Quadratic Time Complexity in Input Token Processing​ leads to denial of service</td></tr>
+<tr><td><code>CVE-2026-93436</code></td><td><strong>PyPI:vllm</strong></td><td>0.53%</td><td>-</td><td>-</td><td>-</td><td>0.30.0</td><td>2026-09-17</td><td>vLLM through 0.29.0 fails to properly clean up decode-side metadata for rejected inference requ</td></tr>
+<tr><td><code>CVE-2025-65106</code></td><td><strong>PyPI:langchain-core</strong></td><td>0.53%</td><td>-</td><td>-</td><td>-</td><td>0.3.80</td><td>2026-07-07</td><td>LangChain Vulnerable to Template Injection via Attribute Access in Prompt Templates</td></tr>
+<tr><td><code>CVE-2024-0243</code></td><td><strong>PyPI:langchain</strong></td><td>0.52%</td><td>-</td><td>-</td><td>-</td><td>0.1.0</td><td>2026-07-07</td><td>langchain Server-Side Request Forgery vulnerability</td></tr>
+<tr><td><code>CVE-2026-34046</code></td><td><strong>PyPI:langflow</strong></td><td>0.51%</td><td>-</td><td>-</td><td>-</td><td>1.5.1</td><td>2026-07-13</td><td>Langflow: Authenticated Users Can Read, Modify, and Delete Any Flow via Missing Ownership Check</td></tr>
+<tr><td><code>CVE-2026-114052</code></td><td><strong>PyPI:vllm</strong></td><td>0.51%</td><td>-</td><td>-</td><td>-</td><td>0.31.0</td><td>2026-10-21</td><td>vLLM after 0.24.0 and before 0.31.0 contains a memory exhaustion vulnerability in MOSS-Audio mo</td></tr>
+<tr><td><code>CVE-2026-115918</code></td><td><strong>PyPI:vllm</strong></td><td>0.50%</td><td>-</td><td>-</td><td>-</td><td>0.32.0</td><td>2026-10-28</td><td>vLLM: Responses API bypasses trust_request_chat_template for chat_template_kwargs</td></tr>
+<tr><td><code>CVE-2026-115918</code></td><td><strong>PyPI:vllm</strong></td><td>0.50%</td><td>-</td><td>-</td><td>-</td><td>0.32.0</td><td>2026-10-26</td><td>vLLM is an inference and serving engine for large language models. From 0.16.0 until 0.32.0, th</td></tr>
+<tr><td><code>CVE-2026-115914</code></td><td><strong>PyPI:vllm</strong></td><td>0.49%</td><td>-</td><td>-</td><td>-</td><td>0.32.0</td><td>2026-10-28</td><td>vLLM DeepSeek-OCR image processing vulnerable to denial of service</td></tr>
+<tr><td><code>CVE-2026-116173</code></td><td><strong>PyPI:vllm</strong></td><td>0.48%</td><td>-</td><td>-</td><td>-</td><td>0.24.0</td><td>2026-10-25</td><td>vLLM from 0.22.0 before 0.24.0 contains a denial of service vulnerability that allows remote at</td></tr>
+<tr><td><code>CVE-2026-115913</code></td><td><strong>PyPI:vllm</strong></td><td>0.47%</td><td>-</td><td>-</td><td>-</td><td>0.32.0</td><td>2026-10-28</td><td>vLLM: Phi-4 multimodal audio encoder materializes and retains full attention matrices: a single</td></tr>
+<tr><td><code>CVE-2026-93592</code></td><td><strong>PyPI:vllm</strong></td><td>0.46%</td><td>-</td><td>-</td><td>-</td><td>0.28.0</td><td>2026-09-18</td><td>vLLM versions before 0.28.0 fail to validate the lower bound of token IDs in the /v1/embeddings</td></tr>
+<tr><td><code>CVE-2026-73559</code></td><td><strong>PyPI:vllm</strong></td><td>0.45%</td><td>-</td><td>-</td><td>-</td><td>0.26.0</td><td>2026-08-19</td><td>vLLM: Completion prompt lists fan out into unbounded engine requests</td></tr>
+<tr><td><code>CVE-2026-73559</code></td><td><strong>PyPI:vllm</strong></td><td>0.45%</td><td>-</td><td>-</td><td>-</td><td>0.26.0</td><td>2026-08-13</td><td>vLLM: Completion prompt lists fan out into unbounded engine requests</td></tr>
+<tr><td><code>CVE-2026-116178</code></td><td><strong>PyPI:vllm</strong></td><td>0.45%</td><td>-</td><td>-</td><td>-</td><td>0.30.0</td><td>2026-10-25</td><td>vLLM from 0.20.0 before 0.30.0 contains a denial of service vulnerability that allows remote at</td></tr>
+<tr><td><code>CVE-2026-115911</code></td><td><strong>PyPI:vllm</strong></td><td>0.44%</td><td>-</td><td>-</td><td>-</td><td>0.32.0</td><td>2026-10-28</td><td>vLLM: DoS via unbounded chat_template Jinja2 rendering exhausts the renderer thread pool</td></tr>
+<tr><td><code>CVE-2026-115911</code></td><td><strong>PyPI:vllm</strong></td><td>0.44%</td><td>-</td><td>-</td><td>-</td><td>0.32.0</td><td>2026-10-26</td><td>vLLM is an inference and serving engine for large language models. From 0.19.0 until 0.32.0, au</td></tr>
+<tr><td><code>CVE-2026-7700</code></td><td><strong>PyPI:langflow</strong></td><td>0.44%</td><td>-</td><td>-</td><td>-</td><td>1.10.3</td><td>2026-10-15</td><td>Langflow: Prompt injection in Langflow Smart Transform can lead to code execution</td></tr>
+<tr><td><code>CVE-2026-7700</code></td><td><strong>PyPI:langflow</strong></td><td>0.44%</td><td>-</td><td>-</td><td>-</td><td>1.10.3</td><td>2026-10-05</td><td>Langflow: Prompt injection in Langflow Smart Transform can lead to code execution</td></tr>
+<tr><td><code>CVE-2026-69147</code></td><td><strong>PyPI:vllm</strong></td><td>0.44%</td><td>-</td><td>-</td><td>-</td><td>0.28.0</td><td>2026-10-01</td><td>vLLM: Request-selected PyNvVideoCodec GPU decode bypasses static VRAM reservation</td></tr>
+<tr><td><code>CVE-2026-69147</code></td><td><strong>PyPI:vllm</strong></td><td>0.44%</td><td>-</td><td>-</td><td>-</td><td>0.28.0</td><td>2026-09-17</td><td>vLLM: Request-selected PyNvVideoCodec GPU decode bypasses static VRAM reservation</td></tr>
+<tr><td><code>CVE-2026-94622</code></td><td><strong>PyPI:vllm</strong></td><td>0.44%</td><td>-</td><td>-</td><td>-</td><td>0.30.0</td><td>2026-09-21</td><td>vLLM versions through 0.29.0 contain a denial of service vulnerability in the NIXL connector&#x27;s </td></tr>
+<tr><td><code>CVE-2026-94623</code></td><td><strong>PyPI:vllm</strong></td><td>0.44%</td><td>-</td><td>-</td><td>-</td><td>0.30.0</td><td>2026-09-21</td><td>vLLM through 0.29.0 contains a denial of service vulnerability in the NIXL connector&#x27;s prefix c</td></tr>
+<tr><td><code>CVE-2026-94626</code></td><td><strong>PyPI:vllm</strong></td><td>0.44%</td><td>-</td><td>-</td><td>-</td><td>0.30.0</td><td>2026-09-21</td><td>vLLM through 0.29.0 fails to validate the tp_size parameter in kv_transfer_params on OpenAI-com</td></tr>
+<tr><td><code>CVE-2026-115916</code></td><td><strong>PyPI:vllm</strong></td><td>0.43%</td><td>-</td><td>-</td><td>-</td><td>0.32.0</td><td>2026-10-28</td><td>vLLM: Out-of-vocabulary prompt token id passes input validation and triggers a CUDA device-side</td></tr>
+<tr><td><code>CVE-2026-94624</code></td><td><strong>PyPI:vllm</strong></td><td>0.43%</td><td>-</td><td>-</td><td>-</td><td>0.32.0</td><td>2026-10-27</td><td>vllm p2p never connected zmq_exhaustion</td></tr>
+<tr><td><code>CVE-2026-115916</code></td><td><strong>PyPI:vllm</strong></td><td>0.43%</td><td>-</td><td>-</td><td>-</td><td>0.32.0</td><td>2026-10-26</td><td>vLLM is an inference and serving engine for large language models. Prior to 0.32.0, vllm/tokeni</td></tr>
+<tr><td><code>CVE-2026-94624</code></td><td><strong>PyPI:vllm</strong></td><td>0.43%</td><td>-</td><td>-</td><td>-</td><td>0.30.0</td><td>2026-09-21</td><td>vLLM through 0.29.0 contains a denial of service vulnerability in P2P KV offloading when Offloa</td></tr>
+<tr><td><code>CVE-2026-44222</code></td><td><strong>PyPI:vllm</strong></td><td>0.43%</td><td>-</td><td>-</td><td>-</td><td>0.20.0</td><td>2026-07-13</td><td>vLLM Vulnerable to Remote DoS via Special-Token Placeholders</td></tr>
+<tr><td><code>CVE-2026-105699</code></td><td><strong>PyPI:langflow</strong></td><td>0.43%</td><td>-</td><td>-</td><td>-</td><td>1.9.1</td><td>2026-10-15</td><td>Langflow has Authenticated Cross-Project File Disclosure via Unscoped MCP Resource Handlers</td></tr>
+<tr><td><code>CVE-2026-105699</code></td><td><strong>PyPI:langflow</strong></td><td>0.43%</td><td>-</td><td>-</td><td>-</td><td>1.9.1</td><td>2026-10-07</td><td>Langflow has Authenticated Cross-Project File Disclosure via Unscoped MCP Resource Handlers</td></tr>
+<tr><td><code>CVE-2026-105753</code></td><td><strong>PyPI:vllm</strong></td><td>0.43%</td><td>-</td><td>-</td><td>-</td><td>0.28.0</td><td>2026-10-06</td><td>vLLM: Mirrored multimodal IPC caches desync after a rejected request — a later request reusing </td></tr>
+<tr><td><code>CVE-2026-105753</code></td><td><strong>PyPI:vllm</strong></td><td>0.43%</td><td>-</td><td>-</td><td>-</td><td>0.28.0</td><td>2026-10-05</td><td>vLLM is an inference and serving engine for large language models. Prior to 0.28.0, the default</td></tr>
+<tr><td><code>CVE-2026-9540</code></td><td><strong>PyPI:vllm</strong></td><td>0.43%</td><td>-</td><td>-</td><td>-</td><td>-</td><td>2026-07-13</td><td>vllm has Improper Resource Shutdown or Release</td></tr>
+<tr><td><code>CVE-2026-26013</code></td><td><strong>PyPI:langchain-core</strong></td><td>0.42%</td><td>-</td><td>-</td><td>-</td><td>1.2.11</td><td>2026-07-13</td><td>LangChain affected by SSRF via image_url token counting in ChatOpenAI.get_num_tokens_from_messa</td></tr>
+<tr><td><code>CVE-2026-6597</code></td><td><strong>PyPI:langflow</strong></td><td>0.42%</td><td>-</td><td>-</td><td>-</td><td>-</td><td>2026-07-13</td><td>Langflow has an Information Leak through Incomplete API Key Redaction</td></tr>
+<tr><td><code>CVE-2026-114055</code></td><td><strong>PyPI:vllm</strong></td><td>0.42%</td><td>-</td><td>-</td><td>-</td><td>0.31.0</td><td>2026-10-23</td><td>vLLM : DoS via unvalidated mm_processor_kwargs in multimodal image processors (Isaac, InternVL,</td></tr>
+<tr><td><code>CVE-2026-100652</code></td><td><strong>PyPI:vllm</strong></td><td>0.42%</td><td>-</td><td>-</td><td>-</td><td>0.24.0</td><td>2026-09-26</td><td>vLLM versions 0.22.0 through 0.23.0 fail to validate stop_token_ids against vocabulary bounds i</td></tr>
+<tr><td><code>CVE-2025-62372</code></td><td><strong>PyPI:vllm</strong></td><td>0.42%</td><td>-</td><td>-</td><td>-</td><td>0.11.1</td><td>2026-07-07</td><td>vLLM vulnerable to DoS with incorrect shape of multimodal embedding inputs</td></tr>
+<tr><td><code>CVE-2026-105759</code></td><td><strong>PyPI:vllm</strong></td><td>0.41%</td><td>-</td><td>-</td><td>-</td><td>0.30.0</td><td>2026-10-05</td><td>vLLM is an inference and serving engine for large language models. Prior to 0.30.0, the Rust fr</td></tr>
+<tr><td><code>CVE-2026-44843</code></td><td><strong>PyPI:langchain-core</strong></td><td>0.41%</td><td>-</td><td>-</td><td>-</td><td>0.3.85</td><td>2026-07-13</td><td>LangChain vulnerable to unsafe deserialization of attacker-controlled objects through overly br</td></tr>
+<tr><td><code>CVE-2024-10940</code></td><td><strong>PyPI:langchain-core</strong></td><td>0.40%</td><td>-</td><td>-</td><td>-</td><td>0.1.53</td><td>2026-07-07</td><td>langchain-core allows unauthorized users to read arbitrary files from the host file system</td></tr>
+<tr><td><code>CVE-2026-116177</code></td><td><strong>PyPI:vllm</strong></td><td>0.39%</td><td>-</td><td>-</td><td>-</td><td>0.25.0</td><td>2026-10-25</td><td>vLLM from 0.10.2 before 0.25.0 contains an uncontrolled resource consumption vulnerability that</td></tr>
+<tr><td><code>CVE-2026-116176</code></td><td><strong>PyPI:vllm</strong></td><td>0.39%</td><td>-</td><td>-</td><td>-</td><td>0.24.0</td><td>2026-10-25</td><td>vLLM from 0.9.2 before 0.24.0 contains a server-side request forgery vulnerability that allows </td></tr>
+<tr><td><code>CVE-2026-71486</code></td><td><strong>PyPI:vllm</strong></td><td>0.37%</td><td>-</td><td>-</td><td>-</td><td>0.26.0</td><td>2026-09-10</td><td>vLLM: Derender endpoints decode caller-supplied GenerateResponse token IDs without output bound</td></tr>
+<tr><td><code>CVE-2026-71486</code></td><td><strong>PyPI:vllm</strong></td><td>0.37%</td><td>-</td><td>-</td><td>-</td><td>0.26.0</td><td>2026-09-04</td><td>vLLM: Derender endpoints decode caller-supplied GenerateResponse token IDs without output bound</td></tr>
+<tr><td><code>CVE-2026-55514</code></td><td><strong>PyPI:vllm</strong></td><td>0.37%</td><td>-</td><td>-</td><td>-</td><td>0.24.0</td><td>2026-07-20</td><td>vLLM denial of service via prompt embeds on M-RoPE models</td></tr>
+<tr><td><code>CVE-2026-54234</code></td><td><strong>PyPI:vllm</strong></td><td>0.36%</td><td>-</td><td>-</td><td>-</td><td>0.24.0</td><td>2026-07-23</td><td>vLLM has Remote DoS via Invalid Recovered Token Reinjection</td></tr>
+<tr><td><code>CVE-2026-54234</code></td><td><strong>PyPI:vllm</strong></td><td>0.36%</td><td>-</td><td>-</td><td>-</td><td>0.24.0</td><td>2026-07-17</td><td>vLLM has Remote DoS via Invalid Recovered Token Reinjection</td></tr>
+<tr><td><code>CVE-2024-5998</code></td><td><strong>PyPI:langchain-community</strong></td><td>0.36%</td><td>-</td><td>-</td><td>-</td><td>0.2.4</td><td>2026-07-07</td><td>LangChain pickle deserialization of untrusted data</td></tr>
+<tr><td><code>CVE-2026-42867</code></td><td><strong>PyPI:langflow</strong></td><td>0.35%</td><td>-</td><td>-</td><td>-</td><td>1.9.0</td><td>2026-07-13</td><td>Langflow: Path Traversal in Knowledge Bases API via Creation Endpoint</td></tr>
+<tr><td><code>CVE-2026-73556</code></td><td><strong>PyPI:vllm</strong></td><td>0.35%</td><td>-</td><td>-</td><td>-</td><td>0.26.0</td><td>2026-09-10</td><td>vLLM: ReDoS via structured_outputs.regex in the lm-format-enforcer backend (no compile timeout)</td></tr>
+<tr><td><code>CVE-2026-73556</code></td><td><strong>PyPI:vllm</strong></td><td>0.35%</td><td>-</td><td>-</td><td>-</td><td>0.26.0</td><td>2026-09-04</td><td>vLLM: ReDoS via structured_outputs.regex in the lm-format-enforcer backend (no compile timeout)</td></tr>
+<tr><td><code>CVE-2026-78684</code></td><td><strong>PyPI:vllm</strong></td><td>0.35%</td><td>-</td><td>-</td><td>-</td><td>0.27.0</td><td>2026-08-25</td><td>vLLM before 0.27.0 fails to properly classify DeepStream as a GPU backend and omits pixel-limit</td></tr>
+<tr><td><code>CVE-2026-114054</code></td><td><strong>PyPI:vllm</strong></td><td>0.34%</td><td>-</td><td>-</td><td>-</td><td>0.31.0</td><td>2026-10-21</td><td>vLLM before 0.31.0 contains a cache aliasing vulnerability that allows authenticated attackers </td></tr>
+<tr><td><code>CVE-2026-105756</code></td><td><strong>PyPI:vllm</strong></td><td>0.33%</td><td>-</td><td>-</td><td>-</td><td>0.30.0</td><td>2026-10-15</td><td>vLLM: Loose `cache_salt` validation lets a single request kill EngineCore on LMCache-MP deploym</td></tr>
+<tr><td><code>CVE-2026-105756</code></td><td><strong>PyPI:vllm</strong></td><td>0.33%</td><td>-</td><td>-</td><td>-</td><td>0.30.0</td><td>2026-10-05</td><td>vLLM: Loose `cache_salt` validation lets a single request kill EngineCore on LMCache-MP deploym</td></tr>
+<tr><td><code>CVE-2026-55574</code></td><td><strong>PyPI:vllm</strong></td><td>0.32%</td><td>-</td><td>-</td><td>-</td><td>0.24.0</td><td>2026-07-17</td><td>vLLM: ReDoS via structured_outputs.regex compiled without timeout in xgrammar and outlines back</td></tr>
+<tr><td><code>CVE-2026-115917</code></td><td><strong>PyPI:vllm</strong></td><td>0.32%</td><td>-</td><td>-</td><td>-</td><td>0.32.0</td><td>2026-10-28</td><td>vLLM: Permissive default CORS origins allow cross-origin requests to the vLLM HTTP server</td></tr>
+<tr><td><code>CVE-2026-115917</code></td><td><strong>PyPI:vllm</strong></td><td>0.32%</td><td>-</td><td>-</td><td>-</td><td>0.32.0</td><td>2026-10-26</td><td>vLLM is an inference and serving engine for large language models. Prior to 0.32.0, the OpenAI-</td></tr>
+<tr><td><code>CVE-2026-105757</code></td><td><strong>PyPI:vllm</strong></td><td>0.31%</td><td>-</td><td>-</td><td>-</td><td>0.30.0</td><td>2026-10-05</td><td>vLLM: Structured-output request errors escape the request boundary and terminate the shared Eng</td></tr>
+<tr><td><code>CVE-2026-105757</code></td><td><strong>PyPI:vllm</strong></td><td>0.31%</td><td>-</td><td>-</td><td>-</td><td>0.30.0</td><td>2026-10-05</td><td>vLLM is an inference and serving engine for large language models. Prior to 0.30.0, structured-</td></tr>
+<tr><td><code>CVE-2026-105922</code></td><td><strong>PyPI:vllm</strong></td><td>0.31%</td><td>-</td><td>-</td><td>-</td><td>0.32.0</td><td>2026-10-06</td><td>A security flaw has been discovered in vllm-project vLLM up to 0.31.0. This impacts the functio</td></tr>
+<tr><td><code>CVE-2026-34760</code></td><td><strong>PyPI:vllm</strong></td><td>0.31%</td><td>-</td><td>-</td><td>-</td><td>0.18.0</td><td>2026-07-17</td><td>vLLM: Processing differential in multi-channel audio downmixing enables hidden-input/moderation</td></tr>
+<tr><td><code>CVE-2026-12491</code></td><td><strong>PyPI:vllm</strong></td><td>0.31%</td><td>-</td><td>-</td><td>-</td><td>-</td><td>2026-07-13</td><td>vLLM: image EXIF Rotation &amp; PNG tRNS Transparency Not Normalized, Causing Mismatch Between Mode</td></tr>
+<tr><td><code>CVE-2026-40087</code></td><td><strong>PyPI:langchain-core</strong></td><td>0.31%</td><td>-</td><td>-</td><td>-</td><td>0.3.84</td><td>2026-07-13</td><td>LangChain has incomplete f-string validation in prompt templates</td></tr>
+<tr><td><code>CVE-2026-105758</code></td><td><strong>PyPI:vllm</strong></td><td>0.30%</td><td>-</td><td>-</td><td>-</td><td>0.30.0</td><td>2026-10-15</td><td>vLLM: Qwen2-VL / Qwen3-VL video samplers bound on request-controlled max_frames, which the num_</td></tr>
+<tr><td><code>CVE-2026-105758</code></td><td><strong>PyPI:vllm</strong></td><td>0.30%</td><td>-</td><td>-</td><td>-</td><td>0.30.0</td><td>2026-10-05</td><td>vLLM: Qwen2-VL / Qwen3-VL video samplers bound on request-controlled max_frames, which the num_</td></tr>
+<tr><td><code>CVE-2026-9205</code></td><td><strong>PyPI:langflow</strong></td><td>0.30%</td><td>-</td><td>-</td><td>-</td><td>1.10.1</td><td>2026-10-15</td><td>Langflow: Weak Fernet Key via random.seed()</td></tr>
+<tr><td><code>CVE-2026-9205</code></td><td><strong>PyPI:langflow</strong></td><td>0.30%</td><td>-</td><td>-</td><td>-</td><td>1.10.1</td><td>2026-10-05</td><td>Langflow: Weak Fernet Key via random.seed()</td></tr>
+<tr><td><code>CVE-2024-2965</code></td><td><strong>PyPI:langchain-community</strong></td><td>0.30%</td><td>-</td><td>-</td><td>-</td><td>0.2.5</td><td>2026-07-13</td><td>Denial of service in langchain-community</td></tr>
+<tr><td><code>CVE-2026-73560</code></td><td><strong>PyPI:vllm</strong></td><td>0.30%</td><td>-</td><td>-</td><td>-</td><td>0.26.0</td><td>2026-09-10</td><td>vLLM: SSRF + arbitrary local file read in MiMoV2OmniMultiModalProcessor `_fetch_image` and audi</td></tr>
+<tr><td><code>CVE-2026-73560</code></td><td><strong>PyPI:vllm</strong></td><td>0.30%</td><td>-</td><td>-</td><td>-</td><td>0.26.0</td><td>2026-09-08</td><td>vLLM: SSRF + arbitrary local file read in MiMoV2OmniMultiModalProcessor `_fetch_image` and audi</td></tr>
+<tr><td><code>CVE-2026-105760</code></td><td><strong>PyPI:vllm</strong></td><td>0.30%</td><td>-</td><td>-</td><td>-</td><td>0.30.0</td><td>2026-10-15</td><td>vLLM: GLMGA video sampling permits request-driven CPU and memory exhaustion</td></tr>
+<tr><td><code>CVE-2026-105760</code></td><td><strong>PyPI:vllm</strong></td><td>0.30%</td><td>-</td><td>-</td><td>-</td><td>0.30.0</td><td>2026-10-05</td><td>vLLM: GLMGA video sampling permits request-driven CPU and memory exhaustion</td></tr>
+<tr><td><code>CVE-2026-94625</code></td><td><strong>PyPI:vllm</strong></td><td>0.30%</td><td>-</td><td>-</td><td>-</td><td>0.30.0</td><td>2026-09-21</td><td>vLLM through 0.29.0 contains a resource exhaustion vulnerability in MooncakeConnector where rej</td></tr>
+<tr><td><code>CVE-2026-55646</code></td><td><strong>PyPI:vllm</strong></td><td>0.29%</td><td>-</td><td>-</td><td>-</td><td>0.24.0</td><td>2026-07-17</td><td>vLLM: Speech-to-text upload size limit is enforced after full UploadFile read</td></tr>
+<tr><td><code>CVE-2026-34753</code></td><td><strong>PyPI:vllm</strong></td><td>0.29%</td><td>-</td><td>-</td><td>-</td><td>0.19.0</td><td>2026-07-13</td><td>vLLM: Server-Side Request Forgery (SSRF) in `download_bytes_from_url `</td></tr>
+<tr><td><code>CVE-2026-73558</code></td><td><strong>PyPI:vllm</strong></td><td>0.28%</td><td>-</td><td>-</td><td>-</td><td>0.27.0</td><td>2026-09-10</td><td>vLLM: Cross-User Data Leak Vulnerability</td></tr>
+<tr><td><code>CVE-2026-73558</code></td><td><strong>PyPI:vllm</strong></td><td>0.28%</td><td>-</td><td>-</td><td>-</td><td>0.27.0</td><td>2026-09-08</td><td>vLLM: Cross-User Data Leak Vulnerability</td></tr>
+<tr><td><code>CVE-2026-53923</code></td><td><strong>PyPI:vllm</strong></td><td>0.28%</td><td>-</td><td>-</td><td>-</td><td>-</td><td>2026-07-13</td><td>vLLM: GGUF dequantize kernel int truncation exposes uninitialized GPU memory in multi-tenant se</td></tr>
+<tr><td><code>CVE-2026-100653</code></td><td><strong>PyPI:vllm</strong></td><td>0.27%</td><td>-</td><td>-</td><td>-</td><td>0.28.0</td><td>2026-09-26</td><td>vLLM is an inference and serving engine for large language models. In versions from 0.22.1 thro</td></tr></tbody>
+    </table>
+  </div>
+  <footer>Attributions: OSV.dev / GHSA (CC BY 4.0) · CISA KEV Catalog (CC0 1.0 Public Domain, no endorsement implied) · FIRST EPSS (targeted API lookups with attribution).</footer>
+</div>
+</body>
+</html>

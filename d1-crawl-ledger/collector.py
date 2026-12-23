@@ -1,0 +1,427 @@
+"""D1 CrawlLedger: Daily SHA-256 archive & diff of AI crawler consent files."""
+
+from __future__ import annotations
+
+import hashlib
+import html
+import json
+import os
+import sys
+import urllib.error
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any
+
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+
+BASE_DIR = Path(__file__).resolve().parent
+DATA_DIR = BASE_DIR / "data"
+PUBLIC_DIR = BASE_DIR / "public"
+LATEST_FILE = DATA_DIR / "crawl_latest.json"
+HISTORY_FILE = DATA_DIR / "snapshots_history.json"
+DIFFS_FILE = DATA_DIR / "crawl_diffs.json"
+
+AI_BOTS = [
+    "GPTBot",
+    "OAI-SearchBot",
+    "ClaudeBot",
+    "PerplexityBot",
+    "Google-Extended",
+    "CCBot",
+    "Applebot-Extended",
+    "Meta-ExternalAgent",
+    "Amazonbot",
+    "Bytespider",
+]
+
+# Self-curated high-signal global seed domains (no non-commercial ranking lists redistributed).
+SEED_DOMAINS: list[tuple[str, str]] = [
+    ("openai.com", "ai_labs"),
+    ("anthropic.com", "ai_labs"),
+    ("docs.anthropic.com", "ai_labs"),
+    ("deepmind.google", "ai_labs"),
+    ("huggingface.co", "ai_labs"),
+    ("cursor.com", "ai_labs"),
+    ("github.com", "dev_docs"),
+    ("docs.github.com", "dev_docs"),
+    ("developers.cloudflare.com", "dev_docs"),
+    ("docs.stripe.com", "dev_docs"),
+    ("developer.mozilla.org", "dev_docs"),
+    ("learn.microsoft.com", "dev_docs"),
+    ("cloud.google.com", "dev_docs"),
+    ("aws.amazon.com", "dev_docs"),
+    ("pypi.org", "dev_docs"),
+    ("npmjs.com", "dev_docs"),
+    ("stackoverflow.com", "dev_docs"),
+    ("arxiv.org", "dev_docs"),
+    ("cloudflare.com", "saas_cloud"),
+    ("stripe.com", "saas_cloud"),
+    ("vercel.com", "saas_cloud"),
+    ("supabase.com", "saas_cloud"),
+    ("notion.so", "saas_cloud"),
+    ("linear.app", "saas_cloud"),
+    ("figma.com", "saas_cloud"),
+    ("atlassian.com", "saas_cloud"),
+    ("apify.com", "saas_cloud"),
+    ("shopify.com", "saas_cloud"),
+    ("nytimes.com", "news_media"),
+    ("reuters.com", "news_media"),
+    ("bbc.com", "news_media"),
+    ("theguardian.com", "news_media"),
+    ("wired.com", "news_media"),
+    ("techcrunch.com", "news_media"),
+    ("theverge.com", "news_media"),
+    ("bloomberg.com", "news_media"),
+    ("ft.com", "news_media"),
+    ("economist.com", "news_media"),
+    ("nature.com", "news_media"),
+    ("wikipedia.org", "news_media"),
+    ("reddit.com", "news_media"),
+    ("amazon.com", "ecommerce"),
+    ("ebay.com", "ecommerce"),
+    ("etsy.com", "ecommerce"),
+    ("walmart.com", "ecommerce"),
+]
+
+
+def _make_opener() -> urllib.request.OpenerDirector:
+    proxy = os.environ.get("HTTPS_PROXY") or os.environ.get("HTTP_PROXY")
+    if proxy:
+        return urllib.request.build_opener(urllib.request.ProxyHandler({"http": proxy, "https": proxy}))
+    return urllib.request.build_opener()
+
+
+def parse_robots_txt(text: str, bots: list[str] | None = None) -> dict[str, str]:
+    """Parse robots.txt directives for target AI bots (allow / disallow / partial / unspecified)."""
+    target_bots = bots or AI_BOTS
+    groups: dict[str, list[tuple[str, str]]] = {}
+    current_agents: list[str] = []
+    saw_rule = False
+
+    for raw_line in text.splitlines():
+        line = raw_line.split("#", 1)[0].strip()
+        if not line or ":" not in line:
+            continue
+        field, val = line.split(":", 1)
+        key = field.strip().lower()
+        value = val.strip()
+        if key == "user-agent":
+            if saw_rule:
+                current_agents = []
+                saw_rule = False
+            agent = value.lower()
+            current_agents.append(agent)
+            groups.setdefault(agent, [])
+        elif key in ("allow", "disallow") and current_agents:
+            saw_rule = True
+            for agent in current_agents:
+                groups.setdefault(agent, []).append((key, value))
+
+    def evaluate(rules: list[tuple[str, str]]) -> str:
+        disallow_all = any(k == "disallow" and v == "/" for k, v in rules)
+        allow_all = any(k == "allow" and v == "/" for k, v in rules)
+        has_disallow = any(k == "disallow" and v != "" for k, v in rules)
+        has_allow = any(k == "allow" and v != "" for k, v in rules)
+        if disallow_all and not (allow_all and not has_allow):
+            if has_allow:
+                return "partial"
+            return "disallow"
+        if disallow_all:
+            return "disallow"
+        if has_disallow:
+            return "partial"
+        if allow_all or has_allow:
+            return "allow"
+        if rules:
+            return "allow"
+        return "unspecified"
+
+    wildcard_rules = groups.get("*", [])
+    result: dict[str, str] = {}
+    for bot in target_bots:
+        bl = bot.lower()
+        if bl in groups:
+            result[bot] = evaluate(groups[bl])
+        elif wildcard_rules:
+            result[bot] = evaluate(wildcard_rules)
+        else:
+            result[bot] = "unspecified"
+    return result
+
+
+def compute_policy_hash(record: dict[str, Any]) -> str:
+    payload = {
+        "bot_policies": record.get("bot_policies", {}),
+        "llms_txt_sha": record.get("llms_txt", {}).get("sha256"),
+        "tdmrep_sha": record.get("tdmrep", {}).get("sha256"),
+        "agent_json_sha": record.get("agent_json", {}).get("sha256"),
+        "x_robots_tag": record.get("x_robots_tag"),
+        "content_signal": record.get("content_signal"),
+    }
+    raw = json.dumps(payload, sort_keys=True, ensure_ascii=False).encode("utf-8")
+    return hashlib.sha256(raw).hexdigest()
+
+
+def diff_snapshots(prev_history: dict[str, Any], current_records: list[dict[str, Any]], date_str: str) -> list[dict[str, Any]]:
+    diffs: list[dict[str, Any]] = []
+    for rec in current_records:
+        dom = rec["domain"]
+        if not rec.get("reachable"):
+            continue
+        prev = prev_history.get(dom)
+        if not isinstance(prev, dict):
+            continue
+        if prev.get("policy_sha256") == rec.get("policy_sha256"):
+            continue
+        changed_fields: list[str] = []
+        old_bots = prev.get("bot_policies", {})
+        new_bots = rec.get("bot_policies", {})
+        bot_changes = {}
+        for bot in AI_BOTS:
+            if old_bots.get(bot) != new_bots.get(bot):
+                bot_changes[bot] = {"from": old_bots.get(bot), "to": new_bots.get(bot)}
+        if bot_changes:
+            changed_fields.append("bot_policies")
+        for key in ("llms_txt", "tdmrep", "agent_json"):
+            if bool(prev.get(f"{key}_present")) != bool(rec.get(key, {}).get("present")):
+                changed_fields.append(f"{key}_presence")
+            elif prev.get(f"{key}_sha256") != rec.get(key, {}).get("sha256"):
+                changed_fields.append(f"{key}_content")
+        if changed_fields:
+            diffs.append({
+                "date": date_str,
+                "domain": dom,
+                "category": rec["category"],
+                "prev_sha256": prev.get("policy_sha256"),
+                "new_sha256": rec.get("policy_sha256"),
+                "changed_fields": changed_fields,
+                "bot_changes": bot_changes,
+            })
+    return diffs
+
+
+def _fetch_url(opener: urllib.request.OpenerDirector, url: str, timeout: int = 10) -> tuple[int | None, str, dict[str, str]]:
+    req = urllib.request.Request(url, headers={"User-Agent": "SentinelLedger-CrawlAudit/1.0 (+https://github.com/shuteng8787-sudo/sentinelledger)"})
+    try:
+        with opener.open(req, timeout=timeout) as resp:
+            status = getattr(resp, "status", 200)
+            body = resp.read(160_000).decode("utf-8", errors="replace")
+            headers = {k.lower(): v for k, v in resp.headers.items()}
+            return status, body, headers
+    except urllib.error.HTTPError as e:
+        return e.code, "", {}
+    except Exception:
+        return None, "", {}
+
+
+def _is_valid_json(text: str) -> bool:
+    t = text.strip()
+    if not t.startswith("{") and not t.startswith("["):
+        return False
+    try:
+        json.loads(t)
+        return True
+    except Exception:
+        return False
+
+
+def _is_valid_llms_txt(status: int | None, body: str, headers: dict[str, str]) -> bool:
+    if status != 200:
+        return False
+    ctype = headers.get("content-type", "").lower()
+    if "text/html" in ctype:
+        return False
+    stripped = body.lstrip().lower()
+    if stripped.startswith("<!doctype html") or stripped.startswith("<html"):
+        return False
+    return len(body.strip()) >= 20
+
+
+def audit_domain(domain: str, category: str, opener: urllib.request.OpenerDirector) -> dict[str, Any]:
+    r_status, r_body, r_hdr = _fetch_url(opener, f"https://{domain}/robots.txt")
+    t_status, t_body, _ = _fetch_url(opener, f"https://{domain}/.well-known/tdmrep.json")
+    l_status, l_body, l_hdr = _fetch_url(opener, f"https://{domain}/llms.txt")
+    a_status, a_body, _ = _fetch_url(opener, f"https://{domain}/.well-known/agent.json")
+
+    robots_ok = r_status == 200 and "<html" not in r_body[:200].lower()
+    bot_policies = parse_robots_txt(r_body) if robots_ok else {b: "unspecified" for b in AI_BOTS}
+    tdm_ok = t_status == 200 and _is_valid_json(t_body)
+    llms_ok = _is_valid_llms_txt(l_status, l_body, l_hdr)
+    agent_ok = a_status == 200 and _is_valid_json(a_body)
+    reachable = any(s is not None for s in (r_status, t_status, l_status, a_status))
+
+    strict_blocks = sum(1 for v in bot_policies.values() if v == "disallow")
+    rec: dict[str, Any] = {
+        "domain": domain,
+        "category": category,
+        "reachable": reachable,
+        "robots_status": r_status,
+        "robots_present": robots_ok,
+        "bot_policies": bot_policies,
+        "strict_blocks": strict_blocks,
+        "x_robots_tag": r_hdr.get("x-robots-tag"),
+        "content_signal": r_hdr.get("content-signal"),
+        "tdmrep": {
+            "status": t_status,
+            "present": tdm_ok,
+            "sha256": hashlib.sha256(t_body.encode("utf-8")).hexdigest()[:16] if tdm_ok else None,
+        },
+        "llms_txt": {
+            "status": l_status,
+            "present": llms_ok,
+            "bytes": len(l_body.encode("utf-8")) if llms_ok else 0,
+            "sha256": hashlib.sha256(l_body.encode("utf-8")).hexdigest()[:16] if llms_ok else None,
+        },
+        "agent_json": {
+            "status": a_status,
+            "present": agent_ok,
+            "sha256": hashlib.sha256(a_body.encode("utf-8")).hexdigest()[:16] if agent_ok else None,
+        },
+    }
+    rec["policy_sha256"] = compute_policy_hash(rec)
+    return rec
+
+
+def render_html(payload: dict[str, Any]) -> str:
+    s = payload["summary"]
+    rows = []
+    for d in payload["domains"]:
+        gpt = html.escape(d["bot_policies"].get("GPTBot", "unspecified"))
+        claude = html.escape(d["bot_policies"].get("ClaudeBot", "unspecified"))
+        oai_s = html.escape(d["bot_policies"].get("OAI-SearchBot", "unspecified"))
+        llms_flag = "YES" if d["llms_txt"]["present"] else "-"
+        tdm_flag = "YES" if d["tdmrep"]["present"] else "-"
+        agent_flag = "YES" if d["agent_json"]["present"] else "-"
+        sha = html.escape(str(d["policy_sha256"])[:10])
+        dom = html.escape(d["domain"])
+        cat = html.escape(d["category"])
+        rows.append(
+            f"<tr><td><strong>{dom}</strong></td><td>{cat}</td><td>{gpt}</td><td>{claude}</td><td>{oai_s}</td><td>{llms_flag}</td><td>{tdm_flag}</td><td>{agent_flag}</td><td><code>{sha}</code></td></tr>"
+        )
+    table_rows = "\n".join(rows)
+    gen = html.escape(payload["generated_at"])
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>D1 · CrawlLedger — AI Crawler Consent Archive</title>
+<style>
+  :root {{ color-scheme:dark; --bg:#0b1018; --card:#121926; --line:#233047; --text:#e6edf7; --muted:#8fa3bf; --accent:#4da3ff; }}
+  body {{ margin:0; font-family:system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--text); }}
+  .wrap {{ max-width:1120px; margin:0 auto; padding:28px 18px 56px; }}
+  a {{ color:var(--accent); text-decoration:none; }}
+  .kpi {{ display:grid; grid-template-columns:repeat(auto-fit,minmax(145px,1fr)); gap:12px; margin:18px 0 22px; }}
+  .box {{ background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px; }}
+  .box small {{ color:var(--muted); display:block; font-size:12px; }}
+  .box strong {{ font-size:1.35rem; }}
+  .tbl-wrap {{ overflow-x:auto; background:var(--card); border:1px solid var(--line); border-radius:12px; }}
+  table {{ width:100%; border-collapse:collapse; font-size:13px; }}
+  th, td {{ padding:9px 10px; border-bottom:1px solid var(--line); text-align:left; white-space:nowrap; }}
+  th {{ color:var(--muted); background:#0f1623; }}
+  code {{ color:#9bd1ff; }}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p><a href="../">← SentinelLedger Home</a></p>
+  <h1>D1 · CrawlLedger — AI Crawler Consent &amp; TDM Archive</h1>
+  <p style="color:var(--muted)">Daily SHA-256 policy snapshots of <code>/robots.txt</code>, <code>/.well-known/tdmrep.json</code> (EU AI Act Art. 53), <code>/llms.txt</code>, and <code>/.well-known/agent.json</code>. Generated: {gen}</p>
+  <div class="kpi">
+    <div class="box"><small>Domains Scanned</small><strong>{s['domains_scanned']}</strong></div>
+    <div class="box"><small>Reachable</small><strong>{s['reachable_count']}</strong></div>
+    <div class="box"><small>Strict Blockers (≥1 bot)</small><strong>{s['strict_block_count']}</strong></div>
+    <div class="box"><small>llms.txt Present</small><strong>{s['llms_txt_count']}</strong></div>
+    <div class="box"><small>tdmrep.json Present</small><strong>{s['tdmrep_count']}</strong></div>
+    <div class="box"><small>agent.json Present</small><strong>{s['agent_json_count']}</strong></div>
+    <div class="box"><small>Diffs Today</small><strong>{s['diffs_today']}</strong></div>
+  </div>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Domain</th><th>Category</th><th>GPTBot</th><th>ClaudeBot</th><th>OAI-Search</th><th>llms.txt</th><th>tdmrep</th><th>agent.json</th><th>SHA-256</th></tr></thead>
+      <tbody>{table_rows}</tbody>
+    </table>
+  </div>
+</div>
+</body>
+</html>
+"""
+
+
+def main() -> int:
+    DATA_DIR.mkdir(parents=True, exist_ok=True)
+    PUBLIC_DIR.mkdir(parents=True, exist_ok=True)
+    opener = _make_opener()
+    now_utc = datetime.now(timezone.utc)
+    date_str = now_utc.strftime("%Y-%m-%d")
+
+    records: list[dict[str, Any]] = []
+    with ThreadPoolExecutor(max_workers=10) as ex:
+        futs = {ex.submit(audit_domain, dom, cat, opener): (dom, cat) for dom, cat in SEED_DOMAINS}
+        for fut in as_completed(futs):
+            records.append(fut.result())
+
+    records.sort(key=lambda r: (r["category"], r["domain"]))
+
+    prev_history: dict[str, Any] = {}
+    if HISTORY_FILE.exists():
+        try:
+            loaded = json.loads(HISTORY_FILE.read_text(encoding="utf-8"))
+            if isinstance(loaded, dict):
+                prev_history = loaded
+        except Exception:
+            prev_history = {}
+
+    diffs_today = diff_snapshots(prev_history, records, date_str)
+    existing_diffs: list[dict[str, Any]] = []
+    if DIFFS_FILE.exists():
+        try:
+            loaded_d = json.loads(DIFFS_FILE.read_text(encoding="utf-8"))
+            if isinstance(loaded_d, list):
+                existing_diffs = loaded_d
+        except Exception:
+            existing_diffs = []
+    merged_diffs = (diffs_today + existing_diffs)[:500]
+    DIFFS_FILE.write_text(json.dumps(merged_diffs, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    for rec in records:
+        if rec.get("reachable"):
+            prev_history[rec["domain"]] = {
+                "last_seen": date_str,
+                "policy_sha256": rec["policy_sha256"],
+                "bot_policies": rec["bot_policies"],
+                "llms_txt_present": rec["llms_txt"]["present"],
+                "llms_txt_sha256": rec["llms_txt"]["sha256"],
+                "tdmrep_present": rec["tdmrep"]["present"],
+                "tdmrep_sha256": rec["tdmrep"]["sha256"],
+                "agent_json_present": rec["agent_json"]["present"],
+                "agent_json_sha256": rec["agent_json"]["sha256"],
+            }
+    HISTORY_FILE.write_text(json.dumps(prev_history, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    summary = {
+        "domains_scanned": len(records),
+        "reachable_count": sum(1 for r in records if r["reachable"]),
+        "strict_block_count": sum(1 for r in records if r["strict_blocks"] > 0),
+        "llms_txt_count": sum(1 for r in records if r["llms_txt"]["present"]),
+        "tdmrep_count": sum(1 for r in records if r["tdmrep"]["present"]),
+        "agent_json_count": sum(1 for r in records if r["agent_json"]["present"]),
+        "diffs_today": len(diffs_today),
+    }
+    payload = {
+        "generated_at": now_utc.strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "source_note": "Direct public web endpoints on a self-curated seed list (no non-commercial ranking lists redistributed).",
+        "summary": summary,
+        "domains": records,
+    }
+    LATEST_FILE.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    (PUBLIC_DIR / "index.html").write_text(render_html(payload), encoding="utf-8")
+    print(json.dumps(summary, ensure_ascii=False))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

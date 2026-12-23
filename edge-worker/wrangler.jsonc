@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "sentinelledger-api",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "vars": {
+    "BASE_SNAPSHOT_URL": "https://shuteng8787-sudo.github.io/sentinelledger",
+    "X402_ENABLED": "false",
+    "X402_NETWORK": "base",
+    "X402_PRICE_USD": "0.01",
+    "X402_PAY_TO": ""
+  }
+}
