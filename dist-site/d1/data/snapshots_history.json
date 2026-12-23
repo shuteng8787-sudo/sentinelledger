@@ -1205,7 +1205,7 @@
   },
   "notion.so": {
     "last_seen": "2026-12-23",
-    "policy_sha256": "dd6caeb8220d932b16250ac6ec4b4266719e452b614c44f5207f0ae9ce049cfd",
+    "policy_sha256": "3e26887d9660e5df6e43d1d24bcb63fba7f00d7d78f1be2e03f562b2c7c1370c",
     "robots_fetch_state": "ok",
     "bot_policies": {
       "GPTBot": "partial",

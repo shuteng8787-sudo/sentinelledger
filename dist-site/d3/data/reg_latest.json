@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:04:19Z",
+  "generated_at": "2026-12-23T17:14:40Z",
   "source": "US Federal Register API v1 (Public Domain)",
   "summary": {
     "documents_tracked": 100,
@@ -7,7 +7,7 @@
     "open_comments_count": 13,
     "urgent_deadlines_30d": 14,
     "export_control_count": 18,
-    "diffs_today": 1
+    "diffs_today": 0
   },
   "documents": [
     {

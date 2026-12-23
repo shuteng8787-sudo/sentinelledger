@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-23T17:03:28Z",
+  "generated_at": "2026-12-23T17:13:14Z",
   "source_note": "Direct public web endpoints on a self-curated seed list (no non-commercial ranking lists redistributed).",
   "summary": {
     "domains_scanned": 45,
     "reachable_count": 44,
-    "strict_block_count": 14,
+    "strict_block_count": 15,
     "llms_txt_count": 18,
     "tdmrep_count": 1,
     "agent_json_count": 1,
-    "diffs_today": 2
+    "diffs_today": 0
   },
   "domains": [
     {
@@ -731,19 +731,19 @@
       "x_robots_tag": null,
       "content_signal": null,
       "tdmrep": {
-        "status": 404,
+        "status": 429,
         "valid_json": false,
         "present": false,
         "sha256": null
       },
       "llms_txt": {
-        "status": 404,
+        "status": 429,
         "present": false,
         "bytes": 0,
         "sha256": null
       },
       "agent_json": {
-        "status": 404,
+        "status": 429,
         "present": false,
         "sha256": null
       },
@@ -1270,7 +1270,7 @@
         "sha256": null
       },
       "llms_txt": {
-        "status": 404,
+        "status": null,
         "present": false,
         "bytes": 0,
         "sha256": null
@@ -1655,22 +1655,22 @@
       "domain": "notion.so",
       "category": "saas_cloud",
       "reachable": true,
-      "robots_status": null,
-      "robots_fetch_state": "unreachable",
-      "robots_present": false,
+      "robots_status": 200,
+      "robots_fetch_state": "ok",
+      "robots_present": true,
       "bot_policies": {
-        "GPTBot": "unspecified",
-        "OAI-SearchBot": "unspecified",
-        "ClaudeBot": "unspecified",
-        "PerplexityBot": "unspecified",
-        "Google-Extended": "unspecified",
-        "CCBot": "unspecified",
-        "Applebot-Extended": "unspecified",
-        "Meta-ExternalAgent": "unspecified",
-        "Amazonbot": "unspecified",
-        "Bytespider": "unspecified"
+        "GPTBot": "partial",
+        "OAI-SearchBot": "partial",
+        "ClaudeBot": "partial",
+        "PerplexityBot": "partial",
+        "Google-Extended": "partial",
+        "CCBot": "partial",
+        "Applebot-Extended": "partial",
+        "Meta-ExternalAgent": "partial",
+        "Amazonbot": "disallow",
+        "Bytespider": "partial"
       },
-      "strict_blocks": 0,
+      "strict_blocks": 1,
       "x_robots_tag": null,
       "content_signal": null,
       "tdmrep": {
@@ -1690,7 +1690,7 @@
         "present": false,
         "sha256": null
       },
-      "policy_sha256": "2f239ccbe9a2db78551ac4b26bfefdb549b750a0dca209b9b443e05f069a8fff"
+      "policy_sha256": "3e26887d9660e5df6e43d1d24bcb63fba7f00d7d78f1be2e03f562b2c7c1370c"
     },
     {
       "domain": "shopify.com",
