@@ -48,9 +48,9 @@ class TestCrawlLedger(unittest.TestCase):
                 "reachable": True,
                 "policy_sha256": "newhash",
                 "bot_policies": {"GPTBot": "disallow"},
-                "llms_txt": {"present": True, "sha256": "abc"},
-                "tdmrep": {"present": False, "sha256": None},
-                "agent_json": {"present": False, "sha256": None},
+                "llms_txt": {"status": 200, "present": True, "sha256": "abc"},
+                "tdmrep": {"status": 404, "present": False, "sha256": None},
+                "agent_json": {"status": 404, "present": False, "sha256": None},
             }
         ]
         diffs = collector.diff_snapshots(prev, cur, "2026-12-23")
@@ -103,15 +103,39 @@ class TestCrawlLedger(unittest.TestCase):
         }
         cur = [{
             "domain": "example.com", "category": "ai_labs", "reachable": True, "policy_sha256": "h2",
+            "robots_fetch_state": "ok",
             "bot_policies": {"GPTBot": "allow"},
-            "llms_txt": {"present": False, "sha256": None},
-            "tdmrep": {"present": False, "sha256": None},
-            "agent_json": {"present": False, "sha256": None},
+            "llms_txt": {"status": 404, "present": False, "sha256": None},
+            "tdmrep": {"status": 404, "present": False, "sha256": None},
+            "agent_json": {"status": 404, "present": False, "sha256": None},
             "x_robots_tag": "noai, noimageai", "content_signal": None,
         }]
         diffs = collector.diff_snapshots(prev, cur, "2026-12-23")
         self.assertEqual(len(diffs), 1)
         self.assertIn("x_robots_tag", diffs[0]["changed_fields"])
+
+    def test_robots_fetch_error_never_emits_false_bot_diff(self) -> None:
+        prev = {
+            "developer.mozilla.org": {
+                "policy_sha256": "oldhash",
+                "robots_fetch_state": "ok",
+                "bot_policies": {"GPTBot": "partial", "ClaudeBot": "partial"},
+                "llms_txt_status": 404, "llms_txt_present": False, "llms_txt_sha256": None,
+                "tdmrep_status": 404, "tdmrep_present": False, "tdmrep_sha256": None,
+                "agent_json_status": 404, "agent_json_present": False, "agent_json_sha256": None,
+                "x_robots_tag": None, "content_signal": None,
+            }
+        }
+        cur = [{
+            "domain": "developer.mozilla.org", "category": "dev_docs", "reachable": True, "policy_sha256": "newhash",
+            "robots_fetch_state": "http_error",
+            "bot_policies": {"GPTBot": "unspecified", "ClaudeBot": "unspecified"},
+            "llms_txt": {"status": 503, "present": False, "sha256": None},
+            "tdmrep": {"status": 404, "present": False, "sha256": None},
+            "agent_json": {"status": 404, "present": False, "sha256": None},
+            "x_robots_tag": None, "content_signal": None,
+        }]
+        self.assertEqual(collector.diff_snapshots(prev, cur, "2026-12-23"), [])
 
 
 if __name__ == "__main__":

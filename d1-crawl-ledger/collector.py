@@ -165,6 +165,11 @@ def compute_policy_hash(record: dict[str, Any]) -> str:
     return hashlib.sha256(raw).hexdigest()
 
 
+def _clean_aux_status(status: Any) -> bool:
+    """True only when an auxiliary endpoint returned a definitive response (not timeout or 5xx)."""
+    return isinstance(status, int) and status < 500
+
+
 def diff_snapshots(prev_history: dict[str, Any], current_records: list[dict[str, Any]], date_str: str) -> list[dict[str, Any]]:
     diffs: list[dict[str, Any]] = []
     for rec in current_records:
@@ -177,22 +182,32 @@ def diff_snapshots(prev_history: dict[str, Any], current_records: list[dict[str,
         if prev.get("policy_sha256") == rec.get("policy_sha256"):
             continue
         changed_fields: list[str] = []
-        old_bots = prev.get("bot_policies", {})
-        new_bots = rec.get("bot_policies", {})
         bot_changes = {}
-        for bot in AI_BOTS:
-            if old_bots.get(bot) != new_bots.get(bot):
-                bot_changes[bot] = {"from": old_bots.get(bot), "to": new_bots.get(bot)}
-        if bot_changes:
-            changed_fields.append("bot_policies")
+        prev_robots_ok = prev.get("robots_fetch_state", "ok") == "ok"
+        cur_robots_ok = rec.get("robots_fetch_state", "ok") == "ok"
+        if prev_robots_ok and cur_robots_ok:
+            old_bots = prev.get("bot_policies", {})
+            new_bots = rec.get("bot_policies", {})
+            for bot in AI_BOTS:
+                if old_bots.get(bot) != new_bots.get(bot):
+                    bot_changes[bot] = {"from": old_bots.get(bot), "to": new_bots.get(bot)}
+            if bot_changes:
+                changed_fields.append("bot_policies")
+            for hdr_key in ("x_robots_tag", "content_signal"):
+                if prev.get(hdr_key) != rec.get(hdr_key):
+                    changed_fields.append(hdr_key)
         for key in ("llms_txt", "tdmrep", "agent_json"):
-            if bool(prev.get(f"{key}_present")) != bool(rec.get(key, {}).get("present")):
+            aux = rec.get(key) or {}
+            prev_st = prev.get(f"{key}_status")
+            cur_st = aux.get("status")
+            if prev_st is not None and not _clean_aux_status(prev_st):
+                continue
+            if not _clean_aux_status(cur_st):
+                continue
+            if bool(prev.get(f"{key}_present")) != bool(aux.get("present")):
                 changed_fields.append(f"{key}_presence")
-            elif prev.get(f"{key}_sha256") != rec.get(key, {}).get("sha256"):
+            elif prev.get(f"{key}_sha256") != aux.get("sha256"):
                 changed_fields.append(f"{key}_content")
-        for hdr_key in ("x_robots_tag", "content_signal"):
-            if prev.get(hdr_key) != rec.get(hdr_key):
-                changed_fields.append(hdr_key)
         if changed_fields:
             diffs.append({
                 "date": date_str,
@@ -422,19 +437,28 @@ def main() -> int:
 
     for rec in records:
         if rec.get("reachable"):
-            prev_history[rec["domain"]] = {
+            existing = prev_history.get(rec["domain"]) if isinstance(prev_history.get(rec["domain"]), dict) else {}
+            cur_robots_ok = rec.get("robots_fetch_state") == "ok"
+            keep_prev_robots = (not cur_robots_ok) and bool(existing) and existing.get("robots_fetch_state", "ok") == "ok"
+            updated: dict[str, Any] = {
                 "last_seen": date_str,
-                "policy_sha256": rec["policy_sha256"],
-                "bot_policies": rec["bot_policies"],
-                "llms_txt_present": rec["llms_txt"]["present"],
-                "llms_txt_sha256": rec["llms_txt"]["sha256"],
-                "tdmrep_present": rec["tdmrep"]["present"],
-                "tdmrep_sha256": rec["tdmrep"]["sha256"],
-                "agent_json_present": rec["agent_json"]["present"],
-                "agent_json_sha256": rec["agent_json"]["sha256"],
-                "x_robots_tag": rec.get("x_robots_tag"),
-                "content_signal": rec.get("content_signal"),
+                "policy_sha256": existing.get("policy_sha256") if keep_prev_robots else rec["policy_sha256"],
+                "robots_fetch_state": existing.get("robots_fetch_state", "ok") if keep_prev_robots else rec.get("robots_fetch_state"),
+                "bot_policies": existing.get("bot_policies") if keep_prev_robots else rec["bot_policies"],
+                "x_robots_tag": existing.get("x_robots_tag") if keep_prev_robots else rec.get("x_robots_tag"),
+                "content_signal": existing.get("content_signal") if keep_prev_robots else rec.get("content_signal"),
             }
+            for key in ("llms_txt", "tdmrep", "agent_json"):
+                aux = rec.get(key) or {}
+                if _clean_aux_status(aux.get("status")) or not existing:
+                    updated[f"{key}_status"] = aux.get("status")
+                    updated[f"{key}_present"] = aux.get("present")
+                    updated[f"{key}_sha256"] = aux.get("sha256")
+                else:
+                    updated[f"{key}_status"] = existing.get(f"{key}_status")
+                    updated[f"{key}_present"] = existing.get(f"{key}_present")
+                    updated[f"{key}_sha256"] = existing.get(f"{key}_sha256")
+            prev_history[rec["domain"]] = updated
     HISTORY_FILE.write_text(json.dumps(prev_history, ensure_ascii=False, indent=2), encoding="utf-8")
 
     summary = {

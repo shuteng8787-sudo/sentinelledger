@@ -31,7 +31,7 @@ class TestRegDiff(unittest.TestCase):
         self.assertIsNone(collector.days_until(None, date(2026, 12, 23)))
 
     def test_detect_diffs_and_render(self) -> None:
-        prev = {"2026-001": {"sig": "Old|Rule|2026-12-30|None"}}
+        prev = {"2026-001": {"sig": "Old|Rule|2026-12-30|None", "schema_version": collector.SCHEMA_VERSION}}
         docs = [{
             "document_number": "2026-001",
             "title": "New AI Export Rule",
@@ -47,6 +47,9 @@ class TestRegDiff(unittest.TestCase):
         diffs = collector.detect_diffs(prev, docs, "2026-12-23")
         self.assertEqual(len(diffs), 1)
         self.assertEqual(diffs[0]["change"], "updated_filing")
+        # Legacy schema entry without schema_version must NOT emit a false migration diff.
+        prev_legacy = {"2026-001": {"sig": "New AI Export Rule|Rule|None|None"}}
+        self.assertEqual(collector.detect_diffs(prev_legacy, docs, "2026-12-23"), [])
         out = collector.render_html({
             "generated_at": "2026-12-23T00:00:00Z",
             "summary": {"documents_tracked": 1, "rules_and_proposed": 1, "open_comments_count": 1, "urgent_deadlines_30d": 1, "export_control_count": 1, "diffs_today": 1},

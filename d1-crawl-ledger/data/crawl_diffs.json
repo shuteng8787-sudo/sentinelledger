@@ -12,58 +12,6 @@
   },
   {
     "date": "2026-12-23",
-    "domain": "developer.mozilla.org",
-    "category": "dev_docs",
-    "prev_sha256": "56dab59e4f38216ac481164b473e6ef4341e569512f11d3e9ed00cce652472fd",
-    "new_sha256": "702efdb727dcad2c9e6607e4c4b261b49faf1590244e34627ce81f17aed08efb",
-    "changed_fields": [
-      "bot_policies"
-    ],
-    "bot_changes": {
-      "GPTBot": {
-        "from": "partial",
-        "to": "unspecified"
-      },
-      "OAI-SearchBot": {
-        "from": "partial",
-        "to": "unspecified"
-      },
-      "ClaudeBot": {
-        "from": "partial",
-        "to": "unspecified"
-      },
-      "PerplexityBot": {
-        "from": "partial",
-        "to": "unspecified"
-      },
-      "Google-Extended": {
-        "from": "partial",
-        "to": "unspecified"
-      },
-      "CCBot": {
-        "from": "partial",
-        "to": "unspecified"
-      },
-      "Applebot-Extended": {
-        "from": "partial",
-        "to": "unspecified"
-      },
-      "Meta-ExternalAgent": {
-        "from": "partial",
-        "to": "unspecified"
-      },
-      "Amazonbot": {
-        "from": "partial",
-        "to": "unspecified"
-      },
-      "Bytespider": {
-        "from": "partial",
-        "to": "unspecified"
-      }
-    }
-  },
-  {
-    "date": "2026-12-23",
     "domain": "supabase.com",
     "category": "saas_cloud",
     "prev_sha256": "83e27c445542e05f8d02e9d1f8fe4acca78e1a69e63ef73f6c0ff7fc7c095830",

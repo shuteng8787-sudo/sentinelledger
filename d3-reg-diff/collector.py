@@ -23,6 +23,8 @@ LATEST_FILE = DATA_DIR / "reg_latest.json"
 HISTORY_FILE = DATA_DIR / "reg_history.json"
 DIFFS_FILE = DATA_DIR / "reg_diffs.json"
 
+SCHEMA_VERSION = "d3-reg-v2"
+
 QUERIES = [
     "artificial intelligence",
     "advanced computing semiconductor export",
@@ -72,6 +74,9 @@ def detect_diffs(prev_history: dict[str, Any], docs: list[dict[str, Any]], date_
         if prev is None:
             if prev_history:
                 diffs.append({"date": date_str, "change": "new_filing", "document_number": num, "title": d["title"], "track": d["track"]})
+        elif prev.get("schema_version") != SCHEMA_VERSION:
+            # Skip baseline schema migrations so newly added fields never inflate regulatory diffs.
+            continue
         elif prev.get("sig") != sig:
             diffs.append({"date": date_str, "change": "updated_filing", "document_number": num, "title": d["title"], "track": d["track"]})
     return diffs
@@ -231,7 +236,7 @@ def main() -> int:
 
     for d in docs:
         sig = f"{d.get('title')}|{d.get('type')}|{d.get('comments_close_on')}|{d.get('effective_on')}"
-        prev_history[d["document_number"]] = {"last_seen": date_str, "sig": sig}
+        prev_history[d["document_number"]] = {"last_seen": date_str, "sig": sig, "schema_version": SCHEMA_VERSION}
     HISTORY_FILE.write_text(json.dumps(prev_history, ensure_ascii=False, indent=2), encoding="utf-8")
 
     summary = {
