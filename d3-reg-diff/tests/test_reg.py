@@ -21,6 +21,10 @@ class TestRegDiff(unittest.TestCase):
             collector.classify_track("Copyrightability of Generative AI Outputs", "", ["Copyright Office"]),
             "Copyright & Training Data",
         )
+        self.assertNotEqual(
+            collector.classify_track("Department of Education Administration Grant", "", []),
+            "AI Safety & Standards",
+        )
 
     def test_days_until(self) -> None:
         self.assertEqual(collector.days_until("2026-12-30", date(2026, 12, 23)), 7)

@@ -102,14 +102,14 @@ def build_all() -> dict:
       <h2>AI Crawler Consent &amp; TDM Archive</h2>
       <p>Daily SHA-256 policy snapshots and diffs of <code>/robots.txt</code> (10 AI bots), <code>/.well-known/tdmrep.json</code>, <code>/llms.txt</code>, and <code>/.well-known/agent.json</code>.</p>
       <div class="stats">Domains: <strong>{d1_sum.get('domains_scanned', 0)}</strong> · Reachable: <strong>{d1_sum.get('reachable_count', 0)}</strong> · llms.txt: <strong>{d1_sum.get('llms_txt_count', 0)}</strong> · Diffs: <strong>{d1_sum.get('diffs_today', 0)}</strong></div>
-      <a class="btn" href="./d1/">Open CrawlLedger →</a>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;"><a class="btn" href="./d1/">Open CrawlLedger →</a><a class="btn" style="background:#1e3a5f;color:#e6edf7;border:1px solid #3b6ea5;" href="https://apify.com/veritydata/ai-crawler-consent-radar" target="_blank" rel="noopener">Try Live on Apify (Free)</a></div>
     </div>
     <div class="card">
       <span class="badge">D2 · ExploitPulse</span>
       <h2>AI Stack Exploit Velocity Radar</h2>
       <p>Tracks 30 core PyPI &amp; npm AI packages across OSV.dev advisories, CISA KEV (CC0), and FIRST EPSS probability spikes before active exploitation.</p>
       <div class="stats">Packages: <strong>{d2_sum.get('packages_monitored', 0)}</strong> · CVEs: <strong>{d2_sum.get('unique_cves', 0)}</strong> · KEV Hits: <strong>{d2_sum.get('kev_hits', 0)}</strong> · High EPSS: <strong>{d2_sum.get('high_epss_count', 0)}</strong></div>
-      <a class="btn" href="./d2/">Open ExploitPulse →</a>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;"><a class="btn" href="./d2/">Open ExploitPulse →</a><a class="btn" style="background:#1e3a5f;color:#e6edf7;border:1px solid #3b6ea5;" href="https://apify.com/veritydata/ai-stack-exploit-pulse" target="_blank" rel="noopener">Apify API (Free)</a></div>
     </div>
     <div class="card">
       <span class="badge">D3 · RegDiff</span>
@@ -147,8 +147,8 @@ def build_all() -> dict:
         "# SentinelLedger\n\n"
         "> Time-compounding telemetry for AI crawler consent, AI stack exploit velocity, and US AI & export-control regulations.\n\n"
         "## Live Pages & Data\n"
-        f"- [D1 CrawlLedger]({base_url}/d1/): {d1_sum.get('domains_scanned', 0)} domains (`{base_url}/d1/data/crawl_latest.json`)\n"
-        f"- [D2 ExploitPulse]({base_url}/d2/): {d2_sum.get('packages_monitored', 0)} AI stack packages / {d2_sum.get('unique_cves', 0)} CVEs (`{base_url}/d2/data/exploits_latest.json`)\n"
+        f"- [D1 CrawlLedger]({base_url}/d1/): {d1_sum.get('domains_scanned', 0)} domains (`{base_url}/d1/data/crawl_latest.json`) | [Live Custom Domain Audit on Apify](https://apify.com/veritydata/ai-crawler-consent-radar)\n"
+        f"- [D2 ExploitPulse]({base_url}/d2/): {d2_sum.get('packages_monitored', 0)} AI stack packages / {d2_sum.get('unique_cves', 0)} CVEs (`{base_url}/d2/data/exploits_latest.json`) | [Apify Free Tier](https://apify.com/veritydata/ai-stack-exploit-pulse)\n"
         f"- [D3 RegDiff]({base_url}/d3/): {d3_sum.get('documents_tracked', 0)} US Federal Register docs (`{base_url}/d3/data/reg_latest.json`)\n\n"
         "## Edge API\n"
         "- Base URL: `https://sentinelledger-api.veritylab.workers.dev`\n"

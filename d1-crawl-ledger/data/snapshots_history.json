@@ -19,7 +19,9 @@
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": null,
+    "content_signal": null
   },
   "cursor.com": {
     "last_seen": "2026-12-23",
@@ -41,7 +43,9 @@
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": null,
+    "content_signal": null
   },
   "deepmind.google": {
     "last_seen": "2026-12-23",
@@ -63,11 +67,13 @@
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": null,
+    "content_signal": null
   },
   "docs.anthropic.com": {
     "last_seen": "2026-12-23",
-    "policy_sha256": "e927bff43789e2ea2401051847c93e986468693b506b502d1331288e901282fa",
+    "policy_sha256": "a193ddfd3c2ad382fe9ac9c353874f36907e56a130ab3ecaf7767e3b60c6395b",
     "bot_policies": {
       "GPTBot": "partial",
       "OAI-SearchBot": "partial",
@@ -81,11 +87,13 @@
       "Bytespider": "partial"
     },
     "llms_txt_present": true,
-    "llms_txt_sha256": "ddb8062703238eaf",
+    "llms_txt_sha256": "2d543179aa1b9548",
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": null,
+    "content_signal": null
   },
   "huggingface.co": {
     "last_seen": "2026-12-23",
@@ -107,7 +115,9 @@
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": null,
+    "content_signal": null
   },
   "openai.com": {
     "last_seen": "2026-12-23",
@@ -129,7 +139,9 @@
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": null,
+    "content_signal": null
   },
   "aws.amazon.com": {
     "last_seen": "2026-12-23",
@@ -151,7 +163,9 @@
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": null,
+    "content_signal": null
   },
   "cloud.google.com": {
     "last_seen": "2026-12-23",
@@ -173,29 +187,33 @@
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": null,
+    "content_signal": null
   },
   "developer.mozilla.org": {
     "last_seen": "2026-12-23",
-    "policy_sha256": "56dab59e4f38216ac481164b473e6ef4341e569512f11d3e9ed00cce652472fd",
+    "policy_sha256": "702efdb727dcad2c9e6607e4c4b261b49faf1590244e34627ce81f17aed08efb",
     "bot_policies": {
-      "GPTBot": "partial",
-      "OAI-SearchBot": "partial",
-      "ClaudeBot": "partial",
-      "PerplexityBot": "partial",
-      "Google-Extended": "partial",
-      "CCBot": "partial",
-      "Applebot-Extended": "partial",
-      "Meta-ExternalAgent": "partial",
-      "Amazonbot": "partial",
-      "Bytespider": "partial"
+      "GPTBot": "unspecified",
+      "OAI-SearchBot": "unspecified",
+      "ClaudeBot": "unspecified",
+      "PerplexityBot": "unspecified",
+      "Google-Extended": "unspecified",
+      "CCBot": "unspecified",
+      "Applebot-Extended": "unspecified",
+      "Meta-ExternalAgent": "unspecified",
+      "Amazonbot": "unspecified",
+      "Bytespider": "unspecified"
     },
     "llms_txt_present": false,
     "llms_txt_sha256": null,
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": null,
+    "content_signal": null
   },
   "developers.cloudflare.com": {
     "last_seen": "2026-12-23",
@@ -217,7 +235,9 @@
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": null,
+    "content_signal": null
   },
   "docs.github.com": {
     "last_seen": "2026-12-23",
@@ -239,7 +259,9 @@
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": null,
+    "content_signal": null
   },
   "docs.stripe.com": {
     "last_seen": "2026-12-23",
@@ -261,7 +283,9 @@
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": null,
+    "content_signal": null
   },
   "github.com": {
     "last_seen": "2026-12-23",
@@ -283,7 +307,9 @@
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": null,
+    "content_signal": null
   },
   "learn.microsoft.com": {
     "last_seen": "2026-12-23",
@@ -305,7 +331,9 @@
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": null,
+    "content_signal": null
   },
   "npmjs.com": {
     "last_seen": "2026-12-23",
@@ -327,7 +355,9 @@
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": null,
+    "content_signal": null
   },
   "pypi.org": {
     "last_seen": "2026-12-23",
@@ -349,7 +379,9 @@
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": null,
+    "content_signal": null
   },
   "stackoverflow.com": {
     "last_seen": "2026-12-23",
@@ -371,7 +403,9 @@
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": null,
+    "content_signal": null
   },
   "amazon.com": {
     "last_seen": "2026-12-23",
@@ -393,7 +427,9 @@
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": null,
+    "content_signal": null
   },
   "ebay.com": {
     "last_seen": "2026-12-23",
@@ -415,7 +451,9 @@
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": null,
+    "content_signal": null
   },
   "etsy.com": {
     "last_seen": "2026-12-23",
@@ -437,7 +475,9 @@
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": null,
+    "content_signal": null
   },
   "walmart.com": {
     "last_seen": "2026-12-23",
@@ -459,7 +499,9 @@
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": null,
+    "content_signal": null
   },
   "bbc.com": {
     "last_seen": "2026-12-23",
@@ -481,7 +523,9 @@
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": "bingbot: noarchive",
+    "content_signal": null
   },
   "bloomberg.com": {
     "last_seen": "2026-12-23",
@@ -503,7 +547,9 @@
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": null,
+    "content_signal": null
   },
   "economist.com": {
     "last_seen": "2026-12-23",
@@ -525,7 +571,9 @@
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": null,
+    "content_signal": null
   },
   "ft.com": {
     "last_seen": "2026-12-23",
@@ -547,7 +595,9 @@
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": null,
+    "content_signal": null
   },
   "nature.com": {
     "last_seen": "2026-12-23",
@@ -569,7 +619,9 @@
     "tdmrep_present": true,
     "tdmrep_sha256": "84ebcae52c6e686a",
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": null,
+    "content_signal": null
   },
   "nytimes.com": {
     "last_seen": "2026-12-23",
@@ -591,7 +643,9 @@
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": null,
+    "content_signal": null
   },
   "reddit.com": {
     "last_seen": "2026-12-23",
@@ -613,7 +667,9 @@
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": null,
+    "content_signal": null
   },
   "reuters.com": {
     "last_seen": "2026-12-23",
@@ -635,7 +691,9 @@
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": null,
+    "content_signal": null
   },
   "techcrunch.com": {
     "last_seen": "2026-12-23",
@@ -657,7 +715,9 @@
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": "noindex, follow",
+    "content_signal": null
   },
   "theguardian.com": {
     "last_seen": "2026-12-23",
@@ -679,7 +739,9 @@
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": "bingbot: noarchive",
+    "content_signal": null
   },
   "theverge.com": {
     "last_seen": "2026-12-23",
@@ -701,7 +763,9 @@
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": null,
+    "content_signal": null
   },
   "wikipedia.org": {
     "last_seen": "2026-12-23",
@@ -723,7 +787,9 @@
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": null,
+    "content_signal": null
   },
   "wired.com": {
     "last_seen": "2026-12-23",
@@ -745,7 +811,9 @@
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": null,
+    "content_signal": null
   },
   "apify.com": {
     "last_seen": "2026-12-23",
@@ -767,7 +835,9 @@
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": null,
+    "content_signal": null
   },
   "atlassian.com": {
     "last_seen": "2026-12-23",
@@ -789,7 +859,9 @@
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": null,
+    "content_signal": null
   },
   "cloudflare.com": {
     "last_seen": "2026-12-23",
@@ -811,7 +883,9 @@
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": true,
-    "agent_json_sha256": "d4767b363f00a7f2"
+    "agent_json_sha256": "d4767b363f00a7f2",
+    "x_robots_tag": null,
+    "content_signal": null
   },
   "figma.com": {
     "last_seen": "2026-12-23",
@@ -833,7 +907,9 @@
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": null,
+    "content_signal": null
   },
   "linear.app": {
     "last_seen": "2026-12-23",
@@ -855,7 +931,9 @@
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": null,
+    "content_signal": null
   },
   "shopify.com": {
     "last_seen": "2026-12-23",
@@ -877,7 +955,9 @@
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": null,
+    "content_signal": null
   },
   "stripe.com": {
     "last_seen": "2026-12-23",
@@ -899,11 +979,13 @@
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": null,
+    "content_signal": null
   },
   "supabase.com": {
     "last_seen": "2026-12-23",
-    "policy_sha256": "83e27c445542e05f8d02e9d1f8fe4acca78e1a69e63ef73f6c0ff7fc7c095830",
+    "policy_sha256": "da1971ca670f4032f790eaf95a7d601af803cfb6a317810fc1512a477d04455e",
     "bot_policies": {
       "GPTBot": "allow",
       "OAI-SearchBot": "allow",
@@ -917,11 +999,13 @@
       "Bytespider": "allow"
     },
     "llms_txt_present": true,
-    "llms_txt_sha256": "b243a24a662dcea0",
+    "llms_txt_sha256": "ee5843754b34ece6",
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": null,
+    "content_signal": null
   },
   "vercel.com": {
     "last_seen": "2026-12-23",
@@ -943,6 +1027,8 @@
     "tdmrep_present": false,
     "tdmrep_sha256": null,
     "agent_json_present": false,
-    "agent_json_sha256": null
+    "agent_json_sha256": null,
+    "x_robots_tag": null,
+    "content_signal": null
   }
 }

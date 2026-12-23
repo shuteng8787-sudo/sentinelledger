@@ -86,6 +86,33 @@ class TestCrawlLedger(unittest.TestCase):
         self.assertIn("CrawlLedger", out)
         self.assertIn("example.com", out)
 
+    def test_parse_tdmrep_w3c_array_and_x_robots_diff(self) -> None:
+        self.assertEqual(collector._parse_tdmrep('[{"location":"/","tdm-reservation":1}]'), (True, True))
+        self.assertEqual(collector._parse_tdmrep('{"hello":"world"}'), (True, False))
+        self.assertEqual(collector._parse_tdmrep('not json'), (False, False))
+
+        prev = {
+            "example.com": {
+                "policy_sha256": "h1",
+                "bot_policies": {"GPTBot": "allow"},
+                "llms_txt_present": False, "llms_txt_sha256": None,
+                "tdmrep_present": False, "tdmrep_sha256": None,
+                "agent_json_present": False, "agent_json_sha256": None,
+                "x_robots_tag": None, "content_signal": None,
+            }
+        }
+        cur = [{
+            "domain": "example.com", "category": "ai_labs", "reachable": True, "policy_sha256": "h2",
+            "bot_policies": {"GPTBot": "allow"},
+            "llms_txt": {"present": False, "sha256": None},
+            "tdmrep": {"present": False, "sha256": None},
+            "agent_json": {"present": False, "sha256": None},
+            "x_robots_tag": "noai, noimageai", "content_signal": None,
+        }]
+        diffs = collector.diff_snapshots(prev, cur, "2026-12-23")
+        self.assertEqual(len(diffs), 1)
+        self.assertIn("x_robots_tag", diffs[0]["changed_fields"])
+
 
 if __name__ == "__main__":
     unittest.main()

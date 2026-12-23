@@ -3,8 +3,8 @@
 > Time-compounding telemetry for AI crawler consent, AI stack exploit velocity, and US AI & export-control regulations.
 
 ## Live Pages & Data
-- [D1 CrawlLedger](https://shuteng8787-sudo.github.io/sentinelledger/d1/): 45 domains (`https://shuteng8787-sudo.github.io/sentinelledger/d1/data/crawl_latest.json`)
-- [D2 ExploitPulse](https://shuteng8787-sudo.github.io/sentinelledger/d2/): 30 AI stack packages / 115 CVEs (`https://shuteng8787-sudo.github.io/sentinelledger/d2/data/exploits_latest.json`)
+- [D1 CrawlLedger](https://shuteng8787-sudo.github.io/sentinelledger/d1/): 45 domains (`https://shuteng8787-sudo.github.io/sentinelledger/d1/data/crawl_latest.json`) | [Live Custom Domain Audit on Apify](https://apify.com/veritydata/ai-crawler-consent-radar)
+- [D2 ExploitPulse](https://shuteng8787-sudo.github.io/sentinelledger/d2/): 30 AI stack packages / 146 CVEs (`https://shuteng8787-sudo.github.io/sentinelledger/d2/data/exploits_latest.json`) | [Apify Free Tier](https://apify.com/veritydata/ai-stack-exploit-pulse)
 - [D3 RegDiff](https://shuteng8787-sudo.github.io/sentinelledger/d3/): 100 US Federal Register docs (`https://shuteng8787-sudo.github.io/sentinelledger/d3/data/reg_latest.json`)
 
 ## Edge API

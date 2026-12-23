@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T01:08:51Z",
+  "generated_at": "2026-12-23T09:18:46Z",
   "source_note": "Direct public web endpoints on a self-curated seed list (no non-commercial ranking lists redistributed).",
   "summary": {
     "domains_scanned": 45,
@@ -8,7 +8,7 @@
     "llms_txt_count": 17,
     "tdmrep_count": 1,
     "agent_json_count": 1,
-    "diffs_today": 0
+    "diffs_today": 3
   },
   "domains": [
     {
@@ -16,6 +16,7 @@
       "category": "ai_labs",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "allow",
@@ -34,6 +35,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 404,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -55,6 +57,7 @@
       "category": "ai_labs",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "partial",
@@ -73,6 +76,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 200,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -94,6 +98,7 @@
       "category": "ai_labs",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "allow",
@@ -112,6 +117,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 404,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -133,6 +139,7 @@
       "category": "ai_labs",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "partial",
@@ -151,6 +158,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 200,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -158,20 +166,21 @@
         "status": 200,
         "present": true,
         "bytes": 160000,
-        "sha256": "ddb8062703238eaf"
+        "sha256": "2d543179aa1b9548"
       },
       "agent_json": {
         "status": 200,
         "present": false,
         "sha256": null
       },
-      "policy_sha256": "e927bff43789e2ea2401051847c93e986468693b506b502d1331288e901282fa"
+      "policy_sha256": "a193ddfd3c2ad382fe9ac9c353874f36907e56a130ab3ecaf7767e3b60c6395b"
     },
     {
       "domain": "huggingface.co",
       "category": "ai_labs",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "allow",
@@ -190,6 +199,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 401,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -211,6 +221,7 @@
       "category": "ai_labs",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "partial",
@@ -229,6 +240,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 404,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -250,6 +262,7 @@
       "category": "dev_docs",
       "reachable": false,
       "robots_status": null,
+      "robots_fetch_state": "unreachable",
       "robots_present": false,
       "bot_policies": {
         "GPTBot": "unspecified",
@@ -268,6 +281,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": null,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -289,6 +303,7 @@
       "category": "dev_docs",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "partial",
@@ -307,6 +322,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 404,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -328,6 +344,7 @@
       "category": "dev_docs",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "partial",
@@ -346,6 +363,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 200,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -366,25 +384,27 @@
       "domain": "developer.mozilla.org",
       "category": "dev_docs",
       "reachable": true,
-      "robots_status": 200,
-      "robots_present": true,
+      "robots_status": null,
+      "robots_fetch_state": "unreachable",
+      "robots_present": false,
       "bot_policies": {
-        "GPTBot": "partial",
-        "OAI-SearchBot": "partial",
-        "ClaudeBot": "partial",
-        "PerplexityBot": "partial",
-        "Google-Extended": "partial",
-        "CCBot": "partial",
-        "Applebot-Extended": "partial",
-        "Meta-ExternalAgent": "partial",
-        "Amazonbot": "partial",
-        "Bytespider": "partial"
+        "GPTBot": "unspecified",
+        "OAI-SearchBot": "unspecified",
+        "ClaudeBot": "unspecified",
+        "PerplexityBot": "unspecified",
+        "Google-Extended": "unspecified",
+        "CCBot": "unspecified",
+        "Applebot-Extended": "unspecified",
+        "Meta-ExternalAgent": "unspecified",
+        "Amazonbot": "unspecified",
+        "Bytespider": "unspecified"
       },
       "strict_blocks": 0,
       "x_robots_tag": null,
       "content_signal": null,
       "tdmrep": {
         "status": 404,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -395,17 +415,18 @@
         "sha256": null
       },
       "agent_json": {
-        "status": 404,
+        "status": null,
         "present": false,
         "sha256": null
       },
-      "policy_sha256": "56dab59e4f38216ac481164b473e6ef4341e569512f11d3e9ed00cce652472fd"
+      "policy_sha256": "702efdb727dcad2c9e6607e4c4b261b49faf1590244e34627ce81f17aed08efb"
     },
     {
       "domain": "developers.cloudflare.com",
       "category": "dev_docs",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "partial",
@@ -424,6 +445,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 404,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -445,6 +467,7 @@
       "category": "dev_docs",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "unspecified",
@@ -463,6 +486,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 404,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -484,6 +508,7 @@
       "category": "dev_docs",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "partial",
@@ -502,6 +527,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 404,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -523,6 +549,7 @@
       "category": "dev_docs",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "partial",
@@ -541,6 +568,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 404,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -562,6 +590,7 @@
       "category": "dev_docs",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "partial",
@@ -580,6 +609,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 404,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -601,6 +631,7 @@
       "category": "dev_docs",
       "reachable": true,
       "robots_status": 403,
+      "robots_fetch_state": "http_error",
       "robots_present": false,
       "bot_policies": {
         "GPTBot": "unspecified",
@@ -619,6 +650,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 403,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -640,6 +672,7 @@
       "category": "dev_docs",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "partial",
@@ -658,6 +691,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 404,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -679,6 +713,7 @@
       "category": "dev_docs",
       "reachable": true,
       "robots_status": 418,
+      "robots_fetch_state": "http_error",
       "robots_present": false,
       "bot_policies": {
         "GPTBot": "unspecified",
@@ -697,6 +732,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 404,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -718,6 +754,7 @@
       "category": "ecommerce",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "disallow",
@@ -736,6 +773,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 404,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -757,6 +795,7 @@
       "category": "ecommerce",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "partial",
@@ -775,6 +814,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 404,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -796,6 +836,7 @@
       "category": "ecommerce",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "partial",
@@ -814,6 +855,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 404,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -835,6 +877,7 @@
       "category": "ecommerce",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "partial",
@@ -853,6 +896,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 404,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -874,6 +918,7 @@
       "category": "news_media",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "partial",
@@ -892,6 +937,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 404,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -913,6 +959,7 @@
       "category": "news_media",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "partial",
@@ -931,6 +978,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 404,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -952,6 +1000,7 @@
       "category": "news_media",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "disallow",
@@ -970,6 +1019,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 403,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -991,6 +1041,7 @@
       "category": "news_media",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "partial",
@@ -1009,6 +1060,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 404,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -1030,6 +1082,7 @@
       "category": "news_media",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "disallow",
@@ -1048,6 +1101,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 200,
+        "valid_json": true,
         "present": true,
         "sha256": "84ebcae52c6e686a"
       },
@@ -1069,6 +1123,7 @@
       "category": "news_media",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "disallow",
@@ -1087,6 +1142,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 404,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -1108,6 +1164,7 @@
       "category": "news_media",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "disallow",
@@ -1126,6 +1183,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 403,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -1147,6 +1205,7 @@
       "category": "news_media",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "partial",
@@ -1165,6 +1224,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 403,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -1186,6 +1246,7 @@
       "category": "news_media",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "disallow",
@@ -1204,6 +1265,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 404,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -1225,6 +1287,7 @@
       "category": "news_media",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "partial",
@@ -1243,6 +1306,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 404,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -1264,6 +1328,7 @@
       "category": "news_media",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "allow",
@@ -1282,6 +1347,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 404,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -1303,6 +1369,7 @@
       "category": "news_media",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "partial",
@@ -1321,6 +1388,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 404,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -1342,6 +1410,7 @@
       "category": "news_media",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "partial",
@@ -1360,6 +1429,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 403,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -1381,6 +1451,7 @@
       "category": "saas_cloud",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "partial",
@@ -1399,6 +1470,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 404,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -1420,6 +1492,7 @@
       "category": "saas_cloud",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "partial",
@@ -1438,6 +1511,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 404,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -1459,6 +1533,7 @@
       "category": "saas_cloud",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "allow",
@@ -1477,6 +1552,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 404,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -1498,6 +1574,7 @@
       "category": "saas_cloud",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "partial",
@@ -1516,6 +1593,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 404,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -1537,6 +1615,7 @@
       "category": "saas_cloud",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "partial",
@@ -1555,6 +1634,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 404,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -1576,6 +1656,7 @@
       "category": "saas_cloud",
       "reachable": false,
       "robots_status": null,
+      "robots_fetch_state": "unreachable",
       "robots_present": false,
       "bot_policies": {
         "GPTBot": "unspecified",
@@ -1594,6 +1675,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": null,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -1615,6 +1697,7 @@
       "category": "saas_cloud",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "partial",
@@ -1633,6 +1716,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 404,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -1654,6 +1738,7 @@
       "category": "saas_cloud",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "partial",
@@ -1672,6 +1757,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 404,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
@@ -1693,6 +1779,7 @@
       "category": "saas_cloud",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "allow",
@@ -1711,27 +1798,29 @@
       "content_signal": null,
       "tdmrep": {
         "status": 404,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },
       "llms_txt": {
         "status": 200,
         "present": true,
-        "bytes": 99503,
-        "sha256": "b243a24a662dcea0"
+        "bytes": 99508,
+        "sha256": "ee5843754b34ece6"
       },
       "agent_json": {
         "status": 404,
         "present": false,
         "sha256": null
       },
-      "policy_sha256": "83e27c445542e05f8d02e9d1f8fe4acca78e1a69e63ef73f6c0ff7fc7c095830"
+      "policy_sha256": "da1971ca670f4032f790eaf95a7d601af803cfb6a317810fc1512a477d04455e"
     },
     {
       "domain": "vercel.com",
       "category": "saas_cloud",
       "reachable": true,
       "robots_status": 200,
+      "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
         "GPTBot": "partial",
@@ -1750,6 +1839,7 @@
       "content_signal": null,
       "tdmrep": {
         "status": 404,
+        "valid_json": false,
         "present": false,
         "sha256": null
       },

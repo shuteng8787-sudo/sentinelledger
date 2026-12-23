@@ -190,6 +190,9 @@ def diff_snapshots(prev_history: dict[str, Any], current_records: list[dict[str,
                 changed_fields.append(f"{key}_presence")
             elif prev.get(f"{key}_sha256") != rec.get(key, {}).get("sha256"):
                 changed_fields.append(f"{key}_content")
+        for hdr_key in ("x_robots_tag", "content_signal"):
+            if prev.get(hdr_key) != rec.get(hdr_key):
+                changed_fields.append(hdr_key)
         if changed_fields:
             diffs.append({
                 "date": date_str,
@@ -240,6 +243,26 @@ def _is_valid_llms_txt(status: int | None, body: str, headers: dict[str, str]) -
     return len(body.strip()) >= 20
 
 
+def _parse_tdmrep(text: str) -> tuple[bool, bool]:
+    """Validate W3C TDMRep JSON: returns (valid_json, valid_spec)."""
+    t = text.strip()
+    if not t.startswith("[") and not t.startswith("{"):
+        return False, False
+    try:
+        obj = json.loads(t)
+    except Exception:
+        return False, False
+    if isinstance(obj, list):
+        valid_spec = len(obj) > 0 and all(
+            isinstance(item, dict) and ("location" in item or "tdm-reservation" in item)
+            for item in obj
+        )
+        return True, valid_spec
+    if isinstance(obj, dict):
+        return True, ("location" in obj or "tdm-reservation" in obj)
+    return True, False
+
+
 def audit_domain(domain: str, category: str, opener: urllib.request.OpenerDirector) -> dict[str, Any]:
     r_status, r_body, r_hdr = _fetch_url(opener, f"https://{domain}/robots.txt")
     t_status, t_body, _ = _fetch_url(opener, f"https://{domain}/.well-known/tdmrep.json")
@@ -247,8 +270,15 @@ def audit_domain(domain: str, category: str, opener: urllib.request.OpenerDirect
     a_status, a_body, _ = _fetch_url(opener, f"https://{domain}/.well-known/agent.json")
 
     robots_ok = r_status == 200 and "<html" not in r_body[:200].lower()
+    if r_status is None:
+        robots_fetch_state = "unreachable"
+    elif robots_ok:
+        robots_fetch_state = "ok"
+    else:
+        robots_fetch_state = "http_error"
     bot_policies = parse_robots_txt(r_body) if robots_ok else {b: "unspecified" for b in AI_BOTS}
-    tdm_ok = t_status == 200 and _is_valid_json(t_body)
+    tdm_valid_json, tdm_valid_spec = _parse_tdmrep(t_body) if t_status == 200 else (False, False)
+    tdm_ok = t_status == 200 and tdm_valid_spec
     llms_ok = _is_valid_llms_txt(l_status, l_body, l_hdr)
     agent_ok = a_status == 200 and _is_valid_json(a_body)
     reachable = any(s is not None for s in (r_status, t_status, l_status, a_status))
@@ -259,6 +289,7 @@ def audit_domain(domain: str, category: str, opener: urllib.request.OpenerDirect
         "category": category,
         "reachable": reachable,
         "robots_status": r_status,
+        "robots_fetch_state": robots_fetch_state,
         "robots_present": robots_ok,
         "bot_policies": bot_policies,
         "strict_blocks": strict_blocks,
@@ -266,6 +297,7 @@ def audit_domain(domain: str, category: str, opener: urllib.request.OpenerDirect
         "content_signal": r_hdr.get("content-signal"),
         "tdmrep": {
             "status": t_status,
+            "valid_json": tdm_valid_json,
             "present": tdm_ok,
             "sha256": hashlib.sha256(t_body.encode("utf-8")).hexdigest()[:16] if tdm_ok else None,
         },
@@ -330,6 +362,7 @@ def render_html(payload: dict[str, Any]) -> str:
   <p><a href="../">← SentinelLedger Home</a></p>
   <h1>D1 · CrawlLedger — AI Crawler Consent &amp; TDM Archive</h1>
   <p style="color:var(--muted)">Daily SHA-256 policy snapshots of <code>/robots.txt</code>, <code>/.well-known/tdmrep.json</code> (EU AI Act Art. 53), <code>/llms.txt</code>, and <code>/.well-known/agent.json</code>. Generated: {gen}</p>
+  <p style="background:#13233d;border:1px solid #2b4c7e;padding:11px 14px;border-radius:10px;font-size:13px;margin-bottom:16px;"><strong>Audit your own 1–25 domains live (Free Open-Data Tier):</strong> Check what changed in <code>robots.txt</code>, <code>tdmrep.json</code>, and <code>/llms.txt</code> via API or MCP &rarr; <a href="https://apify.com/veritydata/ai-crawler-consent-radar" target="_blank" rel="noopener"><strong>Open CrawlLedger on Apify Store →</strong></a></p>
   <div class="kpi">
     <div class="box"><small>Domains Scanned</small><strong>{s['domains_scanned']}</strong></div>
     <div class="box"><small>Reachable</small><strong>{s['reachable_count']}</strong></div>
@@ -399,6 +432,8 @@ def main() -> int:
                 "tdmrep_sha256": rec["tdmrep"]["sha256"],
                 "agent_json_present": rec["agent_json"]["present"],
                 "agent_json_sha256": rec["agent_json"]["sha256"],
+                "x_robots_tag": rec.get("x_robots_tag"),
+                "content_signal": rec.get("content_signal"),
             }
     HISTORY_FILE.write_text(json.dumps(prev_history, ensure_ascii=False, indent=2), encoding="utf-8")
 

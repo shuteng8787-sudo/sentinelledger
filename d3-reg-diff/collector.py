@@ -5,6 +5,7 @@ from __future__ import annotations
 import html
 import json
 import os
+import re
 import sys
 import urllib.parse
 import urllib.request
@@ -38,15 +39,15 @@ def _make_opener() -> urllib.request.OpenerDirector:
 
 def classify_track(title: str, abstract: str, agencies: list[str]) -> str:
     blob = f"{title} {abstract} {' '.join(agencies)}".lower()
-    if any(k in blob for k in ("export control", "export administration", "semiconductor", "bis", "industry and security", "advanced computing", "entity list")):
+    if re.search(r"\b(?:export control|export administration|semiconductor|bis|industry and security|advanced computing|entity list)\b", blob):
         return "Compute & Export Control"
-    if any(k in blob for k in ("copyright", "training data", "fair use", "intellectual property")):
+    if re.search(r"\b(?:copyright|training data|fair use|intellectual property)\b", blob):
         return "Copyright & Training Data"
-    if any(k in blob for k in ("food and drug", "fda", "medical device", "clinical", "health care", "hhs")):
+    if re.search(r"\b(?:food and drug|fda|medical device|clinical|health care|hhs)\b", blob):
         return "Health & Bio AI"
-    if any(k in blob for k in ("federal trade commission", "ftc", "enforcement", "deceptive", "antitrust", "consumer")):
+    if re.search(r"\b(?:federal trade commission|ftc|enforcement|deceptive|antitrust|consumer)\b", blob):
         return "Consumer & Enforcement"
-    if any(k in blob for k in ("nist", "standards and technology", "safety", "red-team", "watermark", "risk management")):
+    if re.search(r"\b(?:nist|standards and technology|ai safety|red-team|watermark|risk management)\b", blob):
         return "AI Safety & Standards"
     return "General AI Policy"
 
@@ -81,7 +82,12 @@ def _fetch_query(opener: urllib.request.OpenerDirector, term: str) -> list[dict[
         "per_page": 45,
         "order": "newest",
         "conditions[term]": term,
-    })
+        "fields[]": [
+            "document_number", "title", "type", "publication_date",
+            "agencies", "abstract", "comments_close_on", "effective_on",
+            "html_url", "cfr_references",
+        ],
+    }, doseq=True)
     url = f"https://www.federalregister.gov/api/v1/documents.json?{params}"
     req = urllib.request.Request(url, headers={"User-Agent": "SentinelLedger-RegDiff/1.0"})
     with opener.open(req, timeout=20) as resp:
@@ -126,8 +132,8 @@ def render_html(payload: dict[str, Any]) -> str:
         pub = html.escape(d["publication_date"])
         c_days = d.get("days_to_comment_close")
         e_days = d.get("days_to_effective")
-        c_txt = f"{c_days}d ({html.escape(str(d.get('comments_close_on')))})" if isinstance(c_days, int) and c_days >= 0 else "-"
-        e_txt = f"{e_days}d ({html.escape(str(d.get('effective_on')))})" if isinstance(e_days, int) and e_days >= 0 else "-"
+        c_txt = f"{c_days}d ({html.escape(str(d.get('comments_close_on')))})" if isinstance(c_days, int) and c_days >= 0 else "Unverified"
+        e_txt = f"{e_days}d ({html.escape(str(d.get('effective_on')))})" if isinstance(e_days, int) and e_days >= 0 else "Unverified"
         link_html = f'<a href="{url}" target="_blank" rel="noopener">{title}</a>' if url else title
         rows.append(
             f"<tr><td><code>{doc_no}</code></td><td>{dtype}</td><td>{track}</td><td>{pub}</td><td>{c_txt}</td><td>{e_txt}</td><td>{link_html}</td></tr>"
