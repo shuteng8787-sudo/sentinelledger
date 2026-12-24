@@ -28,6 +28,12 @@ def _copy_track(track_dir: str, out_slug: str) -> dict:
         data_dst.mkdir(parents=True, exist_ok=True)
         for p in data_src.glob("*.json"):
             shutil.copy2(p, data_dst / p.name)
+    badges_src = src / "badges"
+    if badges_src.exists():
+        badges_dst = dst / "badges"
+        badges_dst.mkdir(parents=True, exist_ok=True)
+        for p in list(badges_src.glob("*.json")) + list(badges_src.glob("*.svg")):
+            shutil.copy2(p, badges_dst / p.name)
     return {"track": out_slug, "has_html": pub_html.exists()}
 
 

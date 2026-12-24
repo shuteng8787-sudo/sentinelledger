@@ -1,5 +1,57 @@
 [
   {
+    "date": "2026-12-24",
+    "domain": "deepmind.google",
+    "category": "ai_labs",
+    "prev_sha256": "643c65de348b76eec85041702ab5ead0ec394ab9e3805e1a17dd63338b13031a",
+    "new_sha256": "aa4d1b1ca839140014b82413800d909e9b864a634d6d472b32e7c7f337e728b4",
+    "changed_fields": [
+      "bot_policies"
+    ],
+    "bot_changes": {
+      "GPTBot": {
+        "from": "allow",
+        "to": "unspecified"
+      },
+      "OAI-SearchBot": {
+        "from": "allow",
+        "to": "unspecified"
+      },
+      "ClaudeBot": {
+        "from": "allow",
+        "to": "unspecified"
+      },
+      "PerplexityBot": {
+        "from": "allow",
+        "to": "unspecified"
+      },
+      "Google-Extended": {
+        "from": "allow",
+        "to": "unspecified"
+      },
+      "CCBot": {
+        "from": "allow",
+        "to": "unspecified"
+      },
+      "Applebot-Extended": {
+        "from": "allow",
+        "to": "unspecified"
+      },
+      "Meta-ExternalAgent": {
+        "from": "allow",
+        "to": "unspecified"
+      },
+      "Amazonbot": {
+        "from": "allow",
+        "to": "unspecified"
+      },
+      "Bytespider": {
+        "from": "allow",
+        "to": "unspecified"
+      }
+    }
+  },
+  {
     "date": "2026-12-23",
     "domain": "deepmind.google",
     "category": "ai_labs",

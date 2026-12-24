@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-23T17:13:14Z",
+  "generated_at": "2026-12-24T09:36:46Z",
   "source_note": "Direct public web endpoints on a self-curated seed list (no non-commercial ranking lists redistributed).",
   "summary": {
     "domains_scanned": 45,
-    "reachable_count": 44,
-    "strict_block_count": 15,
-    "llms_txt_count": 18,
+    "reachable_count": 43,
+    "strict_block_count": 14,
+    "llms_txt_count": 17,
     "tdmrep_count": 1,
     "agent_json_count": 1,
-    "diffs_today": 0
+    "diffs_today": 1
   },
   "domains": [
     {
@@ -101,16 +101,16 @@
       "robots_fetch_state": "ok",
       "robots_present": true,
       "bot_policies": {
-        "GPTBot": "allow",
-        "OAI-SearchBot": "allow",
-        "ClaudeBot": "allow",
-        "PerplexityBot": "allow",
-        "Google-Extended": "allow",
-        "CCBot": "allow",
-        "Applebot-Extended": "allow",
-        "Meta-ExternalAgent": "allow",
-        "Amazonbot": "allow",
-        "Bytespider": "allow"
+        "GPTBot": "unspecified",
+        "OAI-SearchBot": "unspecified",
+        "ClaudeBot": "unspecified",
+        "PerplexityBot": "unspecified",
+        "Google-Extended": "unspecified",
+        "CCBot": "unspecified",
+        "Applebot-Extended": "unspecified",
+        "Meta-ExternalAgent": "unspecified",
+        "Amazonbot": "unspecified",
+        "Bytespider": "unspecified"
       },
       "strict_blocks": 0,
       "x_robots_tag": null,
@@ -132,7 +132,7 @@
         "present": false,
         "sha256": null
       },
-      "policy_sha256": "643c65de348b76eec85041702ab5ead0ec394ab9e3805e1a17dd63338b13031a"
+      "policy_sha256": "aa4d1b1ca839140014b82413800d909e9b864a634d6d472b32e7c7f337e728b4"
     },
     {
       "domain": "docs.anthropic.com",
@@ -731,19 +731,19 @@
       "x_robots_tag": null,
       "content_signal": null,
       "tdmrep": {
-        "status": 429,
+        "status": 404,
         "valid_json": false,
         "present": false,
         "sha256": null
       },
       "llms_txt": {
-        "status": 429,
+        "status": 404,
         "present": false,
         "bytes": 0,
         "sha256": null
       },
       "agent_json": {
-        "status": 429,
+        "status": 404,
         "present": false,
         "sha256": null
       },
@@ -1264,13 +1264,13 @@
       "x_robots_tag": "noindex, follow",
       "content_signal": null,
       "tdmrep": {
-        "status": 404,
+        "status": null,
         "valid_json": false,
         "present": false,
         "sha256": null
       },
       "llms_txt": {
-        "status": null,
+        "status": 404,
         "present": false,
         "bytes": 0,
         "sha256": null
@@ -1654,43 +1654,43 @@
     {
       "domain": "notion.so",
       "category": "saas_cloud",
-      "reachable": true,
-      "robots_status": 200,
-      "robots_fetch_state": "ok",
-      "robots_present": true,
+      "reachable": false,
+      "robots_status": null,
+      "robots_fetch_state": "unreachable",
+      "robots_present": false,
       "bot_policies": {
-        "GPTBot": "partial",
-        "OAI-SearchBot": "partial",
-        "ClaudeBot": "partial",
-        "PerplexityBot": "partial",
-        "Google-Extended": "partial",
-        "CCBot": "partial",
-        "Applebot-Extended": "partial",
-        "Meta-ExternalAgent": "partial",
-        "Amazonbot": "disallow",
-        "Bytespider": "partial"
+        "GPTBot": "unspecified",
+        "OAI-SearchBot": "unspecified",
+        "ClaudeBot": "unspecified",
+        "PerplexityBot": "unspecified",
+        "Google-Extended": "unspecified",
+        "CCBot": "unspecified",
+        "Applebot-Extended": "unspecified",
+        "Meta-ExternalAgent": "unspecified",
+        "Amazonbot": "unspecified",
+        "Bytespider": "unspecified"
       },
-      "strict_blocks": 1,
+      "strict_blocks": 0,
       "x_robots_tag": null,
       "content_signal": null,
       "tdmrep": {
-        "status": 404,
+        "status": null,
         "valid_json": false,
         "present": false,
         "sha256": null
       },
       "llms_txt": {
-        "status": 200,
-        "present": true,
-        "bytes": 6780,
-        "sha256": "831abe03df610af9"
+        "status": null,
+        "present": false,
+        "bytes": 0,
+        "sha256": null
       },
       "agent_json": {
-        "status": 404,
+        "status": null,
         "present": false,
         "sha256": null
       },
-      "policy_sha256": "3e26887d9660e5df6e43d1d24bcb63fba7f00d7d78f1be2e03f562b2c7c1370c"
+      "policy_sha256": "702efdb727dcad2c9e6607e4c4b261b49faf1590244e34627ce81f17aed08efb"
     },
     {
       "domain": "shopify.com",

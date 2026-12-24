@@ -477,6 +477,20 @@ def main() -> int:
         "domains": records,
     }
     LATEST_FILE.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    # Zero-cost static Shields.io endpoint JSON badges per tracked domain
+    badges_dir = BASE_DIR / "badges"
+    badges_dir.mkdir(parents=True, exist_ok=True)
+    for r in records:
+        slug = r["domain"].replace(".", "-")
+        blocked = int(r.get("strict_blocks") or 0)
+        color = "red" if blocked >= 5 else ("yellow" if blocked > 0 else "brightgreen")
+        badge = {
+            "schemaVersion": 1,
+            "label": "AI Crawlers",
+            "message": f"{len(AI_BOTS) - blocked}/{len(AI_BOTS)} open ({r['domain']})",
+            "color": color,
+        }
+        (badges_dir / f"{slug}.json").write_text(json.dumps(badge, ensure_ascii=False), encoding="utf-8")
     (PUBLIC_DIR / "index.html").write_text(render_html(payload), encoding="utf-8")
     print(json.dumps(summary, ensure_ascii=False))
     return 0
