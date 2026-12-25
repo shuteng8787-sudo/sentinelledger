@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T17:04:33Z",
+  "generated_at": "2026-12-25T17:05:06Z",
   "source": "US Federal Register API v1 (Public Domain)",
   "summary": {
     "documents_tracked": 100,
@@ -24,7 +24,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2027-01-22",
-      "days_to_effective": 29,
+      "days_to_effective": 28,
       "html_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '1010', 'title': 31}"
@@ -44,7 +44,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2026-12-18",
-      "days_to_effective": -6,
+      "days_to_effective": -7,
       "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '744', 'title': 15}"
@@ -61,7 +61,7 @@
       "track": "General AI Policy",
       "abstract": "The Employment and Training Administration at the U.S. Department of Labor (DOL) is soliciting applications in support of the administration of the Fiscal Year (FY) 2027 Upward Bound program, Assistance Listing Number (ALN) 84.047A, on behalf of the U.S. Department of Education (ED).",
       "comments_close_on": "2027-02-01",
-      "days_to_comment_close": 39,
+      "days_to_comment_close": 38,
       "effective_on": null,
       "days_to_effective": null,
       "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25945/notice-announcing-upward-bound-program-competition",
@@ -78,7 +78,7 @@
       "track": "General AI Policy",
       "abstract": "The Department of Energy (\"DOE\" or in context, \"the Department\") proposes to update its regulations for occupational radiation protection to enable risk-informed, mission-driven radiation protection. The revisions would ensure that DOE's occupational radiation protection program continues to protect workers and members",
       "comments_close_on": "2027-01-20",
-      "days_to_comment_close": 27,
+      "days_to_comment_close": 26,
       "effective_on": null,
       "days_to_effective": null,
       "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25906/revisions-to-occupational-radiation-protection-requirements-to-support-reform-of-nuclear-reactor",
@@ -98,7 +98,7 @@
       "track": "Consumer & Enforcement",
       "abstract": "The National Institute of Standards and Technology (NIST) at the Department of Commerce requests information from stakeholders in order to gain a better understanding of the operational challenges that super intelligence (SI) (NOTE: See executive order 14434) driven technologies create for forensic examiners, including",
       "comments_close_on": "2027-02-16",
-      "days_to_comment_close": 54,
+      "days_to_comment_close": 53,
       "effective_on": null,
       "days_to_effective": null,
       "html_url": "https://www.federalregister.gov/documents/2026/12/17/2026-25733/forensic-practices-in-deepfake-detection",
@@ -150,9 +150,9 @@
       "track": "Compute & Export Control",
       "abstract": "The Bureau of Industry and Security (BIS) is implementing a worldwide licensing requirement on certain critical quantum and semiconductor commodities, software, and technologies that are essential to U.S. national security--namely, large-scale helium refrigeration systems, cryogenic electronic computer design automatio",
       "comments_close_on": "2027-02-16",
-      "days_to_comment_close": 54,
+      "days_to_comment_close": 53,
       "effective_on": "2026-12-15",
-      "days_to_effective": -9,
+      "days_to_effective": -10,
       "html_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '736', 'title': 15}",
@@ -173,9 +173,9 @@
       "track": "General AI Policy",
       "abstract": "The Securities and Exchange Commission (the \"SEC\" or the \"Commission\") proposes amendments to the recordkeeping rules under the Investment Advisers Act of 1940 (the \"Advisers Act\") and the Securities Exchange Act of 1934 (the \"Exchange Act\"), which require the following entities to make and keep certain specified books",
       "comments_close_on": "2027-02-12",
-      "days_to_comment_close": 50,
+      "days_to_comment_close": 49,
       "effective_on": "2026-12-14",
-      "days_to_effective": -10,
+      "days_to_effective": -11,
       "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25395/off-channel-communications-safe-harbor-for-investment-advisers-broker-dealers-security-based-swap",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '240', 'title': 17}",
@@ -213,7 +213,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2027-02-09",
-      "days_to_effective": 47,
+      "days_to_effective": 46,
       "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '655', 'title': 20}",
@@ -234,7 +234,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2026-12-11",
-      "days_to_effective": -13,
+      "days_to_effective": -14,
       "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25172/reducing-federal-burden-for-head-start-programs",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '1301', 'title': 45}",
@@ -258,7 +258,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2026-12-08",
-      "days_to_effective": -16,
+      "days_to_effective": -17,
       "html_url": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '732', 'title': 15}",
@@ -281,7 +281,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2027-02-08",
-      "days_to_effective": 46,
+      "days_to_effective": 45,
       "html_url": "https://www.federalregister.gov/documents/2026/12/09/2026-25000/prediction-markets-public-interest-determinations",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '40', 'title': 17}"
@@ -317,7 +317,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2027-01-08",
-      "days_to_effective": 15,
+      "days_to_effective": 14,
       "html_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24939/phasedown-of-hydrofluorocarbons-excluding-road-and-intermodal-container-transport-refrigeration",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '84', 'title': 40}"
@@ -368,7 +368,7 @@
       "track": "General AI Policy",
       "abstract": "The FDIC recognizes and continues to take actions to respond to the rapidly evolving cyber and operational risk landscape for financial institutions. As part of the agency's ongoing work, this request for information and comment seeks public input on how IT examinations could more appropriately focus on significant tec",
       "comments_close_on": "2027-01-15",
-      "days_to_comment_close": 22,
+      "days_to_comment_close": 21,
       "effective_on": null,
       "days_to_effective": null,
       "html_url": "https://www.federalregister.gov/documents/2026/12/01/2026-24372/request-for-information-regarding-information-technology-exams",
@@ -385,7 +385,7 @@
       "track": "General AI Policy",
       "abstract": "The Department of the Treasury will submit the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995, on or after the date of publication of this notice. The public is invited to submit comments on this reque",
       "comments_close_on": "2026-12-30",
-      "days_to_comment_close": 6,
+      "days_to_comment_close": 5,
       "effective_on": null,
       "days_to_effective": null,
       "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24266/agency-information-collection-activities-submission-for-omb-review-comment-request-fraudgov-tip",
@@ -403,7 +403,7 @@
       "track": "General AI Policy",
       "abstract": "The Department of Commerce (the Department), through the International Trade Administration (ITA), establishes the On-Demand Consortia pathway under the Super Intelligence (SI) Exports Program \\1\\ (the Program) authorized by Executive Order 14320: Promoting the Export of the American SI Technology Stack, as laid out in",
       "comments_close_on": "2026-11-30",
-      "days_to_comment_close": -24,
+      "days_to_comment_close": -25,
       "effective_on": null,
       "days_to_effective": null,
       "html_url": "https://www.federalregister.gov/documents/2026/11/27/2026-24107/american-si-exports-program-on-demand-consortia-for-specific-foreign-opportunities",
@@ -421,7 +421,7 @@
       "track": "General AI Policy",
       "abstract": "This proposed rule would revise the Medicare Advantage (Part C), Medicare Prescription Drug Benefit (Part D), and Programs of All- Inclusive Care for the Elderly regulations to implement changes related to marketing and communications, drug coverage, enrollment processes, special needs plans, and other programmatic are",
       "comments_close_on": "2027-01-19",
-      "days_to_comment_close": 26,
+      "days_to_comment_close": 25,
       "effective_on": null,
       "days_to_effective": null,
       "html_url": "https://www.federalregister.gov/documents/2026/11/25/2026-23960/medicare-program-contract-year-2028-policy-and-technical-changes-to-the-medicare-advantage-program",
@@ -446,7 +446,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2027-01-22",
-      "days_to_effective": 29,
+      "days_to_effective": 28,
       "html_url": "https://www.federalregister.gov/documents/2026/11/23/2026-23777/employee-or-independent-contractor-status-under-the-fair-labor-standards-act-family-and-medical",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '500', 'title': 29}",
@@ -516,7 +516,7 @@
       "track": "General AI Policy",
       "abstract": "The Securities and Exchange Commission (\"Commission\") is proposing amendments to its executive and director compensation disclosure rules to make the requirements more principles-based and to reduce compliance burdens for registrants, while maintaining the disclosure of material information to investors. The proposed a",
       "comments_close_on": "2027-01-19",
-      "days_to_comment_close": 26,
+      "days_to_comment_close": 25,
       "effective_on": null,
       "days_to_effective": null,
       "html_url": "https://www.federalregister.gov/documents/2026/11/19/2026-23555/executive-compensation-disclosure-reform",
@@ -539,7 +539,7 @@
       "track": "General AI Policy",
       "abstract": "The Office of the Chairman of ACUS is requesting public input on the development of policies regarding the use of generative super intelligence, previously referenced as generative artificial intelligence,\\1\\ by agency adjudicators, other agency personnel, parties, representatives, and other participants in federal age",
       "comments_close_on": "2026-01-19",
-      "days_to_comment_close": -339,
+      "days_to_comment_close": -340,
       "effective_on": null,
       "days_to_effective": null,
       "html_url": "https://www.federalregister.gov/documents/2026/11/19/2026-23539/policies-on-the-use-of-generative-super-intelligence-in-agency-adjudication-request-for-comments",
@@ -557,9 +557,9 @@
       "track": "Compute & Export Control",
       "abstract": "In this interim final rule (IFR), the Department of Commerce is establishing new rules to prevent certain foreign actors from leveraging advanced computing power based on U.S. technology to threaten U.S. national security and foreign policy interests. First, this rule establishes new restrictions which will apply for e",
       "comments_close_on": "2027-01-19",
-      "days_to_comment_close": 26,
+      "days_to_comment_close": 25,
       "effective_on": "2026-11-19",
-      "days_to_effective": -35,
+      "days_to_effective": -36,
       "html_url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '732', 'title': 15}",
@@ -581,7 +581,7 @@
       "track": "General AI Policy",
       "abstract": "The Department of Labor (DOL) is submitting this Bureau of Labor Statistics (BLS)-sponsored information collection request (ICR) to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995 (PRA). Public comments on the ICR are invited.",
       "comments_close_on": "2026-12-18",
-      "days_to_comment_close": -6,
+      "days_to_comment_close": -7,
       "effective_on": null,
       "days_to_effective": null,
       "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23506/agency-information-collection-activities-submission-for-omb-review-american-time-use-survey-atus",
@@ -633,7 +633,7 @@
       "track": "General AI Policy",
       "abstract": "The Department of Labor (Department or DOL) proposes to amend its regulations regarding the certification of job opportunities offered by employers seeking to employ aliens on a permanent basis in the United States. This Notice of Proposed Rulemaking (NPRM or proposed rule) strengthens the standards by which the Depart",
       "comments_close_on": "2027-01-19",
-      "days_to_comment_close": 26,
+      "days_to_comment_close": 25,
       "effective_on": null,
       "days_to_effective": null,
       "html_url": "https://www.federalregister.gov/documents/2026/11/17/2026-23370/modernizing-the-labor-market-test-and-improving-protections-for-us-workers-in-the-perm-immigrant",
@@ -652,7 +652,7 @@
       "track": "General AI Policy",
       "abstract": "The National Center for Education Evaluation (NCEE), a center within the U.S. Department of Education's Institute of Education Sciences (IES), is charged (20 U.S.C. 9561(b)(2)) with evaluating how effectively States and local agencies implement the Individuals with Disabilities Education Act (IDEA) and provide early in",
       "comments_close_on": "2026-12-11",
-      "days_to_comment_close": -13,
+      "days_to_comment_close": -14,
       "effective_on": null,
       "days_to_effective": null,
       "html_url": "https://www.federalregister.gov/documents/2026/11/13/2026-23155/request-for-information",
@@ -706,7 +706,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2027-01-01",
-      "days_to_effective": 8,
+      "days_to_effective": 7,
       "html_url": "https://www.federalregister.gov/documents/2026/11/09/2026-22743/medicare-and-medicaid-programs-cy-2027-payment-policies-under-the-physician-fee-schedule-and-other",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '400', 'title': 42}",
@@ -728,9 +728,9 @@
       "track": "General AI Policy",
       "abstract": "This final rule with comment period revises the Medicare Hospital Outpatient Prospective Payment System (OPPS) and the Medicare Ambulatory Surgical Center (ASC) payment system for calendar year 2027 based on our continuing experience with these systems. We also describe the changes to the amounts and factors used to de",
       "comments_close_on": "2027-01-04",
-      "days_to_comment_close": 11,
+      "days_to_comment_close": 10,
       "effective_on": "2027-01-01",
-      "days_to_effective": 8,
+      "days_to_effective": 7,
       "html_url": "https://www.federalregister.gov/documents/2026/11/06/2026-22739/medicare-program-hospital-outpatient-prospective-payment-and-ambulatory-surgical-center-payment",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '413', 'title': 42}",
@@ -753,7 +753,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2027-01-05",
-      "days_to_effective": 12,
+      "days_to_effective": 11,
       "html_url": "https://www.federalregister.gov/documents/2026/11/06/2026-22680/prohibiting-illegal-discrimination-in-registered-apprenticeship-programs",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '29', 'title': 29}",
@@ -771,7 +771,7 @@
       "track": "General AI Policy",
       "abstract": "The Secretary proposes to amend the Notice of Final Priorities and Definitions--Secretary's Supplemental Priorities and Definitions on Evidence-Based Literacy, Education Choice, and Returning Education to the States published in the Federal Register on September 9, 2025, the Notice of Final Priority and Definitions--Se",
       "comments_close_on": "2026-12-07",
-      "days_to_comment_close": -17,
+      "days_to_comment_close": -18,
       "effective_on": null,
       "days_to_effective": null,
       "html_url": "https://www.federalregister.gov/documents/2026/11/05/2026-22615/proposed-priorities-and-definitions-secretarys-supplemental-priorities-and-definitions",
@@ -793,7 +793,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2026-11-05",
-      "days_to_effective": -49,
+      "days_to_effective": -50,
       "html_url": "https://www.federalregister.gov/documents/2026/11/05/2026-22593/medical-devices-hematology-and-pathology-devices-classification-of-the-digital-cervical-cytology",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '864', 'title': 21}"
@@ -812,7 +812,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2026-12-03",
-      "days_to_effective": -21,
+      "days_to_effective": -22,
       "html_url": "https://www.federalregister.gov/documents/2026/11/03/2026-22443/streamlining-contested-adjudications-in-licensing-proceedings",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '2', 'title': 10}",
@@ -834,7 +834,7 @@
       "track": "General AI Policy",
       "abstract": "PHMSA proposes updating its regulations for liquefied natural gas (LNG) facilities to incorporate by reference the most recent industry safety standards and to make other changes to account for more than two decades of improvements and technological advancements. This rulemaking also responds to congressional mandates ",
       "comments_close_on": "2027-01-04",
-      "days_to_comment_close": 11,
+      "days_to_comment_close": 10,
       "effective_on": null,
       "days_to_effective": null,
       "html_url": "https://www.federalregister.gov/documents/2026/11/03/2026-22396/pipeline-safety-amendments-to-liquefied-natural-gas-facilities",
@@ -856,7 +856,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2027-07-01",
-      "days_to_effective": 189,
+      "days_to_effective": 188,
       "html_url": "https://www.federalregister.gov/documents/2026/10/30/2026-22174/accreditation-innovation-and-modernization-the-secretarys-recognition-of-accrediting-agencies",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '600', 'title': 34}",
@@ -893,7 +893,7 @@
       "track": "General AI Policy",
       "abstract": "NCES seeks comment on the strategic redesign of its portfolio of studies, including administrative data collections and sample surveys, both cross-sectional and longitudinal.",
       "comments_close_on": "2026-12-03",
-      "days_to_comment_close": -21,
+      "days_to_comment_close": -22,
       "effective_on": null,
       "days_to_effective": null,
       "html_url": "https://www.federalregister.gov/documents/2026/10/29/2026-22047/request-for-information",
@@ -947,7 +947,7 @@
       "track": "Copyright & Training Data",
       "abstract": "The United States Copyright Office is conducting the tenth triennial rulemaking proceeding under the Digital Millennium Copyright Act (\"DMCA\"), concerning temporary exemptions to the DMCA's prohibition against circumvention of technological measures that control access to copyrighted works. Having carefully considered ",
       "comments_close_on": "2026-12-07",
-      "days_to_comment_close": -17,
+      "days_to_comment_close": -18,
       "effective_on": null,
       "days_to_effective": null,
       "html_url": "https://www.federalregister.gov/documents/2026/10/28/2026-21939/exemptions-to-permit-circumvention-of-access-controls-on-copyrighted-works",
@@ -967,7 +967,7 @@
       "track": "General AI Policy",
       "abstract": "This proposed rule sets forth regulations that would implement Subtitle C of the Comprehensive Outbound Investment National Security Act, which is codified at Title VIII of the Defense Production Act. The proposed rule would require United States persons to provide notification to the U.S. Department of the Treasury re",
       "comments_close_on": "2026-12-07",
-      "days_to_comment_close": -17,
+      "days_to_comment_close": -18,
       "effective_on": null,
       "days_to_effective": null,
       "html_url": "https://www.federalregister.gov/documents/2026/10/26/2026-21786/outbound-investment-security-program-regulations",
@@ -988,7 +988,7 @@
       "track": "Copyright & Training Data",
       "abstract": "Pursuant to a congressional request, the United States Copyright Office is soliciting information from the public regarding issues related to music streaming fraud.",
       "comments_close_on": "2026-11-23",
-      "days_to_comment_close": -31,
+      "days_to_comment_close": -32,
       "effective_on": null,
       "days_to_effective": null,
       "html_url": "https://www.federalregister.gov/documents/2026/10/07/2026-20537/music-streaming-fraud",
@@ -1008,7 +1008,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2026-11-30",
-      "days_to_effective": -24,
+      "days_to_effective": -25,
       "html_url": "https://www.federalregister.gov/documents/2026/09/30/2026-19964/the-safer-affordable-fuel-efficient-safe-vehicles-rule-iii-for-model-years-2022-to-2031-passenger",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '523', 'title': 49}",
@@ -1066,7 +1066,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2026-10-01",
-      "days_to_effective": -84,
+      "days_to_effective": -85,
       "html_url": "https://www.federalregister.gov/documents/2026/08/04/2026-15833/medicare-program-hospital-inpatient-prospective-payment-systems-for-acute-care-hospitals-ipps-and",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '405', 'title': 42}",
@@ -1089,7 +1089,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2026-09-15",
-      "days_to_effective": -100,
+      "days_to_effective": -101,
       "html_url": "https://www.federalregister.gov/documents/2026/07/17/2026-14439/establishing-a-fixed-time-period-of-admission-and-an-extension-of-stay-procedure-for-nonimmigrant",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '214', 'title': 8}",
@@ -1109,7 +1109,7 @@
       "track": "Health & Bio AI",
       "abstract": "This proposed rule addresses: changes to the physician fee schedule (PFS); other changes to Medicare Part B payment policies to ensure that payment systems are updated to reflect changes in medical practice, relative value of services, and changes in the statute; codification of establishment of new policies for: the M",
       "comments_close_on": "2026-09-14",
-      "days_to_comment_close": -101,
+      "days_to_comment_close": -102,
       "effective_on": null,
       "days_to_effective": null,
       "html_url": "https://www.federalregister.gov/documents/2026/07/16/2026-14327/medicare-and-medicaid-programs-cy-2027-payment-policies-under-the-physician-fee-schedule-and-other",
@@ -1135,7 +1135,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2026-07-10",
-      "days_to_effective": -167,
+      "days_to_effective": -168,
       "html_url": "https://www.federalregister.gov/documents/2026/07/14/2026-14132/enhanced-favorable-treatment-for-the-united-arab-emirates-under-the-export-administration",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '740', 'title': 15}",
@@ -1191,7 +1191,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2026-05-07",
-      "days_to_effective": -231,
+      "days_to_effective": -232,
       "html_url": "https://www.federalregister.gov/documents/2026/05/11/2026-09266/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '84', 'title': 45}"
@@ -1208,9 +1208,9 @@
       "track": "General AI Policy",
       "abstract": "By this Interim Final Rule (\"IFR\"), the Department of Justice (\"Department\") is revising the regulations implementing title II of the Americans with Disabilities Act (\"ADA\") to extend the compliance dates for the requirements for web content and mobile application (\"app\") accessibility that were adopted on April 24, 20",
       "comments_close_on": "2026-06-22",
-      "days_to_comment_close": -185,
+      "days_to_comment_close": -186,
       "effective_on": "2026-04-20",
-      "days_to_effective": -248,
+      "days_to_effective": -249,
       "html_url": "https://www.federalregister.gov/documents/2026/04/20/2026-07663/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '35', 'title': 28}"
@@ -1229,7 +1229,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2026-05-13",
-      "days_to_effective": -225,
+      "days_to_effective": -226,
       "html_url": "https://www.federalregister.gov/documents/2026/04/13/2026-07087/final-priority-and-definitions-secretarys-supplemental-priority-and-definitions-on-advancing",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '75', 'title': 34}"
@@ -1249,7 +1249,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2026-01-15",
-      "days_to_effective": -343,
+      "days_to_effective": -344,
       "html_url": "https://www.federalregister.gov/documents/2026/01/15/2026-00789/revision-to-license-review-policy-for-advanced-computing-commodities",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '742', 'title': 15}",
@@ -1268,7 +1268,7 @@
       "track": "Health & Bio AI",
       "abstract": "This proposed rule focuses on deregulatory actions identified in HHS regulations regarding Health information technology standards, implementation specifications, and certification criteria and certification programs for health information technology, and information blocking. This proposed rule seeks to reduce burden,",
       "comments_close_on": "2026-02-27",
-      "days_to_comment_close": -300,
+      "days_to_comment_close": -301,
       "effective_on": null,
       "days_to_effective": null,
       "html_url": "https://www.federalregister.gov/documents/2025/12/29/2025-23896/health-data-technology-and-interoperability-astponc-deregulatory-actions-to-unleash-prosperity",
@@ -1308,7 +1308,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2025-09-12",
-      "days_to_effective": -468,
+      "days_to_effective": -469,
       "html_url": "https://www.federalregister.gov/documents/2025/09/16/2025-17893/additions-and-revisions-to-the-entity-list",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '744', 'title': 15}"
@@ -1361,7 +1361,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2025-03-24",
-      "days_to_effective": -640,
+      "days_to_effective": -641,
       "html_url": "https://www.federalregister.gov/documents/2025/01/21/2024-31214/energy-conservation-program-energy-conservation-standards-for-commercial-refrigerators-freezers-and",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '431', 'title': 10}"
@@ -1398,7 +1398,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2025-01-16",
-      "days_to_effective": -707,
+      "days_to_effective": -708,
       "html_url": "https://www.federalregister.gov/documents/2025/01/16/2025-00711/implementation-of-additional-due-diligence-measures-for-advanced-computing-integrated-circuits",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '734', 'title': 15}",
@@ -1422,7 +1422,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2025-03-17",
-      "days_to_effective": -647,
+      "days_to_effective": -648,
       "html_url": "https://www.federalregister.gov/documents/2025/01/16/2025-00592/securing-the-information-and-communications-technology-and-services-supply-chain-connected-vehicles",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '791', 'title': 15}"
@@ -1442,7 +1442,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2025-01-13",
-      "days_to_effective": -710,
+      "days_to_effective": -711,
       "html_url": "https://www.federalregister.gov/documents/2025/01/15/2025-00636/framework-for-artificial-intelligence-diffusion",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '732', 'title': 15}",
@@ -1465,7 +1465,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2025-04-08",
-      "days_to_effective": -625,
+      "days_to_effective": -626,
       "html_url": "https://www.federalregister.gov/documents/2025/01/08/2024-31486/preventing-access-to-us-sensitive-personal-data-and-government-related-data-by-countries-of-concern",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '202', 'title': 28}"
@@ -1482,7 +1482,7 @@
       "track": "Health & Bio AI",
       "abstract": "The Department of Health and Human Services (HHS or \"Department\") is issuing this notice of proposed rulemaking (NPRM) to solicit comment on its proposal to modify the Security Standards for the Protection of Electronic Protected Health Information (\"Security Rule\") under the Health Insurance Portability and Accountabi",
       "comments_close_on": "2025-03-07",
-      "days_to_comment_close": -657,
+      "days_to_comment_close": -658,
       "effective_on": null,
       "days_to_effective": null,
       "html_url": "https://www.federalregister.gov/documents/2025/01/06/2024-30983/hipaa-security-rule-to-strengthen-the-cybersecurity-of-electronic-protected-health-information",
@@ -1504,7 +1504,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2025-02-03",
-      "days_to_effective": -689,
+      "days_to_effective": -690,
       "html_url": "https://www.federalregister.gov/documents/2025/01/03/2024-31242/practice-and-procedure-rules-of-general-application-safeguards-antidumping-and-countervailing-duty",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '201', 'title': 19}",
@@ -1526,7 +1526,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2025-02-04",
-      "days_to_effective": -688,
+      "days_to_effective": -689,
       "html_url": "https://www.federalregister.gov/documents/2024/12/06/2024-28335/securing-the-information-and-communications-technology-and-services-supply-chain",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '791', 'title': 15}"
@@ -1544,9 +1544,9 @@
       "track": "Compute & Export Control",
       "abstract": "In this interim final rule (IFR), the Bureau of Industry and Security (BIS) makes changes to the Export Administration Regulations (EAR) controls for certain advanced computing items, supercomputers, and semiconductor manufacturing equipment, which includes adding new controls for certain semiconductor manufacturing eq",
       "comments_close_on": "2025-01-31",
-      "days_to_comment_close": -692,
+      "days_to_comment_close": -693,
       "effective_on": "2024-12-02",
-      "days_to_effective": -752,
+      "days_to_effective": -753,
       "html_url": "https://www.federalregister.gov/documents/2024/12/05/2024-28270/foreign-produced-direct-product-rule-additions-and-refinements-to-controls-for-advanced-computing",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '732', 'title': 15}",
@@ -1570,7 +1570,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2024-12-02",
-      "days_to_effective": -752,
+      "days_to_effective": -753,
       "html_url": "https://www.federalregister.gov/documents/2024/12/05/2024-28267/additions-and-modifications-to-the-entity-list-removals-from-the-validated-end-user-veu-program",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '744', 'title': 15}",
@@ -1615,7 +1615,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2025-01-02",
-      "days_to_effective": -721,
+      "days_to_effective": -722,
       "html_url": "https://www.federalregister.gov/documents/2024/11/15/2024-25422/provisions-pertaining-to-us-investments-in-certain-national-security-technologies-and-products-in",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '850', 'title': 31}"
@@ -1632,7 +1632,7 @@
       "track": "General AI Policy",
       "abstract": "The Department of Justice proposes a rule to implement Executive Order 14117 of February 28, 2024 (Preventing Access to Americans' Bulk Sensitive Personal Data and United States Government- Related Data by Countries of Concern), by prohibiting and restricting certain data transactions with certain countries or persons.",
       "comments_close_on": "2024-11-29",
-      "days_to_comment_close": -755,
+      "days_to_comment_close": -756,
       "effective_on": null,
       "days_to_effective": null,
       "html_url": "https://www.federalregister.gov/documents/2024/10/29/2024-24582/provisions-pertaining-to-preventing-access-to-us-sensitive-personal-data-and-government-related-data",
@@ -1654,7 +1654,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2024-10-28",
-      "days_to_effective": -787,
+      "days_to_effective": -788,
       "html_url": "https://www.federalregister.gov/documents/2024/10/28/2024-24563/exemption-to-prohibition-on-circumvention-of-copyright-protection-systems-for-access-control",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '201', 'title': 37}"
@@ -1674,7 +1674,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2024-12-23",
-      "days_to_effective": -731,
+      "days_to_effective": -732,
       "html_url": "https://www.federalregister.gov/documents/2024/10/23/2024-23857/advanced-manufacturing-investment-credit-rules-under-sections-48d-and-50",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '1', 'title': 26}"
@@ -1691,7 +1691,7 @@
       "track": "Consumer & Enforcement",
       "abstract": "The consent agreement in this matter settles alleged violations of Federal law prohibiting unfair or deceptive acts or practices. The attached Analysis of Proposed Consent Order to Aid Public Comment describes both the allegations in the complaint and the terms of the consent order--embodied in the consent agreement--t",
       "comments_close_on": "2024-11-04",
-      "days_to_comment_close": -780,
+      "days_to_comment_close": -781,
       "effective_on": null,
       "days_to_effective": null,
       "html_url": "https://www.federalregister.gov/documents/2024/10/03/2024-22767/rytr-llc-analysis-of-proposed-consent-order-to-aid-public-comment",
@@ -1711,7 +1711,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2024-10-02",
-      "days_to_effective": -813,
+      "days_to_effective": -814,
       "html_url": "https://www.federalregister.gov/documents/2024/10/02/2024-22587/expansion-of-validated-end-user-authorization-data-center-validated-end-user-authorization",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '748', 'title': 15}"
@@ -1731,7 +1731,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2024-09-06",
-      "days_to_effective": -839,
+      "days_to_effective": -840,
       "html_url": "https://www.federalregister.gov/documents/2024/09/06/2024-19633/commerce-control-list-additions-and-revisions-implementation-of-controls-on-advanced-technologies",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '736', 'title': 15}",
@@ -1753,7 +1753,7 @@
       "track": "General AI Policy",
       "abstract": "This proposed rule sets forth regulations that would implement Executive Order 14105 of August 9, 2023, \"Addressing United States Investments in Certain National Security Technologies and Products in Countries of Concern,\" which declares a national emergency to address the threat to the United States posed by countries",
       "comments_close_on": "2024-08-04",
-      "days_to_comment_close": -872,
+      "days_to_comment_close": -873,
       "effective_on": null,
       "days_to_effective": null,
       "html_url": "https://www.federalregister.gov/documents/2024/07/05/2024-13923/provisions-pertaining-to-us-investments-in-certain-national-security-technologies-and-products-in",
@@ -1772,7 +1772,7 @@
       "track": "General AI Policy",
       "abstract": "On behalf of Office of Science and Technology Policy (OSTP), the NITRD National Coordination Office seeks public input for the creation of a National Digital Twins R&D Strategic Plan. The Plan will act as an organizing national document, providing guidance for government investments in digital twins related research an",
       "comments_close_on": "2024-07-28",
-      "days_to_comment_close": -879,
+      "days_to_comment_close": -880,
       "effective_on": null,
       "days_to_effective": null,
       "html_url": "https://www.federalregister.gov/documents/2024/06/18/2024-13379/networking-and-information-technology-research-and-development-request-for-information-on-digital",
@@ -1826,7 +1826,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2024-05-09",
-      "days_to_effective": -959,
+      "days_to_effective": -960,
       "html_url": "https://www.federalregister.gov/documents/2024/05/14/2024-10485/additions-of-entities-to-the-entity-list",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '744', 'title': 15}"
@@ -1845,7 +1845,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2024-07-08",
-      "days_to_effective": -899,
+      "days_to_effective": -900,
       "html_url": "https://www.federalregister.gov/documents/2024/05/09/2024-09233/new-source-performance-standards-for-greenhouse-gas-emissions-from-new-modified-and-reconstructed",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '60', 'title': 40}"
@@ -1864,7 +1864,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2024-09-04",
-      "days_to_effective": -841,
+      "days_to_effective": -842,
       "html_url": "https://www.federalregister.gov/documents/2024/05/07/2024-09171/non-compete-clause-rule",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '910', 'title': 16}",
@@ -1884,7 +1884,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2025-01-01",
-      "days_to_effective": -722,
+      "days_to_effective": -723,
       "html_url": "https://www.federalregister.gov/documents/2024/04/25/2024-07413/revisions-and-confidentiality-determinations-for-data-elements-under-the-greenhouse-gas-reporting",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '9', 'title': 40}",
@@ -1904,7 +1904,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2024-07-08",
-      "days_to_effective": -899,
+      "days_to_effective": -900,
       "html_url": "https://www.federalregister.gov/documents/2024/04/22/2024-07480/energy-conservation-program-energy-conservation-standards-for-distribution-transformers",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '431', 'title': 10}"
@@ -1923,7 +1923,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2024-06-21",
-      "days_to_effective": -916,
+      "days_to_effective": -917,
       "html_url": "https://www.federalregister.gov/documents/2024/04/22/2024-06809/greenhouse-gas-emissions-standards-for-heavy-duty-vehicles-phase-3",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '86', 'title': 40}",
@@ -1946,7 +1946,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2024-06-17",
-      "days_to_effective": -920,
+      "days_to_effective": -921,
       "html_url": "https://www.federalregister.gov/documents/2024/04/18/2024-06214/multi-pollutant-emissions-standards-for-model-years-2027-and-later-light-duty-and-medium-duty",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '85', 'title': 40}",
@@ -1970,7 +1970,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2024-04-04",
-      "days_to_effective": -994,
+      "days_to_effective": -995,
       "html_url": "https://www.federalregister.gov/documents/2024/04/04/2024-07004/implementation-of-additional-export-controls-certain-advanced-computing-items-supercomputer-and",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '732', 'title': 15}",

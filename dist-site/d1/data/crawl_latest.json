@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-24T17:03:21Z",
+  "generated_at": "2026-12-25T17:04:06Z",
   "source_note": "Direct public web endpoints on a self-curated seed list (no non-commercial ranking lists redistributed).",
   "summary": {
     "domains_scanned": 45,
     "reachable_count": 44,
-    "strict_block_count": 13,
+    "strict_block_count": 12,
     "llms_txt_count": 18,
     "tdmrep_count": 1,
     "agent_json_count": 1,
-    "diffs_today": 1
+    "diffs_today": 0
   },
   "domains": [
     {
@@ -1245,23 +1245,23 @@
       "domain": "techcrunch.com",
       "category": "news_media",
       "reachable": true,
-      "robots_status": 200,
-      "robots_fetch_state": "ok",
-      "robots_present": true,
+      "robots_status": null,
+      "robots_fetch_state": "unreachable",
+      "robots_present": false,
       "bot_policies": {
-        "GPTBot": "disallow",
-        "OAI-SearchBot": "partial",
-        "ClaudeBot": "disallow",
-        "PerplexityBot": "partial",
-        "Google-Extended": "partial",
-        "CCBot": "disallow",
-        "Applebot-Extended": "disallow",
-        "Meta-ExternalAgent": "disallow",
-        "Amazonbot": "partial",
-        "Bytespider": "disallow"
+        "GPTBot": "unspecified",
+        "OAI-SearchBot": "unspecified",
+        "ClaudeBot": "unspecified",
+        "PerplexityBot": "unspecified",
+        "Google-Extended": "unspecified",
+        "CCBot": "unspecified",
+        "Applebot-Extended": "unspecified",
+        "Meta-ExternalAgent": "unspecified",
+        "Amazonbot": "unspecified",
+        "Bytespider": "unspecified"
       },
-      "strict_blocks": 6,
-      "x_robots_tag": "noindex, follow",
+      "strict_blocks": 0,
+      "x_robots_tag": null,
       "content_signal": null,
       "tdmrep": {
         "status": 404,
@@ -1280,7 +1280,7 @@
         "present": false,
         "sha256": null
       },
-      "policy_sha256": "2e5ac512ea825c267acb8e5da196a589fb7a4a183cc07003d3d7f126eba3ceee"
+      "policy_sha256": "702efdb727dcad2c9e6607e4c4b261b49faf1590244e34627ce81f17aed08efb"
     },
     {
       "domain": "theguardian.com",
