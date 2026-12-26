@@ -1,6 +1,6 @@
 {
   "anthropic.com": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "ab470268f08043f489fc89d8045aa3794478cdb857b2d620a83b2bcc34330ff3",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -28,7 +28,7 @@
     "agent_json_sha256": null
   },
   "cursor.com": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "6e2da72926ecefbe21d77c589b29a847eb662cd98ad4828c80f2340482a30b6e",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -56,7 +56,7 @@
     "agent_json_sha256": null
   },
   "deepmind.google": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "643c65de348b76eec85041702ab5ead0ec394ab9e3805e1a17dd63338b13031a",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -84,7 +84,7 @@
     "agent_json_sha256": null
   },
   "docs.anthropic.com": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "218636c4439e1a4975ac2f95248f0d64cf7eb40416c76f30f806e48a7379a81c",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -112,7 +112,7 @@
     "agent_json_sha256": null
   },
   "huggingface.co": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "ab470268f08043f489fc89d8045aa3794478cdb857b2d620a83b2bcc34330ff3",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -140,7 +140,7 @@
     "agent_json_sha256": null
   },
   "openai.com": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "56dab59e4f38216ac481164b473e6ef4341e569512f11d3e9ed00cce652472fd",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -168,7 +168,7 @@
     "agent_json_sha256": null
   },
   "aws.amazon.com": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "56dab59e4f38216ac481164b473e6ef4341e569512f11d3e9ed00cce652472fd",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -196,7 +196,7 @@
     "agent_json_sha256": null
   },
   "cloud.google.com": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "56dab59e4f38216ac481164b473e6ef4341e569512f11d3e9ed00cce652472fd",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -224,7 +224,7 @@
     "agent_json_sha256": null
   },
   "developer.mozilla.org": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "56dab59e4f38216ac481164b473e6ef4341e569512f11d3e9ed00cce652472fd",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -252,7 +252,7 @@
     "agent_json_sha256": null
   },
   "developers.cloudflare.com": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "6b50f1ed217c8942947e9e8a437433a01dc155f41d9ace011a6c4de9ab439976",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -280,7 +280,7 @@
     "agent_json_sha256": null
   },
   "docs.github.com": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "a0d7af15d6a6a286b1c08b34e5fdda599b47c81a61d3a45736b0e3d31d616fc2",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -308,7 +308,7 @@
     "agent_json_sha256": null
   },
   "docs.stripe.com": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "54b2fed1541ef25b5c471b27ef30ed8bf9561e6d15a2c584792833e803155a6e",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -336,7 +336,7 @@
     "agent_json_sha256": null
   },
   "github.com": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "47d9176244f4b9510f86945b807028a6e49d1f593151e69c69d1c2dd485e3455",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -364,7 +364,7 @@
     "agent_json_sha256": null
   },
   "learn.microsoft.com": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "f4083ccd931168d0d58284d0ee2ffc6ad3dd034e312f1e68c5f354bb3030beb2",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -392,7 +392,7 @@
     "agent_json_sha256": null
   },
   "npmjs.com": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "702efdb727dcad2c9e6607e4c4b261b49faf1590244e34627ce81f17aed08efb",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -420,7 +420,7 @@
     "agent_json_sha256": null
   },
   "pypi.org": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "56dab59e4f38216ac481164b473e6ef4341e569512f11d3e9ed00cce652472fd",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -448,7 +448,7 @@
     "agent_json_sha256": null
   },
   "stackoverflow.com": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "702efdb727dcad2c9e6607e4c4b261b49faf1590244e34627ce81f17aed08efb",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -476,7 +476,7 @@
     "agent_json_sha256": null
   },
   "amazon.com": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "dd9f168f9e80fa5e6e3c688ee8bb70275a22183543e660e3a9586da6ae6ebfe1",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -504,7 +504,7 @@
     "agent_json_sha256": null
   },
   "ebay.com": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "56dab59e4f38216ac481164b473e6ef4341e569512f11d3e9ed00cce652472fd",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -532,7 +532,7 @@
     "agent_json_sha256": null
   },
   "etsy.com": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "3193804a3907a6756f68900bc9afba2688592d57eddfce22deaecf687994c3bb",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -560,7 +560,7 @@
     "agent_json_sha256": null
   },
   "walmart.com": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "56dab59e4f38216ac481164b473e6ef4341e569512f11d3e9ed00cce652472fd",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -588,7 +588,7 @@
     "agent_json_sha256": null
   },
   "bbc.com": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "209014c883fe320c29564517d3df6dd08f95cc8d1fcc7314bc32b644238ba8f2",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -616,7 +616,7 @@
     "agent_json_sha256": null
   },
   "bloomberg.com": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "9204b4eaf19874c38b3da1015b01a22a1536b25254f0b2fa2580cb16d46337df",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -644,7 +644,7 @@
     "agent_json_sha256": null
   },
   "economist.com": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "6a327e5c88472f8cac7bd5edeb74012da7dd1d216216d37b02724ef14513af74",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -672,7 +672,7 @@
     "agent_json_sha256": null
   },
   "ft.com": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "f188e71e4776b71eab6d840cf19b0d5ab55774a9da15dbcbe7e6e8a07ee098df",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -700,7 +700,7 @@
     "agent_json_sha256": null
   },
   "nature.com": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "a450b14fb5d6800063fc3b5027b5b617aea3382fbebc61c8e567f55f3b13cf97",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -728,7 +728,7 @@
     "agent_json_sha256": null
   },
   "nytimes.com": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "0e0b163da647e63bff431967ef93970c5911b9314649ae8b515e783bc6cab828",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -756,7 +756,7 @@
     "agent_json_sha256": null
   },
   "reddit.com": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "45fa7e717de5c02d6985549d8b1de259da87f989a62fc48c6988f1435e0c1330",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -784,7 +784,7 @@
     "agent_json_sha256": null
   },
   "reuters.com": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "5ccebdd2811b289ca0e046b34f6f31671f6c5b45e18660dfcb964a1bf528da42",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -812,7 +812,7 @@
     "agent_json_sha256": null
   },
   "techcrunch.com": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "2e5ac512ea825c267acb8e5da196a589fb7a4a183cc07003d3d7f126eba3ceee",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -840,7 +840,7 @@
     "agent_json_sha256": null
   },
   "theguardian.com": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "209014c883fe320c29564517d3df6dd08f95cc8d1fcc7314bc32b644238ba8f2",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -868,7 +868,7 @@
     "agent_json_sha256": null
   },
   "theverge.com": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "6d2a14ca85d0a4e891a3092fe6921277c18e42cccda3dbb5dfd869e774af4191",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -896,7 +896,7 @@
     "agent_json_sha256": null
   },
   "wikipedia.org": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "56dab59e4f38216ac481164b473e6ef4341e569512f11d3e9ed00cce652472fd",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -924,7 +924,7 @@
     "agent_json_sha256": null
   },
   "wired.com": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "979b6a36245b846e4367ba2f6c2bce85bc92f3430dbaab3136e7c195f14a3119",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -952,7 +952,7 @@
     "agent_json_sha256": null
   },
   "apify.com": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "71417c23fbc8055980798fbc3e2c190cdb295fb8d9616a4486d5c65245f5a640",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -980,7 +980,7 @@
     "agent_json_sha256": null
   },
   "atlassian.com": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "6114c566c30f1e8c21d533a49f8a8c97b8f93b2149c459cd12ecc8138bf89151",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -1008,7 +1008,7 @@
     "agent_json_sha256": null
   },
   "cloudflare.com": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "bed0cd1007752d2faf3d91d12182d9993994dfb6f3adafd765e3b8f24c82de9f",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -1036,7 +1036,7 @@
     "agent_json_sha256": "d4767b363f00a7f2"
   },
   "figma.com": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "1b85dd9cca6f67eb692184fe301743a6d4cf7b7fe0d4f054802986f0b4732440",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -1064,7 +1064,7 @@
     "agent_json_sha256": null
   },
   "linear.app": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "ca94eed28adaf200cf6919878b23cc88df1a6ac93df9a158d870815774e6b0c4",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -1092,7 +1092,7 @@
     "agent_json_sha256": null
   },
   "shopify.com": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "57da051be5288a7c538ad0a83be7700ab6a1eb8bb8931097d3bfa35086bf45df",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -1120,7 +1120,7 @@
     "agent_json_sha256": null
   },
   "stripe.com": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "3b3c5b187bcfd6e4a97fe3145dcf4976023a6a21ac80777150d7f1e03b25411e",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -1148,7 +1148,7 @@
     "agent_json_sha256": null
   },
   "supabase.com": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "da1971ca670f4032f790eaf95a7d601af803cfb6a317810fc1512a477d04455e",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -1176,7 +1176,7 @@
     "agent_json_sha256": null
   },
   "vercel.com": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "db1955e5fa0558ebf7504b30a85c2c31f183949f92da0765efd793779a8643d2",
     "robots_fetch_state": "ok",
     "bot_policies": {
@@ -1204,7 +1204,7 @@
     "agent_json_sha256": null
   },
   "notion.so": {
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "policy_sha256": "3e26887d9660e5df6e43d1d24bcb63fba7f00d7d78f1be2e03f562b2c7c1370c",
     "robots_fetch_state": "ok",
     "bot_policies": {
