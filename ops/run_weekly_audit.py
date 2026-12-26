@@ -40,7 +40,7 @@ def main() -> int:
         f"- **D2 ExploitPulse**：`{latest.get('d2_packages', 0)}` 包｜独立 CVE `{latest.get('d2_cves', 0)}`｜KEV `{latest.get('d2_kev_hits', 0)}`｜飙升 `{latest.get('d2_spikes', 0)}`",
         f"- **D3 RegDiff**：`{latest.get('d3_docs', 0)}` 篇法规｜开放评议 `{latest.get('d3_open_comments', 0)}`｜30天紧急 `{latest.get('d3_urgent_30d', 0)}`",
         "",
-        "> 变现配置见 `private/PlanD上线与变现清单.md`（与 A1/B2/C1/C2/C3 共用同一个 Apify Creator 账号）。",
+        "> 合宪说明：当前维持零本金免费公开积累不可倒推历史差分；未达 G2 门禁且未获董事长批准前，绝不开启收费或催办 KYC。",
     ]
     out = WEEKLY_DIR / f"{week_id}.md"
     out.write_text("\n".join(lines) + "\n", encoding="utf-8")
