@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-27T17:03:58Z",
+  "generated_at": "2026-12-28T17:04:34Z",
   "source_note": "Direct public web endpoints on a self-curated seed list (no non-commercial ranking lists redistributed).",
   "summary": {
     "domains_scanned": 45,
-    "reachable_count": 43,
+    "reachable_count": 44,
     "strict_block_count": 13,
-    "llms_txt_count": 17,
+    "llms_txt_count": 18,
     "tdmrep_count": 1,
     "agent_json_count": 1,
     "diffs_today": 0
@@ -321,19 +321,19 @@
       "x_robots_tag": null,
       "content_signal": null,
       "tdmrep": {
-        "status": 404,
+        "status": null,
         "valid_json": false,
         "present": false,
         "sha256": null
       },
       "llms_txt": {
-        "status": 404,
+        "status": null,
         "present": false,
         "bytes": 0,
         "sha256": null
       },
       "agent_json": {
-        "status": 404,
+        "status": null,
         "present": false,
         "sha256": null
       },
@@ -1270,7 +1270,7 @@
         "sha256": null
       },
       "llms_txt": {
-        "status": null,
+        "status": 404,
         "present": false,
         "bytes": 0,
         "sha256": null
@@ -1654,7 +1654,7 @@
     {
       "domain": "notion.so",
       "category": "saas_cloud",
-      "reachable": false,
+      "reachable": true,
       "robots_status": null,
       "robots_fetch_state": "unreachable",
       "robots_present": false,
@@ -1674,23 +1674,23 @@
       "x_robots_tag": null,
       "content_signal": null,
       "tdmrep": {
-        "status": null,
+        "status": 404,
         "valid_json": false,
         "present": false,
         "sha256": null
       },
       "llms_txt": {
-        "status": null,
-        "present": false,
-        "bytes": 0,
-        "sha256": null
+        "status": 200,
+        "present": true,
+        "bytes": 6780,
+        "sha256": "831abe03df610af9"
       },
       "agent_json": {
-        "status": null,
+        "status": 404,
         "present": false,
         "sha256": null
       },
-      "policy_sha256": "702efdb727dcad2c9e6607e4c4b261b49faf1590244e34627ce81f17aed08efb"
+      "policy_sha256": "2f239ccbe9a2db78551ac4b26bfefdb549b750a0dca209b9b443e05f069a8fff"
     },
     {
       "domain": "shopify.com",

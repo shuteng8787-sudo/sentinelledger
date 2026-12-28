@@ -115,8 +115,8 @@ def main() -> int:
     ]
 
     t_start = time.monotonic()
-    started_at = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
-    date_str = datetime.now().strftime("%Y-%m-%d")
+    started_at = pg.now_shanghai().strftime("%Y-%m-%d %H:%M:%S")
+    date_str = pg.now_shanghai().strftime("%Y-%m-%d")
 
     run_mode = pg.compute_run_mode(args.enforce_window)
     results, stop_reason, batch_id = pg.execute_gated_plan(
@@ -124,7 +124,7 @@ def main() -> int:
     )
     publish_state = pg.extract_publish_state(results)
 
-    finished_at = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+    finished_at = pg.now_shanghai().strftime("%Y-%m-%d %H:%M:%S")
     total_sec = round(time.monotonic() - t_start, 2)
     d1 = _parse_json(next((r["stdout"] for r in results if r["name"] == "d1_collect" and r.get("ok")), ""))
     d2 = _parse_json(next((r["stdout"] for r in results if r["name"] == "d2_collect" and r.get("ok")), ""))
