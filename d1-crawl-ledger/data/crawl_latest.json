@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-28T17:04:34Z",
+  "generated_at": "2026-12-29T17:09:30Z",
   "source_note": "Direct public web endpoints on a self-curated seed list (no non-commercial ranking lists redistributed).",
   "summary": {
     "domains_scanned": 45,
-    "reachable_count": 44,
-    "strict_block_count": 13,
-    "llms_txt_count": 18,
+    "reachable_count": 36,
+    "strict_block_count": 11,
+    "llms_txt_count": 9,
     "tdmrep_count": 1,
-    "agent_json_count": 1,
+    "agent_json_count": 0,
     "diffs_today": 0
   },
   "domains": [
@@ -97,20 +97,20 @@
       "domain": "deepmind.google",
       "category": "ai_labs",
       "reachable": true,
-      "robots_status": 200,
-      "robots_fetch_state": "ok",
-      "robots_present": true,
+      "robots_status": null,
+      "robots_fetch_state": "unreachable",
+      "robots_present": false,
       "bot_policies": {
-        "GPTBot": "allow",
-        "OAI-SearchBot": "allow",
-        "ClaudeBot": "allow",
-        "PerplexityBot": "allow",
-        "Google-Extended": "allow",
-        "CCBot": "allow",
-        "Applebot-Extended": "allow",
-        "Meta-ExternalAgent": "allow",
-        "Amazonbot": "allow",
-        "Bytespider": "allow"
+        "GPTBot": "unspecified",
+        "OAI-SearchBot": "unspecified",
+        "ClaudeBot": "unspecified",
+        "PerplexityBot": "unspecified",
+        "Google-Extended": "unspecified",
+        "CCBot": "unspecified",
+        "Applebot-Extended": "unspecified",
+        "Meta-ExternalAgent": "unspecified",
+        "Amazonbot": "unspecified",
+        "Bytespider": "unspecified"
       },
       "strict_blocks": 0,
       "x_robots_tag": null,
@@ -132,7 +132,7 @@
         "present": false,
         "sha256": null
       },
-      "policy_sha256": "643c65de348b76eec85041702ab5ead0ec394ab9e3805e1a17dd63338b13031a"
+      "policy_sha256": "aa4d1b1ca839140014b82413800d909e9b864a634d6d472b32e7c7f337e728b4"
     },
     {
       "domain": "docs.anthropic.com",
@@ -321,13 +321,13 @@
       "x_robots_tag": null,
       "content_signal": null,
       "tdmrep": {
-        "status": null,
+        "status": 404,
         "valid_json": false,
         "present": false,
         "sha256": null
       },
       "llms_txt": {
-        "status": null,
+        "status": 404,
         "present": false,
         "bytes": 0,
         "sha256": null
@@ -383,92 +383,92 @@
     {
       "domain": "developer.mozilla.org",
       "category": "dev_docs",
-      "reachable": true,
-      "robots_status": 200,
-      "robots_fetch_state": "ok",
-      "robots_present": true,
+      "reachable": false,
+      "robots_status": null,
+      "robots_fetch_state": "unreachable",
+      "robots_present": false,
       "bot_policies": {
-        "GPTBot": "partial",
-        "OAI-SearchBot": "partial",
-        "ClaudeBot": "partial",
-        "PerplexityBot": "partial",
-        "Google-Extended": "partial",
-        "CCBot": "partial",
-        "Applebot-Extended": "partial",
-        "Meta-ExternalAgent": "partial",
-        "Amazonbot": "partial",
-        "Bytespider": "partial"
+        "GPTBot": "unspecified",
+        "OAI-SearchBot": "unspecified",
+        "ClaudeBot": "unspecified",
+        "PerplexityBot": "unspecified",
+        "Google-Extended": "unspecified",
+        "CCBot": "unspecified",
+        "Applebot-Extended": "unspecified",
+        "Meta-ExternalAgent": "unspecified",
+        "Amazonbot": "unspecified",
+        "Bytespider": "unspecified"
       },
       "strict_blocks": 0,
       "x_robots_tag": null,
       "content_signal": null,
       "tdmrep": {
-        "status": 404,
+        "status": null,
         "valid_json": false,
         "present": false,
         "sha256": null
       },
       "llms_txt": {
-        "status": 404,
+        "status": null,
         "present": false,
         "bytes": 0,
         "sha256": null
       },
       "agent_json": {
-        "status": 404,
+        "status": null,
         "present": false,
         "sha256": null
       },
-      "policy_sha256": "56dab59e4f38216ac481164b473e6ef4341e569512f11d3e9ed00cce652472fd"
+      "policy_sha256": "702efdb727dcad2c9e6607e4c4b261b49faf1590244e34627ce81f17aed08efb"
     },
     {
       "domain": "developers.cloudflare.com",
       "category": "dev_docs",
-      "reachable": true,
-      "robots_status": 200,
-      "robots_fetch_state": "ok",
-      "robots_present": true,
+      "reachable": false,
+      "robots_status": null,
+      "robots_fetch_state": "unreachable",
+      "robots_present": false,
       "bot_policies": {
-        "GPTBot": "partial",
-        "OAI-SearchBot": "partial",
-        "ClaudeBot": "partial",
-        "PerplexityBot": "partial",
-        "Google-Extended": "partial",
-        "CCBot": "partial",
-        "Applebot-Extended": "partial",
-        "Meta-ExternalAgent": "partial",
-        "Amazonbot": "partial",
-        "Bytespider": "partial"
+        "GPTBot": "unspecified",
+        "OAI-SearchBot": "unspecified",
+        "ClaudeBot": "unspecified",
+        "PerplexityBot": "unspecified",
+        "Google-Extended": "unspecified",
+        "CCBot": "unspecified",
+        "Applebot-Extended": "unspecified",
+        "Meta-ExternalAgent": "unspecified",
+        "Amazonbot": "unspecified",
+        "Bytespider": "unspecified"
       },
       "strict_blocks": 0,
       "x_robots_tag": null,
       "content_signal": null,
       "tdmrep": {
-        "status": 404,
+        "status": null,
         "valid_json": false,
         "present": false,
         "sha256": null
       },
       "llms_txt": {
-        "status": 200,
-        "present": true,
-        "bytes": 17051,
-        "sha256": "090074af081e223e"
+        "status": null,
+        "present": false,
+        "bytes": 0,
+        "sha256": null
       },
       "agent_json": {
-        "status": 404,
+        "status": null,
         "present": false,
         "sha256": null
       },
-      "policy_sha256": "6b50f1ed217c8942947e9e8a437433a01dc155f41d9ace011a6c4de9ab439976"
+      "policy_sha256": "702efdb727dcad2c9e6607e4c4b261b49faf1590244e34627ce81f17aed08efb"
     },
     {
       "domain": "docs.github.com",
       "category": "dev_docs",
       "reachable": true,
-      "robots_status": 200,
-      "robots_fetch_state": "ok",
-      "robots_present": true,
+      "robots_status": null,
+      "robots_fetch_state": "unreachable",
+      "robots_present": false,
       "bot_policies": {
         "GPTBot": "unspecified",
         "OAI-SearchBot": "unspecified",
@@ -532,17 +532,17 @@
         "sha256": null
       },
       "llms_txt": {
-        "status": 200,
-        "present": true,
-        "bytes": 101053,
-        "sha256": "9251d74b49d2c65f"
+        "status": null,
+        "present": false,
+        "bytes": 0,
+        "sha256": null
       },
       "agent_json": {
-        "status": 404,
+        "status": null,
         "present": false,
         "sha256": null
       },
-      "policy_sha256": "54b2fed1541ef25b5c471b27ef30ed8bf9561e6d15a2c584792833e803155a6e"
+      "policy_sha256": "56dab59e4f38216ac481164b473e6ef4341e569512f11d3e9ed00cce652472fd"
     },
     {
       "domain": "github.com",
@@ -588,43 +588,43 @@
     {
       "domain": "learn.microsoft.com",
       "category": "dev_docs",
-      "reachable": true,
-      "robots_status": 200,
-      "robots_fetch_state": "ok",
-      "robots_present": true,
+      "reachable": false,
+      "robots_status": null,
+      "robots_fetch_state": "unreachable",
+      "robots_present": false,
       "bot_policies": {
-        "GPTBot": "partial",
-        "OAI-SearchBot": "partial",
-        "ClaudeBot": "partial",
-        "PerplexityBot": "partial",
-        "Google-Extended": "partial",
-        "CCBot": "partial",
-        "Applebot-Extended": "partial",
-        "Meta-ExternalAgent": "partial",
-        "Amazonbot": "partial",
-        "Bytespider": "partial"
+        "GPTBot": "unspecified",
+        "OAI-SearchBot": "unspecified",
+        "ClaudeBot": "unspecified",
+        "PerplexityBot": "unspecified",
+        "Google-Extended": "unspecified",
+        "CCBot": "unspecified",
+        "Applebot-Extended": "unspecified",
+        "Meta-ExternalAgent": "unspecified",
+        "Amazonbot": "unspecified",
+        "Bytespider": "unspecified"
       },
       "strict_blocks": 0,
       "x_robots_tag": null,
       "content_signal": null,
       "tdmrep": {
-        "status": 404,
+        "status": null,
         "valid_json": false,
         "present": false,
         "sha256": null
       },
       "llms_txt": {
-        "status": 200,
-        "present": true,
-        "bytes": 695,
-        "sha256": "a4cd75e10e8e807e"
+        "status": null,
+        "present": false,
+        "bytes": 0,
+        "sha256": null
       },
       "agent_json": {
-        "status": 404,
+        "status": null,
         "present": false,
         "sha256": null
       },
-      "policy_sha256": "f4083ccd931168d0d58284d0ee2ffc6ad3dd034e312f1e68c5f354bb3030beb2"
+      "policy_sha256": "702efdb727dcad2c9e6607e4c4b261b49faf1590244e34627ce81f17aed08efb"
     },
     {
       "domain": "npmjs.com",
@@ -753,22 +753,22 @@
       "domain": "amazon.com",
       "category": "ecommerce",
       "reachable": true,
-      "robots_status": 200,
-      "robots_fetch_state": "ok",
-      "robots_present": true,
+      "robots_status": null,
+      "robots_fetch_state": "unreachable",
+      "robots_present": false,
       "bot_policies": {
-        "GPTBot": "disallow",
-        "OAI-SearchBot": "disallow",
-        "ClaudeBot": "disallow",
-        "PerplexityBot": "disallow",
-        "Google-Extended": "disallow",
-        "CCBot": "disallow",
-        "Applebot-Extended": "partial",
-        "Meta-ExternalAgent": "disallow",
-        "Amazonbot": "partial",
-        "Bytespider": "disallow"
+        "GPTBot": "unspecified",
+        "OAI-SearchBot": "unspecified",
+        "ClaudeBot": "unspecified",
+        "PerplexityBot": "unspecified",
+        "Google-Extended": "unspecified",
+        "CCBot": "unspecified",
+        "Applebot-Extended": "unspecified",
+        "Meta-ExternalAgent": "unspecified",
+        "Amazonbot": "unspecified",
+        "Bytespider": "unspecified"
       },
-      "strict_blocks": 8,
+      "strict_blocks": 0,
       "x_robots_tag": null,
       "content_signal": null,
       "tdmrep": {
@@ -784,11 +784,11 @@
         "sha256": null
       },
       "agent_json": {
-        "status": 404,
+        "status": null,
         "present": false,
         "sha256": null
       },
-      "policy_sha256": "dd9f168f9e80fa5e6e3c688ee8bb70275a22183543e660e3a9586da6ae6ebfe1"
+      "policy_sha256": "702efdb727dcad2c9e6607e4c4b261b49faf1590244e34627ce81f17aed08efb"
     },
     {
       "domain": "ebay.com",
@@ -983,17 +983,17 @@
         "sha256": null
       },
       "llms_txt": {
-        "status": 403,
-        "present": false,
-        "bytes": 0,
-        "sha256": null
+        "status": 200,
+        "present": true,
+        "bytes": 44080,
+        "sha256": "4d541f0ac39fa42d"
       },
       "agent_json": {
         "status": 404,
         "present": false,
         "sha256": null
       },
-      "policy_sha256": "9204b4eaf19874c38b3da1015b01a22a1536b25254f0b2fa2580cb16d46337df"
+      "policy_sha256": "ed02acad76d4daacfd543d1b252f93db8d5d6497b5193f9bbf5cd6d0d925ef13"
     },
     {
       "domain": "economist.com",
@@ -1081,22 +1081,22 @@
       "domain": "nature.com",
       "category": "news_media",
       "reachable": true,
-      "robots_status": 503,
-      "robots_fetch_state": "http_error",
-      "robots_present": false,
+      "robots_status": 200,
+      "robots_fetch_state": "ok",
+      "robots_present": true,
       "bot_policies": {
-        "GPTBot": "unspecified",
-        "OAI-SearchBot": "unspecified",
-        "ClaudeBot": "unspecified",
-        "PerplexityBot": "unspecified",
-        "Google-Extended": "unspecified",
-        "CCBot": "unspecified",
-        "Applebot-Extended": "unspecified",
-        "Meta-ExternalAgent": "unspecified",
-        "Amazonbot": "unspecified",
-        "Bytespider": "unspecified"
+        "GPTBot": "disallow",
+        "OAI-SearchBot": "partial",
+        "ClaudeBot": "disallow",
+        "PerplexityBot": "disallow",
+        "Google-Extended": "disallow",
+        "CCBot": "disallow",
+        "Applebot-Extended": "disallow",
+        "Meta-ExternalAgent": "disallow",
+        "Amazonbot": "disallow",
+        "Bytespider": "disallow"
       },
-      "strict_blocks": 0,
+      "strict_blocks": 9,
       "x_robots_tag": null,
       "content_signal": null,
       "tdmrep": {
@@ -1106,17 +1106,17 @@
         "sha256": "84ebcae52c6e686a"
       },
       "llms_txt": {
-        "status": 503,
+        "status": 404,
         "present": false,
         "bytes": 0,
         "sha256": null
       },
       "agent_json": {
-        "status": 503,
+        "status": 404,
         "present": false,
         "sha256": null
       },
-      "policy_sha256": "bd36f1660276a205a845b2e91fb7df6385274a5ccac6ffbb820f2055808f34f9"
+      "policy_sha256": "a450b14fb5d6800063fc3b5027b5b617aea3382fbebc61c8e567f55f3b13cf97"
     },
     {
       "domain": "nytimes.com",
@@ -1244,43 +1244,43 @@
     {
       "domain": "techcrunch.com",
       "category": "news_media",
-      "reachable": true,
-      "robots_status": 200,
-      "robots_fetch_state": "ok",
-      "robots_present": true,
+      "reachable": false,
+      "robots_status": null,
+      "robots_fetch_state": "unreachable",
+      "robots_present": false,
       "bot_policies": {
-        "GPTBot": "disallow",
-        "OAI-SearchBot": "partial",
-        "ClaudeBot": "disallow",
-        "PerplexityBot": "partial",
-        "Google-Extended": "partial",
-        "CCBot": "disallow",
-        "Applebot-Extended": "disallow",
-        "Meta-ExternalAgent": "disallow",
-        "Amazonbot": "partial",
-        "Bytespider": "disallow"
+        "GPTBot": "unspecified",
+        "OAI-SearchBot": "unspecified",
+        "ClaudeBot": "unspecified",
+        "PerplexityBot": "unspecified",
+        "Google-Extended": "unspecified",
+        "CCBot": "unspecified",
+        "Applebot-Extended": "unspecified",
+        "Meta-ExternalAgent": "unspecified",
+        "Amazonbot": "unspecified",
+        "Bytespider": "unspecified"
       },
-      "strict_blocks": 6,
-      "x_robots_tag": "noindex, follow",
+      "strict_blocks": 0,
+      "x_robots_tag": null,
       "content_signal": null,
       "tdmrep": {
-        "status": 404,
+        "status": null,
         "valid_json": false,
         "present": false,
         "sha256": null
       },
       "llms_txt": {
-        "status": 404,
+        "status": null,
         "present": false,
         "bytes": 0,
         "sha256": null
       },
       "agent_json": {
-        "status": 404,
+        "status": null,
         "present": false,
         "sha256": null
       },
-      "policy_sha256": "2e5ac512ea825c267acb8e5da196a589fb7a4a183cc07003d3d7f126eba3ceee"
+      "policy_sha256": "702efdb727dcad2c9e6607e4c4b261b49faf1590244e34627ce81f17aed08efb"
     },
     {
       "domain": "theguardian.com",
@@ -1475,130 +1475,7 @@
         "sha256": null
       },
       "llms_txt": {
-        "status": 200,
-        "present": true,
-        "bytes": 18138,
-        "sha256": "6cb312f9004d4e0e"
-      },
-      "agent_json": {
-        "status": 404,
-        "present": false,
-        "sha256": null
-      },
-      "policy_sha256": "71417c23fbc8055980798fbc3e2c190cdb295fb8d9616a4486d5c65245f5a640"
-    },
-    {
-      "domain": "atlassian.com",
-      "category": "saas_cloud",
-      "reachable": true,
-      "robots_status": 200,
-      "robots_fetch_state": "ok",
-      "robots_present": true,
-      "bot_policies": {
-        "GPTBot": "partial",
-        "OAI-SearchBot": "partial",
-        "ClaudeBot": "partial",
-        "PerplexityBot": "partial",
-        "Google-Extended": "partial",
-        "CCBot": "partial",
-        "Applebot-Extended": "partial",
-        "Meta-ExternalAgent": "partial",
-        "Amazonbot": "partial",
-        "Bytespider": "partial"
-      },
-      "strict_blocks": 0,
-      "x_robots_tag": null,
-      "content_signal": null,
-      "tdmrep": {
-        "status": 404,
-        "valid_json": false,
-        "present": false,
-        "sha256": null
-      },
-      "llms_txt": {
-        "status": 200,
-        "present": true,
-        "bytes": 26607,
-        "sha256": "cd8609813ba417ea"
-      },
-      "agent_json": {
-        "status": 404,
-        "present": false,
-        "sha256": null
-      },
-      "policy_sha256": "6114c566c30f1e8c21d533a49f8a8c97b8f93b2149c459cd12ecc8138bf89151"
-    },
-    {
-      "domain": "cloudflare.com",
-      "category": "saas_cloud",
-      "reachable": true,
-      "robots_status": 200,
-      "robots_fetch_state": "ok",
-      "robots_present": true,
-      "bot_policies": {
-        "GPTBot": "allow",
-        "OAI-SearchBot": "allow",
-        "ClaudeBot": "allow",
-        "PerplexityBot": "allow",
-        "Google-Extended": "allow",
-        "CCBot": "allow",
-        "Applebot-Extended": "allow",
-        "Meta-ExternalAgent": "allow",
-        "Amazonbot": "allow",
-        "Bytespider": "allow"
-      },
-      "strict_blocks": 0,
-      "x_robots_tag": null,
-      "content_signal": null,
-      "tdmrep": {
-        "status": 404,
-        "valid_json": false,
-        "present": false,
-        "sha256": null
-      },
-      "llms_txt": {
-        "status": 200,
-        "present": true,
-        "bytes": 17173,
-        "sha256": "81d53b543800b2a5"
-      },
-      "agent_json": {
-        "status": 200,
-        "present": true,
-        "sha256": "d4767b363f00a7f2"
-      },
-      "policy_sha256": "bed0cd1007752d2faf3d91d12182d9993994dfb6f3adafd765e3b8f24c82de9f"
-    },
-    {
-      "domain": "figma.com",
-      "category": "saas_cloud",
-      "reachable": true,
-      "robots_status": 200,
-      "robots_fetch_state": "ok",
-      "robots_present": true,
-      "bot_policies": {
-        "GPTBot": "partial",
-        "OAI-SearchBot": "allow",
-        "ClaudeBot": "partial",
-        "PerplexityBot": "allow",
-        "Google-Extended": "disallow",
-        "CCBot": "disallow",
-        "Applebot-Extended": "partial",
-        "Meta-ExternalAgent": "partial",
-        "Amazonbot": "partial",
-        "Bytespider": "disallow"
-      },
-      "strict_blocks": 3,
-      "x_robots_tag": null,
-      "content_signal": null,
-      "tdmrep": {
-        "status": 404,
-        "valid_json": false,
-        "present": false,
-        "sha256": null
-      },
-      "llms_txt": {
-        "status": 404,
+        "status": null,
         "present": false,
         "bytes": 0,
         "sha256": null
@@ -1608,51 +1485,92 @@
         "present": false,
         "sha256": null
       },
-      "policy_sha256": "1b85dd9cca6f67eb692184fe301743a6d4cf7b7fe0d4f054802986f0b4732440"
+      "policy_sha256": "56dab59e4f38216ac481164b473e6ef4341e569512f11d3e9ed00cce652472fd"
     },
     {
-      "domain": "linear.app",
+      "domain": "atlassian.com",
       "category": "saas_cloud",
-      "reachable": true,
-      "robots_status": 200,
-      "robots_fetch_state": "ok",
-      "robots_present": true,
+      "reachable": false,
+      "robots_status": null,
+      "robots_fetch_state": "unreachable",
+      "robots_present": false,
       "bot_policies": {
-        "GPTBot": "partial",
-        "OAI-SearchBot": "partial",
-        "ClaudeBot": "partial",
-        "PerplexityBot": "partial",
-        "Google-Extended": "partial",
-        "CCBot": "partial",
-        "Applebot-Extended": "partial",
-        "Meta-ExternalAgent": "partial",
-        "Amazonbot": "partial",
-        "Bytespider": "partial"
+        "GPTBot": "unspecified",
+        "OAI-SearchBot": "unspecified",
+        "ClaudeBot": "unspecified",
+        "PerplexityBot": "unspecified",
+        "Google-Extended": "unspecified",
+        "CCBot": "unspecified",
+        "Applebot-Extended": "unspecified",
+        "Meta-ExternalAgent": "unspecified",
+        "Amazonbot": "unspecified",
+        "Bytespider": "unspecified"
       },
       "strict_blocks": 0,
       "x_robots_tag": null,
       "content_signal": null,
       "tdmrep": {
-        "status": 404,
+        "status": null,
         "valid_json": false,
         "present": false,
         "sha256": null
       },
       "llms_txt": {
-        "status": 200,
-        "present": true,
-        "bytes": 18253,
-        "sha256": "739479cbc72a1858"
+        "status": null,
+        "present": false,
+        "bytes": 0,
+        "sha256": null
       },
       "agent_json": {
-        "status": 404,
+        "status": null,
         "present": false,
         "sha256": null
       },
-      "policy_sha256": "ca94eed28adaf200cf6919878b23cc88df1a6ac93df9a158d870815774e6b0c4"
+      "policy_sha256": "702efdb727dcad2c9e6607e4c4b261b49faf1590244e34627ce81f17aed08efb"
     },
     {
-      "domain": "notion.so",
+      "domain": "cloudflare.com",
+      "category": "saas_cloud",
+      "reachable": false,
+      "robots_status": null,
+      "robots_fetch_state": "unreachable",
+      "robots_present": false,
+      "bot_policies": {
+        "GPTBot": "unspecified",
+        "OAI-SearchBot": "unspecified",
+        "ClaudeBot": "unspecified",
+        "PerplexityBot": "unspecified",
+        "Google-Extended": "unspecified",
+        "CCBot": "unspecified",
+        "Applebot-Extended": "unspecified",
+        "Meta-ExternalAgent": "unspecified",
+        "Amazonbot": "unspecified",
+        "Bytespider": "unspecified"
+      },
+      "strict_blocks": 0,
+      "x_robots_tag": null,
+      "content_signal": null,
+      "tdmrep": {
+        "status": null,
+        "valid_json": false,
+        "present": false,
+        "sha256": null
+      },
+      "llms_txt": {
+        "status": null,
+        "present": false,
+        "bytes": 0,
+        "sha256": null
+      },
+      "agent_json": {
+        "status": null,
+        "present": false,
+        "sha256": null
+      },
+      "policy_sha256": "702efdb727dcad2c9e6607e4c4b261b49faf1590244e34627ce81f17aed08efb"
+    },
+    {
+      "domain": "figma.com",
       "category": "saas_cloud",
       "reachable": true,
       "robots_status": null,
@@ -1674,23 +1592,105 @@
       "x_robots_tag": null,
       "content_signal": null,
       "tdmrep": {
-        "status": 404,
+        "status": null,
         "valid_json": false,
         "present": false,
         "sha256": null
       },
       "llms_txt": {
-        "status": 200,
-        "present": true,
-        "bytes": 6780,
-        "sha256": "831abe03df610af9"
+        "status": null,
+        "present": false,
+        "bytes": 0,
+        "sha256": null
       },
       "agent_json": {
         "status": 404,
         "present": false,
         "sha256": null
       },
-      "policy_sha256": "2f239ccbe9a2db78551ac4b26bfefdb549b750a0dca209b9b443e05f069a8fff"
+      "policy_sha256": "702efdb727dcad2c9e6607e4c4b261b49faf1590244e34627ce81f17aed08efb"
+    },
+    {
+      "domain": "linear.app",
+      "category": "saas_cloud",
+      "reachable": false,
+      "robots_status": null,
+      "robots_fetch_state": "unreachable",
+      "robots_present": false,
+      "bot_policies": {
+        "GPTBot": "unspecified",
+        "OAI-SearchBot": "unspecified",
+        "ClaudeBot": "unspecified",
+        "PerplexityBot": "unspecified",
+        "Google-Extended": "unspecified",
+        "CCBot": "unspecified",
+        "Applebot-Extended": "unspecified",
+        "Meta-ExternalAgent": "unspecified",
+        "Amazonbot": "unspecified",
+        "Bytespider": "unspecified"
+      },
+      "strict_blocks": 0,
+      "x_robots_tag": null,
+      "content_signal": null,
+      "tdmrep": {
+        "status": null,
+        "valid_json": false,
+        "present": false,
+        "sha256": null
+      },
+      "llms_txt": {
+        "status": null,
+        "present": false,
+        "bytes": 0,
+        "sha256": null
+      },
+      "agent_json": {
+        "status": null,
+        "present": false,
+        "sha256": null
+      },
+      "policy_sha256": "702efdb727dcad2c9e6607e4c4b261b49faf1590244e34627ce81f17aed08efb"
+    },
+    {
+      "domain": "notion.so",
+      "category": "saas_cloud",
+      "reachable": false,
+      "robots_status": null,
+      "robots_fetch_state": "unreachable",
+      "robots_present": false,
+      "bot_policies": {
+        "GPTBot": "unspecified",
+        "OAI-SearchBot": "unspecified",
+        "ClaudeBot": "unspecified",
+        "PerplexityBot": "unspecified",
+        "Google-Extended": "unspecified",
+        "CCBot": "unspecified",
+        "Applebot-Extended": "unspecified",
+        "Meta-ExternalAgent": "unspecified",
+        "Amazonbot": "unspecified",
+        "Bytespider": "unspecified"
+      },
+      "strict_blocks": 0,
+      "x_robots_tag": null,
+      "content_signal": null,
+      "tdmrep": {
+        "status": null,
+        "valid_json": false,
+        "present": false,
+        "sha256": null
+      },
+      "llms_txt": {
+        "status": null,
+        "present": false,
+        "bytes": 0,
+        "sha256": null
+      },
+      "agent_json": {
+        "status": null,
+        "present": false,
+        "sha256": null
+      },
+      "policy_sha256": "702efdb727dcad2c9e6607e4c4b261b49faf1590244e34627ce81f17aed08efb"
     },
     {
       "domain": "shopify.com",
@@ -1737,61 +1737,61 @@
       "domain": "stripe.com",
       "category": "saas_cloud",
       "reachable": true,
-      "robots_status": 200,
-      "robots_fetch_state": "ok",
-      "robots_present": true,
+      "robots_status": null,
+      "robots_fetch_state": "unreachable",
+      "robots_present": false,
       "bot_policies": {
-        "GPTBot": "partial",
-        "OAI-SearchBot": "partial",
-        "ClaudeBot": "partial",
-        "PerplexityBot": "partial",
-        "Google-Extended": "partial",
-        "CCBot": "partial",
-        "Applebot-Extended": "partial",
-        "Meta-ExternalAgent": "partial",
-        "Amazonbot": "partial",
-        "Bytespider": "partial"
+        "GPTBot": "unspecified",
+        "OAI-SearchBot": "unspecified",
+        "ClaudeBot": "unspecified",
+        "PerplexityBot": "unspecified",
+        "Google-Extended": "unspecified",
+        "CCBot": "unspecified",
+        "Applebot-Extended": "unspecified",
+        "Meta-ExternalAgent": "unspecified",
+        "Amazonbot": "unspecified",
+        "Bytespider": "unspecified"
       },
       "strict_blocks": 0,
       "x_robots_tag": null,
       "content_signal": null,
       "tdmrep": {
-        "status": 404,
+        "status": null,
         "valid_json": false,
         "present": false,
         "sha256": null
       },
       "llms_txt": {
-        "status": 200,
-        "present": true,
-        "bytes": 69815,
-        "sha256": "a5f42717e669fbb5"
+        "status": null,
+        "present": false,
+        "bytes": 0,
+        "sha256": null
       },
       "agent_json": {
         "status": 404,
         "present": false,
         "sha256": null
       },
-      "policy_sha256": "3b3c5b187bcfd6e4a97fe3145dcf4976023a6a21ac80777150d7f1e03b25411e"
+      "policy_sha256": "702efdb727dcad2c9e6607e4c4b261b49faf1590244e34627ce81f17aed08efb"
     },
     {
       "domain": "supabase.com",
       "category": "saas_cloud",
       "reachable": true,
-      "robots_status": 200,
-      "robots_fetch_state": "ok",
-      "robots_present": true,
+      "robots_status": null,
+      "robots_fetch_state": "unreachable",
+      "robots_present": false,
       "bot_policies": {
-        "GPTBot": "allow",
-        "OAI-SearchBot": "allow",
-        "ClaudeBot": "allow",
-        "PerplexityBot": "allow",
-        "Google-Extended": "allow",
-        "CCBot": "allow",
-        "Applebot-Extended": "allow",
-        "Meta-ExternalAgent": "allow",
-        "Amazonbot": "allow",
-        "Bytespider": "allow"
+        "GPTBot": "unspecified",
+        "OAI-SearchBot": "unspecified",
+        "ClaudeBot": "unspecified",
+        "PerplexityBot": "unspecified",
+        "Google-Extended": "unspecified",
+        "CCBot": "unspecified",
+        "Applebot-Extended": "unspecified",
+        "Meta-ExternalAgent": "unspecified",
+        "Amazonbot": "unspecified",
+        "Bytespider": "unspecified"
       },
       "strict_blocks": 0,
       "x_robots_tag": null,
@@ -1803,17 +1803,17 @@
         "sha256": null
       },
       "llms_txt": {
-        "status": 200,
-        "present": true,
-        "bytes": 99508,
-        "sha256": "ee5843754b34ece6"
+        "status": null,
+        "present": false,
+        "bytes": 0,
+        "sha256": null
       },
       "agent_json": {
-        "status": 404,
+        "status": null,
         "present": false,
         "sha256": null
       },
-      "policy_sha256": "da1971ca670f4032f790eaf95a7d601af803cfb6a317810fc1512a477d04455e"
+      "policy_sha256": "702efdb727dcad2c9e6607e4c4b261b49faf1590244e34627ce81f17aed08efb"
     },
     {
       "domain": "vercel.com",

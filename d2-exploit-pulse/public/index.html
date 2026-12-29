@@ -25,12 +25,12 @@
 <div class="wrap">
   <p><a href="../">← SentinelLedger Home</a></p>
   <h1>D2 · ExploitPulse — AI Production-Stack Exploit Velocity</h1>
-  <p style="color:var(--muted)">Monitors 30 core AI stack packages (PyPI &amp; npm) against OSV.dev advisories, CISA KEV, and FIRST EPSS velocity spikes. Generated: 2026-12-28T17:05:09Z</p>
+  <p style="color:var(--muted)">Monitors 30 core AI stack packages (PyPI &amp; npm) against OSV.dev advisories, CISA KEV, and FIRST EPSS velocity spikes. Generated: 2026-12-29T17:10:53Z</p>
   <p style="background:#13233d;border:1px solid #2b4c7e;padding:11px 14px;border-radius:10px;font-size:13px;margin-bottom:16px;"><strong>Run via API / MCP (Free Open-Data Tier):</strong> Filter by package, <code>kevOnly</code>, or <code>spikesOnly</code> inside n8n/DevSecOps agents &rarr; <a href="https://apify.com/veritydata/ai-stack-exploit-pulse" target="_blank" rel="noopener"><strong>Open ExploitPulse on Apify Store →</strong></a></p>
   <div class="kpi">
     <div class="box"><small>Packages Monitored</small><strong>30</strong></div>
     <div class="box"><small>Advisories (2024+)</small><strong>200</strong></div>
-    <div class="box"><small>Unique CVEs</small><strong>173</strong></div>
+    <div class="box"><small>Unique CVEs</small><strong>174</strong></div>
     <div class="box"><small>CISA KEV Hits</small><strong>3</strong></div>
     <div class="box"><small>High EPSS (≥10%)</small><strong>8</strong></div>
     <div class="box"><small>Velocity Spikes</small><strong>0</strong></div>
@@ -57,6 +57,7 @@
 <tr><td><code>CVE-2025-6984</code></td><td><strong>PyPI:langchain-community</strong></td><td>1.80%</td><td>-</td><td>-</td><td>-</td><td>0.3.27</td><td>2026-07-07</td><td>Langchain Community Vulnerable to XML External Entity (XXE) Attacks</td></tr>
 <tr><td><code>CVE-2026-70477</code></td><td><strong>npm:flowise</strong></td><td>1.58%</td><td>-</td><td>-</td><td>-</td><td>3.1.3</td><td>2026-08-04</td><td>Flowise: CSV Agent Prompt Injection Remote Code Execution Vulnerability</td></tr>
 <tr><td><code>CVE-2026-105697</code></td><td><strong>PyPI:langflow</strong></td><td>1.49%</td><td>-</td><td>-</td><td>-</td><td>1.10.3</td><td>2026-10-15</td><td>Langflow: OS command injection (RCE) via arbitrary command in MCP stdio server configuration</td></tr>
+<tr><td><code>CVE-2026-160880</code></td><td><strong>npm:@modelcontextprotocol/sdk</strong></td><td>1.29%</td><td>-</td><td>-</td><td>-</td><td>1.30.1</td><td>2026-10-27</td><td>MCP TypeScript SDK: HTTP server transports and handlers did not limit request body size or JSON</td></tr>
 <tr><td><code>CVE-2026-69264</code></td><td><strong>npm:flowise</strong></td><td>1.16%</td><td>-</td><td>-</td><td>-</td><td>3.1.3</td><td>2026-08-04</td><td>Flowise: RCE via CSVAgent csvFile data URI base64 segment is interpolated into Python source wi</td></tr>
 <tr><td><code>CVE-2026-86076</code></td><td><strong>npm:n8n</strong></td><td>1.10%</td><td>-</td><td>-</td><td>-</td><td>1.123.76</td><td>2026-09-10</td><td>n8n: Expression Sandbox Escape via Class-Field Sanitizer Rebinding Can Lead to Code Execution</td></tr>
 <tr><td><code>CVE-2024-4940</code></td><td><strong>PyPI:gradio</strong></td><td>1.02%</td><td>-</td><td>-</td><td>-</td><td>-</td><td>2026-07-07</td><td>Open redirect in gradio</td></tr>
@@ -73,7 +74,7 @@
 <tr><td><code>CVE-2024-8021</code></td><td><strong>PyPI:gradio</strong></td><td>0.78%</td><td>-</td><td>-</td><td>-</td><td>-</td><td>2026-07-07</td><td>Gradio Vulnerable to Open Redirect</td></tr>
 <tr><td><code>CVE-2026-145673</code></td><td><strong>PyPI:litellm</strong></td><td>0.77%</td><td>-</td><td>-</td><td>-</td><td>1.95.0</td><td>2026-10-27</td><td>LiteLLM: internal_user_viewer arbitrary local file read via `vertex_ai_credentials`</td></tr>
 <tr><td><code>CVE-2026-51886</code></td><td><strong>PyPI:langflow</strong></td><td>0.77%</td><td>-</td><td>-</td><td>-</td><td>1.10.1</td><td>2026-10-15</td><td>Langflow: Title Authenticated Remote Code Execution in  validate_code  via Malicious Decorators</td></tr>
-<tr><td><code>CVE-2025-1793</code></td><td><strong>PyPI:llama-index</strong></td><td>0.72%</td><td>-</td><td>-</td><td>-</td><td>0.12.28</td><td>2026-06-29</td><td>llama_index vulnerable to SQL Injection</td></tr>
+<tr><td><code>CVE-2025-1793</code></td><td><strong>PyPI:llama-index</strong></td><td>0.74%</td><td>+0.01pp</td><td>-</td><td>-</td><td>0.12.28</td><td>2026-06-29</td><td>llama_index vulnerable to SQL Injection</td></tr>
 <tr><td><code>CVE-2026-145808</code></td><td><strong>PyPI:transformers</strong></td><td>0.71%</td><td>-</td><td>-</td><td>-</td><td>5.25.0</td><td>2026-12-06</td><td>Transformers: serve model-pin bypass allows arbitrary model loading and conditional code execut</td></tr>
 <tr><td><code>CVE-2026-84377</code></td><td><strong>PyPI:litellm</strong></td><td>0.69%</td><td>-</td><td>-</td><td>-</td><td>1.88.6</td><td>2026-10-01</td><td>LiteLLM: Authenticated SSRF and provider-credential exfiltration via unvalidated request-body r</td></tr>
 <tr><td><code>CVE-2026-150441</code></td><td><strong>PyPI:mlflow</strong></td><td>0.68%</td><td>-</td><td>-</td><td>-</td><td>3.18.0</td><td>2026-12-11</td><td>MLflow has authorization bypass through writable mlflow.artifactLocation trace tag</td></tr>
@@ -101,8 +102,8 @@
 <tr><td><code>CVE-2026-41486</code></td><td><strong>PyPI:ray</strong></td><td>0.49%</td><td>-</td><td>-</td><td>-</td><td>-</td><td>2026-05-08</td><td>Ray is an AI compute engine. From version 2.54.0 to before version 2.55.0, Ray Data registers c</td></tr>
 <tr><td><code>CVE-2026-41486</code></td><td><strong>PyPI:ray</strong></td><td>0.49%</td><td>-</td><td>-</td><td>-</td><td>2.55.0</td><td>2026-04-24</td><td>Ray: Remote Code Execution via Parquet Arrow Extension Type Deserialization</td></tr>
 <tr><td><code>CVE-2026-115914</code></td><td><strong>PyPI:vllm</strong></td><td>0.49%</td><td>-</td><td>-</td><td>-</td><td>0.32.0</td><td>2026-10-28</td><td>vLLM DeepSeek-OCR image processing vulnerable to denial of service</td></tr>
+<tr><td><code>CVE-2026-7700</code></td><td><strong>PyPI:langflow</strong></td><td>0.47%</td><td>+0.03pp</td><td>-</td><td>-</td><td>1.10.3</td><td>2026-10-15</td><td>Langflow: Prompt injection in Langflow Smart Transform can lead to code execution</td></tr>
 <tr><td><code>CVE-2026-86075</code></td><td><strong>npm:n8n</strong></td><td>0.47%</td><td>-</td><td>-</td><td>-</td><td>2.38.2</td><td>2026-09-10</td><td>n8n: Unauthenticated Persistent Storage Exhaustion via OAuth Dynamic Client Registration Endpoi</td></tr>
-<tr><td><code>CVE-2024-48052</code></td><td><strong>PyPI:gradio</strong></td><td>0.47%</td><td>-</td><td>-</td><td>-</td><td>-</td><td>2026-07-07</td><td>gradio Server Side Request Forgery vulnerability</td></tr>
 <tr><td><code>CVE-2026-115913</code></td><td><strong>PyPI:vllm</strong></td><td>0.47%</td><td>-</td><td>-</td><td>-</td><td>0.32.0</td><td>2026-10-28</td><td>vLLM: Phi-4 multimodal audio encoder materializes and retains full attention matrices: a single</td></tr>
 <tr><td><code>CVE-2025-5197</code></td><td><strong>PyPI:transformers</strong></td><td>0.47%</td><td>-</td><td>-</td><td>-</td><td>4.53.0</td><td>2026-07-07</td><td>Hugging Face Transformers Regular Expression Denial of Service (ReDoS) vulnerability</td></tr>
 <tr><td><code>CVE-2026-145674</code></td><td><strong>PyPI:litellm</strong></td><td>0.46%</td><td>-</td><td>-</td><td>-</td><td>1.85.0</td><td>2026-10-27</td><td>LiteLLM vulnerable to reflected XSS in /sso/debug/callback</td></tr>
@@ -112,7 +113,6 @@
 <tr><td><code>CVE-2026-119978</code></td><td><strong>npm:flowise</strong></td><td>0.45%</td><td>-</td><td>-</td><td>-</td><td>3.1.3</td><td>2026-10-07</td><td>Flowise NodeVM sandbox escape via puppeteer allowlist - authenticated RCE and arbitrary file re</td></tr>
 <tr><td><code>CVE-2026-115911</code></td><td><strong>PyPI:vllm</strong></td><td>0.44%</td><td>-</td><td>-</td><td>-</td><td>0.32.0</td><td>2026-10-28</td><td>vLLM: DoS via unbounded chat_template Jinja2 rendering exhausts the renderer thread pool</td></tr>
 <tr><td><code>CVE-2026-107290</code></td><td><strong>PyPI:pydantic-ai</strong></td><td>0.44%</td><td>-</td><td>-</td><td>-</td><td>1.107.6</td><td>2026-10-15</td><td>Pydantic AI: Event loop blocked by quadratic title extraction in `web_fetch`</td></tr>
-<tr><td><code>CVE-2026-7700</code></td><td><strong>PyPI:langflow</strong></td><td>0.44%</td><td>-</td><td>-</td><td>-</td><td>1.10.3</td><td>2026-10-15</td><td>Langflow: Prompt injection in Langflow Smart Transform can lead to code execution</td></tr>
 <tr><td><code>CVE-2026-107294</code></td><td><strong>PyPI:pydantic-ai</strong></td><td>0.44%</td><td>-</td><td>-</td><td>-</td><td>1.107.2</td><td>2026-10-15</td><td>Pydantic AI: Unbounded memory use when downloading remote content via web_fetch or FileUrl</td></tr>
 <tr><td><code>CVE-2026-45833</code></td><td><strong>PyPI:chromadb</strong></td><td>0.43%</td><td>-</td><td>-</td><td>-</td><td>-</td><td>2026-09-10</td><td>ChromaDB has a code injection vulnerability</td></tr>
 <tr><td><code>CVE-2026-45833</code></td><td><strong>PyPI:chromadb</strong></td><td>0.43%</td><td>-</td><td>-</td><td>-</td><td>-</td><td>2026-06-12</td><td>ChromaDB has a code injection vulnerability</td></tr>
@@ -141,8 +141,8 @@
 <tr><td><code>CVE-2026-45830</code></td><td><strong>PyPI:chromadb</strong></td><td>0.34%</td><td>-</td><td>-</td><td>-</td><td>-</td><td>2026-09-10</td><td>ChromaDB allows any authenticated users to arbitrarily read, write, update, or delete data in a</td></tr>
 <tr><td><code>CVE-2026-45830</code></td><td><strong>PyPI:chromadb</strong></td><td>0.34%</td><td>-</td><td>-</td><td>-</td><td>-</td><td>2026-06-12</td><td>ChromaDB allows any authenticated users to arbitrarily read, write, update, or delete data in a</td></tr>
 <tr><td><code>CVE-2026-73603</code></td><td><strong>npm:flowise</strong></td><td>0.34%</td><td>-</td><td>-</td><td>-</td><td>3.1.4</td><td>2026-08-04</td><td>Flowise: Unauthenticated Credential Abuse via Text-to-Speech Endpoint Allows Unauthorized Use o</td></tr>
-<tr><td><code>CVE-2025-3730</code></td><td><strong>PyPI:torch</strong></td><td>0.34%</td><td>-</td><td>-</td><td>-</td><td>2.8.0</td><td>2026-07-07</td><td>PyTorch Improper Resource Shutdown or Release vulnerability</td></tr>
 <tr><td><code>CVE-2025-12695</code></td><td><strong>PyPI:dspy</strong></td><td>0.34%</td><td>-</td><td>-</td><td>-</td><td>-</td><td>2026-07-07</td><td>DSPy does not properly restrict file reads</td></tr>
+<tr><td><code>CVE-2025-3730</code></td><td><strong>PyPI:torch</strong></td><td>0.34%</td><td>-</td><td>-</td><td>-</td><td>2.8.0</td><td>2026-07-07</td><td>PyTorch Improper Resource Shutdown or Release vulnerability</td></tr>
 <tr><td><code>CVE-2026-12770</code></td><td><strong>PyPI:litellm</strong></td><td>0.34%</td><td>-</td><td>-</td><td>-</td><td>-</td><td>2026-10-01</td><td>LiteLLM: Admin Key Handler Has Improper Authorization</td></tr>
 <tr><td><code>CVE-2026-86079</code></td><td><strong>npm:n8n</strong></td><td>0.34%</td><td>-</td><td>-</td><td>-</td><td>1.123.76</td><td>2026-09-10</td><td>n8n: Path Injection in Elasticsearch and ElasticSecurity Nodes via Unencoded Identifiers</td></tr>
 <tr><td><code>CVE-2026-115563</code></td><td><strong>PyPI:mcp</strong></td><td>0.33%</td><td>-</td><td>-</td><td>-</td><td>2.2.0</td><td>2026-11-19</td><td>Model Context Protocol Python SDK: OAuth client could send credentials to an authorization serv</td></tr>
