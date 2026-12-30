@@ -7,6 +7,7 @@ import html
 import json
 import os
 import sys
+import time
 import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -221,18 +222,43 @@ def diff_snapshots(prev_history: dict[str, Any], current_records: list[dict[str,
     return diffs
 
 
-def _fetch_url(opener: urllib.request.OpenerDirector, url: str, timeout: int = 10) -> tuple[int | None, str, dict[str, str]]:
-    req = urllib.request.Request(url, headers={"User-Agent": "SentinelLedger-CrawlAudit/1.0 (+https://github.com/shuteng8787-sudo/sentinelledger)"})
-    try:
-        with opener.open(req, timeout=timeout) as resp:
-            status = getattr(resp, "status", 200)
-            body = resp.read(160_000).decode("utf-8", errors="replace")
-            headers = {k.lower(): v for k, v in resp.headers.items()}
-            return status, body, headers
-    except urllib.error.HTTPError as e:
-        return e.code, "", {}
-    except Exception:
-        return None, "", {}
+def _make_direct_opener() -> urllib.request.OpenerDirector:
+    return urllib.request.build_opener(urllib.request.ProxyHandler({}))
+
+
+def _fetch_url(
+    opener: urllib.request.OpenerDirector,
+    url: str,
+    timeout: int = 10,
+    retries: int = 1,
+    retry_delay: float = 0.6,
+) -> tuple[int | None, str, dict[str, str]]:
+    has_proxy = bool(os.environ.get("HTTPS_PROXY") or os.environ.get("HTTP_PROXY"))
+    openers = [opener, _make_direct_opener()] if has_proxy else [opener]
+    retryable_http = {429, 500, 502, 503, 504}
+    last_http: tuple[int | None, str, dict[str, str]] | None = None
+    for attempt in range(max(0, retries) + 1):
+        for op in openers:
+            req = urllib.request.Request(
+                url,
+                headers={"User-Agent": "SentinelLedger-CrawlAudit/1.0 (+https://github.com/shuteng8787-sudo/sentinelledger)"},
+            )
+            try:
+                with op.open(req, timeout=timeout) as resp:
+                    status = getattr(resp, "status", 200)
+                    body = resp.read(160_000).decode("utf-8", errors="replace")
+                    headers = {k.lower(): v for k, v in resp.headers.items()}
+                    return status, body, headers
+            except urllib.error.HTTPError as e:
+                code = getattr(e, "code", None)
+                if code not in retryable_http:
+                    return code, "", {}
+                last_http = (code, "", {})
+            except Exception:
+                continue
+        if attempt < retries and retry_delay > 0:
+            time.sleep(retry_delay * (attempt + 1))
+    return last_http if last_http is not None else (None, "", {})
 
 
 def _is_valid_json(text: str) -> bool:
