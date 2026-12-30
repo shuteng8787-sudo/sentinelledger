@@ -1,9 +1,31 @@
 # SentinelLedger
 
+[![Live Portal](https://img.shields.io/badge/Live_Portal-GitHub_Pages-0f766e)](https://shuteng8787-sudo.github.io/sentinelledger/)
+[![Release](https://img.shields.io/github/v/release/shuteng8787-sudo/sentinelledger)](https://github.com/shuteng8787-sudo/sentinelledger/releases)
+[![Apify Actor](https://img.shields.io/badge/Apify-AI_Stack_Exploit_Pulse-blue)](https://apify.com/veritydata/ai-stack-exploit-pulse)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 **AI-Era Security, Crawler Consent & Regulatory Compliance Telemetry** — an autonomous, time-compounding open-data ledger built strictly on public, commercially clean primary sources.
 
 - **Live Portal**: <https://shuteng8787-sudo.github.io/sentinelledger/>
 - **Edge JSON API**: `https://sentinelledger-api.veritylab.workers.dev` (Cloudflare Workers free tier, optional x402 Base USDC ready)
+
+## What It Answers
+
+- **Which major AI labs, docs, and media sites changed `/robots.txt`, `/llms.txt`, or `/.well-known/tdmrep.json` today?** → Daily SHA-256 policy snapshot & diff history (`/d1/`).
+- **Which vulnerabilities in core PyPI & npm AI packages are actively exploited (CISA KEV) or spiking in FIRST EPSS vs. still unscored?** → Daily cross-referenced advisory radar (`/d2/`).
+- **Which US federal AI, compute, and export-control filings currently have open public-comment windows?** → Structured Federal Register API v1 index (`/d3/`).
+
+## 30-Second Local Check (Zero Auth)
+
+```bash
+# Inspect live ExploitPulse JSON directly
+curl -s https://shuteng8787-sudo.github.io/sentinelledger/d2/data/exploits_latest.json | python -m json.tool
+
+# Or clone and run the offline unit suites
+git clone --depth 1 https://github.com/shuteng8787-sudo/sentinelledger.git
+cd sentinelledger && python -m unittest discover -s d2-exploit-pulse/tests -v
+```
 
 ## Three Tracks
 
