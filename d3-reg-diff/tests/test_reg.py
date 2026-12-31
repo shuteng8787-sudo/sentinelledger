@@ -58,6 +58,28 @@ class TestRegDiff(unittest.TestCase):
         self.assertIn("RegDiff", out)
         self.assertIn("2026-001", out)
 
+    def test_is_relevant_doc_filters_non_ai_noise(self) -> None:
+        self.assertFalse(collector.is_relevant_doc(
+            "Amendments and Nonconformance Penalties for Model Year 2027 Heavy-Duty Highway Diesel Engines",
+            "The Environmental Protection Agency is amending compliance provisions for diesel engines.",
+            ["Environmental Protection Agency"],
+        ))
+        self.assertFalse(collector.is_relevant_doc(
+            "Joint Employer Status Under the Fair Labor Standards Act",
+            "The Department of Labor advises how to determine joint employer status under FLSA.",
+            ["Labor Department"],
+        ))
+        self.assertTrue(collector.is_relevant_doc(
+            "Forensic Practices in Deepfake Detection",
+            "Request for comment on deepfake and synthetic media forensic standards.",
+            ["National Institute of Standards and Technology"],
+        ))
+        self.assertTrue(collector.is_relevant_doc(
+            "Additions and Revisions to the Entity List",
+            "BIS amends Export Administration Regulations for advanced computing items.",
+            ["Commerce Department", "Industry and Security Bureau"],
+        ))
+
 
 if __name__ == "__main__":
     unittest.main()

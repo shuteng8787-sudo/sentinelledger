@@ -26,10 +26,27 @@ DIFFS_FILE = DATA_DIR / "reg_diffs.json"
 SCHEMA_VERSION = "d3-reg-v2"
 
 QUERIES = [
-    "artificial intelligence",
+    '"artificial intelligence"',
     "advanced computing semiconductor export",
-    "generative AI copyright",
+    '"generative AI" OR "deepfake"',
+    '"algorithmic" OR "machine learning"',
 ]
+
+AI_RELEVANCE_RE = re.compile(
+    r"\b(?:artificial\s+intelligence|generative\s+ai|\bai\b|machine\s+learning|large\s+language\s+model|"
+    r"foundation\s+model|frontier\s+model|deepfake|synthetic\s+media|algorithmic|automated\s+decision|"
+    r"semiconductor|advanced\s+computing|export\s+administration\s+regulations|entity\s+list|"
+    r"bureau\s+of\s+industry\s+and\s+security|chips\s+and\s+science|neural\s+network|autonomous\s+system|"
+    r"training\s+data|copyright(?:ability)?\b.{0,40}\b(?:ai|generative|training)|"
+    r"(?:ai|generative|training)\b.{0,40}\bcopyright(?:ability)?)\b",
+    re.I,
+)
+
+
+def is_relevant_doc(title: str, abstract: str, agencies: list[str]) -> bool:
+    """Ensure title/abstract/agencies actually concern AI, compute/export controls, or algorithmic/training policy."""
+    blob = f"{title} {abstract} {' '.join(agencies)}"
+    return bool(AI_RELEVANCE_RE.search(blob))
 
 
 def _make_opener() -> urllib.request.OpenerDirector:
@@ -208,7 +225,9 @@ def main() -> int:
             for raw in _fetch_query(opener, term):
                 num = str(raw.get("document_number") or "")
                 if num and num not in by_num:
-                    by_num[num] = _normalize_doc(raw, today)
+                    doc = _normalize_doc(raw, today)
+                    if is_relevant_doc(doc["title"], doc["abstract"], doc["agencies"]):
+                        by_num[num] = doc
         except Exception:
             continue
 
@@ -229,7 +248,10 @@ def main() -> int:
         try:
             loaded_d = json.loads(DIFFS_FILE.read_text(encoding="utf-8"))
             if isinstance(loaded_d, list):
-                existing_diffs = loaded_d
+                existing_diffs = [
+                    row for row in loaded_d
+                    if isinstance(row, dict) and row.get("date") != date_str
+                ]
         except Exception:
             existing_diffs = []
     DIFFS_FILE.write_text(json.dumps((diffs_today + existing_diffs)[:500], ensure_ascii=False, indent=2), encoding="utf-8")
