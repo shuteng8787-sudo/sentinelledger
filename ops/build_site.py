@@ -49,9 +49,12 @@ def _read_json(rel: str) -> dict:
 
 
 def build_all() -> dict:
+    meta_bak = (DIST_DIR / ".build_meta.json").read_text(encoding="utf-8") if (DIST_DIR / ".build_meta.json").exists() else None
     if DIST_DIR.exists():
         shutil.rmtree(DIST_DIR)
     DIST_DIR.mkdir(parents=True, exist_ok=True)
+    if meta_bak is not None:
+        (DIST_DIR / ".build_meta.json").write_text(meta_bak, encoding="utf-8")
 
     tracks = [
         _copy_track("d1-crawl-ledger", "d1"),
@@ -67,6 +70,36 @@ def build_all() -> dict:
     d1_sum = d1.get("summary", {})
     d2_sum = d2.get("summary", {})
     d3_sum = d3.get("summary", {})
+    built_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    base_url = "https://shuteng8787-sudo.github.io/sentinelledger"
+    json_ld = json.dumps(
+        [
+            {
+                "@context": "https://schema.org",
+                "@type": "Organization",
+                "name": "SentinelLedger",
+                "url": f"{base_url}/",
+                "description": "Autonomous open-data telemetry for AI crawler consent, AI stack exploit velocity, and US AI compliance filings.",
+            },
+            {
+                "@context": "https://schema.org",
+                "@type": "Dataset",
+                "name": "SentinelLedger AI Security, Consent & Compliance Telemetry",
+                "description": "Daily SHA-256 crawler consent archives, AI stack CVE/KEV/EPSS velocity radar, and US Federal Register AI filings. Objective open-data telemetry only; not legal or security advice.",
+                "url": f"{base_url}/",
+                "license": "https://opensource.org/licenses/MIT",
+                "dateModified": built_iso,
+                "creator": {"@type": "Organization", "name": "SentinelLedger"},
+                "distribution": [
+                    {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{base_url}/api/v1/latest.json"},
+                    {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{base_url}/d1/data/crawl_latest.json"},
+                    {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{base_url}/d2/data/exploits_latest.json"},
+                    {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{base_url}/d3/data/reg_latest.json"},
+                ],
+            },
+        ],
+        ensure_ascii=False,
+    )
 
     html = f"""<!doctype html>
 <html lang="en">
@@ -79,6 +112,7 @@ def build_all() -> dict:
 <meta property="og:description" content="Daily SHA-256 crawler consent archives, AI stack CVE/KEV/EPSS velocity radar, and US federal AI &amp; export-control filings." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://shuteng8787-sudo.github.io/sentinelledger/" />
+<script type="application/ld+json">{json_ld}</script>
 <style>
   :root {{ color-scheme: dark; --bg:#0b1018; --card:#121926; --line:#233047; --text:#e6edf7; --muted:#8fa3bf; --accent:#4da3ff; --ok:#34d399; --warn:#fbbf24; --danger:#f87171; }}
   * {{ box-sizing: border-box; }}
@@ -137,8 +171,32 @@ def build_all() -> dict:
     (DIST_DIR / "index.html").write_text(html, encoding="utf-8")
     (DIST_DIR / ".nojekyll").write_text("", encoding="utf-8")
 
+    # Static read-only API v1 endpoint
+    api_dir = DIST_DIR / "api" / "v1"
+    api_dir.mkdir(parents=True, exist_ok=True)
+    (api_dir / "latest.json").write_text(
+        json.dumps(
+            {
+                "schema_version": "1.0",
+                "project": "SentinelLedger",
+                "generated_at": built_iso,
+                "license": "MIT",
+                "attributions": "CISA KEV (CC0 1.0, no endorsement implied), OSV.dev / GHSA (CC BY 4.0), FIRST EPSS (targeted API lookups with attribution), US Federal Register API v1 (Public Domain).",
+                "disclaimer": "Informational open-data telemetry only; not legal, compliance, or security advice.",
+                "summary": {"d1_crawl": d1_sum, "d2_exploits": d2_sum, "d3_regs": d3_sum},
+                "endpoints": {
+                    "d1_crawl": f"{base_url}/d1/data/crawl_latest.json",
+                    "d2_exploits": f"{base_url}/d2/data/exploits_latest.json",
+                    "d3_regs": f"{base_url}/d3/data/reg_latest.json",
+                },
+            },
+            ensure_ascii=False,
+            indent=2,
+        ),
+        encoding="utf-8",
+    )
+
     # SEO & GEO (AI-search discoverability) bundle
-    base_url = "https://shuteng8787-sudo.github.io/sentinelledger"
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     (DIST_DIR / "robots.txt").write_text(
         "User-agent: *\nAllow: /\n\n"
@@ -155,7 +213,8 @@ def build_all() -> dict:
         "## Live Pages & Data\n"
         f"- [D1 CrawlLedger]({base_url}/d1/): {d1_sum.get('domains_scanned', 0)} domains (`{base_url}/d1/data/crawl_latest.json`) | [Live Custom Domain Audit on Apify](https://apify.com/veritydata/ai-crawler-consent-radar)\n"
         f"- [D2 ExploitPulse]({base_url}/d2/): {d2_sum.get('packages_monitored', 0)} AI stack packages / {d2_sum.get('unique_cves', 0)} CVEs (`{base_url}/d2/data/exploits_latest.json`) | [Apify Free Tier](https://apify.com/veritydata/ai-stack-exploit-pulse)\n"
-        f"- [D3 RegDiff]({base_url}/d3/): {d3_sum.get('documents_tracked', 0)} US Federal Register docs (`{base_url}/d3/data/reg_latest.json`)\n\n"
+        f"- [D3 RegDiff]({base_url}/d3/): {d3_sum.get('documents_tracked', 0)} US Federal Register docs (`{base_url}/d3/data/reg_latest.json`)\n"
+        f"- [Static API v1 Snapshot]({base_url}/api/v1/latest.json): Combined read-only JSON summary endpoint\n\n"
         "## Edge API\n"
         "- Base URL: `https://sentinelledger-api.veritylab.workers.dev`\n"
         "- Routes: `/v1/health`, `/v1/d1/crawl`, `/v1/d2/exploits`, `/v1/d3/regs`\n\n"

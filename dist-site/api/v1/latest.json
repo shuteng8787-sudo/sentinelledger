@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "project": "SentinelLedger",
+  "generated_at": "2027-01-01T22:00:15Z",
+  "license": "MIT",
+  "attributions": "CISA KEV (CC0 1.0, no endorsement implied), OSV.dev / GHSA (CC BY 4.0), FIRST EPSS (targeted API lookups with attribution), US Federal Register API v1 (Public Domain).",
+  "disclaimer": "Informational open-data telemetry only; not legal, compliance, or security advice.",
+  "summary": {
+    "d1_crawl": {
+      "domains_scanned": 45,
+      "reachable_count": 45,
+      "strict_block_count": 15,
+      "llms_txt_count": 18,
+      "tdmrep_count": 1,
+      "agent_json_count": 1,
+      "diffs_today": 1
+    },
+    "d2_exploits": {
+      "packages_monitored": 30,
+      "packages_with_advisories": 23,
+      "advisories_tracked": 200,
+      "unique_cves": 174,
+      "kev_hits": 3,
+      "high_epss_count": 8,
+      "unscored_epss_count": 31,
+      "velocity_spikes": 0
+    },
+    "d3_regs": {
+      "documents_tracked": 8,
+      "rules_and_proposed": 5,
+      "open_comments_count": 3,
+      "urgent_deadlines_30d": 1,
+      "export_control_count": 4,
+      "diffs_today": 0
+    }
+  },
+  "endpoints": {
+    "d1_crawl": "https://shuteng8787-sudo.github.io/sentinelledger/d1/data/crawl_latest.json",
+    "d2_exploits": "https://shuteng8787-sudo.github.io/sentinelledger/d2/data/exploits_latest.json",
+    "d3_regs": "https://shuteng8787-sudo.github.io/sentinelledger/d3/data/reg_latest.json"
+  }
+}
