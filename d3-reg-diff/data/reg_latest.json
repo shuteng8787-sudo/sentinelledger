@@ -1,13 +1,14 @@
 {
-  "generated_at": "2026-12-31T17:07:55Z",
+  "generated_at": "2027-01-01T17:06:01Z",
+  "date_cst": "2027-01-02",
   "source": "US Federal Register API v1 (Public Domain)",
   "summary": {
-    "documents_tracked": 34,
-    "rules_and_proposed": 25,
+    "documents_tracked": 8,
+    "rules_and_proposed": 5,
     "open_comments_count": 3,
     "urgent_deadlines_30d": 1,
-    "export_control_count": 22,
-    "diffs_today": 10
+    "export_control_count": 4,
+    "diffs_today": 0
   },
   "documents": [
     {
@@ -24,7 +25,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2026-12-18",
-      "days_to_effective": -13,
+      "days_to_effective": -15,
       "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '744', 'title': 15}"
@@ -42,7 +43,7 @@
       "track": "Consumer & Enforcement",
       "abstract": "The National Institute of Standards and Technology (NIST) at the Department of Commerce requests information from stakeholders in order to gain a better understanding of the operational challenges that super intelligence (SI) (NOTE: See executive order 14434) driven technologies create for forensic examiners, including",
       "comments_close_on": "2027-02-16",
-      "days_to_comment_close": 47,
+      "days_to_comment_close": 45,
       "effective_on": null,
       "days_to_effective": null,
       "html_url": "https://www.federalregister.gov/documents/2026/12/17/2026-25733/forensic-practices-in-deepfake-detection",
@@ -60,9 +61,9 @@
       "track": "Compute & Export Control",
       "abstract": "The Bureau of Industry and Security (BIS) is implementing a worldwide licensing requirement on certain critical quantum and semiconductor commodities, software, and technologies that are essential to U.S. national security--namely, large-scale helium refrigeration systems, cryogenic electronic computer design automatio",
       "comments_close_on": "2027-02-16",
-      "days_to_comment_close": 47,
+      "days_to_comment_close": 45,
       "effective_on": "2026-12-15",
-      "days_to_effective": -16,
+      "days_to_effective": -18,
       "html_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '736', 'title': 15}",
@@ -86,7 +87,7 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2026-12-08",
-      "days_to_effective": -23,
+      "days_to_effective": -25,
       "html_url": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '732', 'title': 15}",
@@ -124,7 +125,7 @@
       "track": "General AI Policy",
       "abstract": "The Office of the Chairman of ACUS is requesting public input on the development of policies regarding the use of generative super intelligence, previously referenced as generative artificial intelligence,\\1\\ by agency adjudicators, other agency personnel, parties, representatives, and other participants in federal age",
       "comments_close_on": "2026-01-19",
-      "days_to_comment_close": -346,
+      "days_to_comment_close": -348,
       "effective_on": null,
       "days_to_effective": null,
       "html_url": "https://www.federalregister.gov/documents/2026/11/19/2026-23539/policies-on-the-use-of-generative-super-intelligence-in-agency-adjudication-request-for-comments",
@@ -142,9 +143,9 @@
       "track": "Compute & Export Control",
       "abstract": "In this interim final rule (IFR), the Department of Commerce is establishing new rules to prevent certain foreign actors from leveraging advanced computing power based on U.S. technology to threaten U.S. national security and foreign policy interests. First, this rule establishes new restrictions which will apply for e",
       "comments_close_on": "2027-01-19",
-      "days_to_comment_close": 19,
+      "days_to_comment_close": 17,
       "effective_on": "2026-11-19",
-      "days_to_effective": -42,
+      "days_to_effective": -44,
       "html_url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '732', 'title': 15}",
@@ -168,553 +169,11 @@
       "comments_close_on": null,
       "days_to_comment_close": null,
       "effective_on": "2026-11-05",
-      "days_to_effective": -56,
+      "days_to_effective": -58,
       "html_url": "https://www.federalregister.gov/documents/2026/11/05/2026-22593/medical-devices-hematology-and-pathology-devices-classification-of-the-digital-cervical-cytology",
       "cfr_references": [
         "{'chapter': None, 'citation_url': None, 'part': '864', 'title': 21}"
       ]
-    },
-    {
-      "document_number": "2026-14132",
-      "title": "Enhanced Favorable Treatment for the United Arab Emirates Under the Export Administration Regulations",
-      "type": "Rule",
-      "publication_date": "2026-07-14",
-      "agencies": [
-        "Commerce Department",
-        "Industry and Security Bureau"
-      ],
-      "track": "Compute & Export Control",
-      "abstract": "In this final rule, the Bureau of Industry and Security (BIS) amends the Export Administration Regulations (EAR) to provide enhanced favorable treatment for the United Arab Emirates (UAE). Specifically, BIS is removing the UAE from Country Groups D:3 and D:4 and adding the UAE to Country Group A:5. More license excepti",
-      "comments_close_on": null,
-      "days_to_comment_close": null,
-      "effective_on": "2026-07-10",
-      "days_to_effective": -174,
-      "html_url": "https://www.federalregister.gov/documents/2026/07/14/2026-14132/enhanced-favorable-treatment-for-the-united-arab-emirates-under-the-export-administration",
-      "cfr_references": [
-        "{'chapter': None, 'citation_url': None, 'part': '740', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '742', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '774', 'title': 15}"
-      ]
-    },
-    {
-      "document_number": "2026-07087",
-      "title": "Final Priority and Definitions-Secretary's Supplemental Priority and Definitions on Advancing Artificial Intelligence in Education",
-      "type": "Rule",
-      "publication_date": "2026-04-13",
-      "agencies": [
-        "Education Department"
-      ],
-      "track": "General AI Policy",
-      "abstract": "The Department of Education (Department) announces one priority and related definitions for use in currently authorized discretionary grant programs or programs that may be authorized in the future. The Secretary may choose to use an entire priority for a grant program or a particular competition or use one or more of ",
-      "comments_close_on": null,
-      "days_to_comment_close": null,
-      "effective_on": "2026-05-13",
-      "days_to_effective": -232,
-      "html_url": "https://www.federalregister.gov/documents/2026/04/13/2026-07087/final-priority-and-definitions-secretarys-supplemental-priority-and-definitions-on-advancing",
-      "cfr_references": [
-        "{'chapter': None, 'citation_url': None, 'part': '75', 'title': 34}"
-      ]
-    },
-    {
-      "document_number": "2026-00789",
-      "title": "Revision to License Review Policy for Advanced Computing Commodities",
-      "type": "Rule",
-      "publication_date": "2026-01-15",
-      "agencies": [
-        "Commerce Department",
-        "Industry and Security Bureau"
-      ],
-      "track": "Compute & Export Control",
-      "abstract": "The Bureau of Industry and Security (BIS) is revising its license review policy for exports of certain semiconductors to China and Macau--changing it from a presumption of denial to a case-by-case review. The semiconductors covered by this rule are the Nvidia H200 and its equivalents, as well as less advanced chips--pr",
-      "comments_close_on": null,
-      "days_to_comment_close": null,
-      "effective_on": "2026-01-15",
-      "days_to_effective": -350,
-      "html_url": "https://www.federalregister.gov/documents/2026/01/15/2026-00789/revision-to-license-review-policy-for-advanced-computing-commodities",
-      "cfr_references": [
-        "{'chapter': None, 'citation_url': None, 'part': '742', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '744', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '748', 'title': 15}"
-      ]
-    },
-    {
-      "document_number": "2025-17893",
-      "title": "Additions and Revisions to the Entity List",
-      "type": "Rule",
-      "publication_date": "2025-09-16",
-      "agencies": [
-        "Commerce Department",
-        "Industry and Security Bureau"
-      ],
-      "track": "Compute & Export Control",
-      "abstract": "In this rule, the Bureau of Industry and Security (BIS) amends the Export Administration Regulations (EAR) by adding 32 entities to the Entity List. These entries are listed on the Entity List under the destination of China, People's Republic of (China) (23), India, (1), Iran (1), Singapore (1), Taiwan (1), Turkey (3),",
-      "comments_close_on": null,
-      "days_to_comment_close": null,
-      "effective_on": "2025-09-12",
-      "days_to_effective": -475,
-      "html_url": "https://www.federalregister.gov/documents/2025/09/16/2025-17893/additions-and-revisions-to-the-entity-list",
-      "cfr_references": [
-        "{'chapter': None, 'citation_url': None, 'part': '744', 'title': 15}"
-      ]
-    },
-    {
-      "document_number": "2025-13650",
-      "title": "Proposed Priority and Definitions-Secretary's Supplemental Priority and Definitions on Advancing Artificial Intelligence in Education",
-      "type": "Proposed Rule",
-      "publication_date": "2025-07-21",
-      "agencies": [
-        "Education Department"
-      ],
-      "track": "General AI Policy",
-      "abstract": "The Secretary proposes a priority and related definitions for use in currently authorized discretionary grant programs, or such programs that may be authorized in the future. The Secretary may choose to use the entire priority for a grant program or a particular competition or may use one or more of the priority's comp",
-      "comments_close_on": "2025-08-20",
-      "days_to_comment_close": -498,
-      "effective_on": null,
-      "days_to_effective": null,
-      "html_url": "https://www.federalregister.gov/documents/2025/07/21/2025-13650/proposed-priority-and-definitions-secretarys-supplemental-priority-and-definitions-on-advancing",
-      "cfr_references": [
-        "{'chapter': None, 'citation_url': None, 'part': '75', 'title': 34}"
-      ]
-    },
-    {
-      "document_number": "2025-01395",
-      "title": "Advancing United States Leadership in Artificial Intelligence Infrastructure",
-      "type": "Presidential Document",
-      "publication_date": "2025-01-17",
-      "agencies": [
-        "Executive Office of the President"
-      ],
-      "track": "General AI Policy",
-      "abstract": "",
-      "comments_close_on": null,
-      "days_to_comment_close": null,
-      "effective_on": null,
-      "days_to_effective": null,
-      "html_url": "https://www.federalregister.gov/documents/2025/01/17/2025-01395/advancing-united-states-leadership-in-artificial-intelligence-infrastructure",
-      "cfr_references": []
-    },
-    {
-      "document_number": "2025-00711",
-      "title": "Implementation of Additional Due Diligence Measures for Advanced Computing Integrated Circuits; Amendments and Clarifications; and Extension of Comment Period",
-      "type": "Rule",
-      "publication_date": "2025-01-16",
-      "agencies": [
-        "Commerce Department",
-        "Industry and Security Bureau"
-      ],
-      "track": "Compute & Export Control",
-      "abstract": "BIS is revising the Export Administration Regulations (EAR) in response to requests from the public to provide additional due diligence procedures regarding advanced computing integrated circuits (ICs). This interim final rule (IFR) will protect the national security of the United States and assist foundries and Outsou",
-      "comments_close_on": null,
-      "days_to_comment_close": null,
-      "effective_on": "2025-01-16",
-      "days_to_effective": -714,
-      "html_url": "https://www.federalregister.gov/documents/2025/01/16/2025-00711/implementation-of-additional-due-diligence-measures-for-advanced-computing-integrated-circuits",
-      "cfr_references": [
-        "{'chapter': None, 'citation_url': None, 'part': '734', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '736', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '740', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '742', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '743', 'title': 15}"
-      ]
-    },
-    {
-      "document_number": "2025-00592",
-      "title": "Securing the Information and Communications Technology and Services Supply Chain: Connected Vehicles",
-      "type": "Rule",
-      "publication_date": "2025-01-16",
-      "agencies": [
-        "Commerce Department",
-        "Industry and Security Bureau"
-      ],
-      "track": "Compute & Export Control",
-      "abstract": "This final rule, published by the Department of Commerce's (Department) Bureau of Industry and Security (BIS), sets forth regulations and procedures to address undue or unacceptable risks to national security and U.S. persons posed by classes of transactions involving information and communications technology and servi",
-      "comments_close_on": null,
-      "days_to_comment_close": null,
-      "effective_on": "2025-03-17",
-      "days_to_effective": -654,
-      "html_url": "https://www.federalregister.gov/documents/2025/01/16/2025-00592/securing-the-information-and-communications-technology-and-services-supply-chain-connected-vehicles",
-      "cfr_references": [
-        "{'chapter': None, 'citation_url': None, 'part': '791', 'title': 15}"
-      ]
-    },
-    {
-      "document_number": "2025-00636",
-      "title": "Framework for Artificial Intelligence Diffusion",
-      "type": "Rule",
-      "publication_date": "2025-01-15",
-      "agencies": [
-        "Commerce Department",
-        "Industry and Security Bureau"
-      ],
-      "track": "Compute & Export Control",
-      "abstract": "With this interim final rule, the Commerce Department's Bureau of Industry and Security (BIS) revises the Export Administration Regulations' (EAR) controls on advanced computing integrated circuits (ICs) and adds a new control on artificial intelligence (AI) model weights for certain advanced closed-weight dual-use AI ",
-      "comments_close_on": null,
-      "days_to_comment_close": null,
-      "effective_on": "2025-01-13",
-      "days_to_effective": -717,
-      "html_url": "https://www.federalregister.gov/documents/2025/01/15/2025-00636/framework-for-artificial-intelligence-diffusion",
-      "cfr_references": [
-        "{'chapter': None, 'citation_url': None, 'part': '732', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '734', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '740', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '742', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '744', 'title': 15}"
-      ]
-    },
-    {
-      "document_number": "2024-31352",
-      "title": "Adoption of Recommendations",
-      "type": "Notice",
-      "publication_date": "2024-12-30",
-      "agencies": [
-        "Administrative Conference of the United States"
-      ],
-      "track": "Consumer & Enforcement",
-      "abstract": "The Assembly of the Administrative Conference of the United States adopted three recommendations at its hybrid (virtual and in- person) Eighty-second Plenary Session: Using Algorithmic Tools in Regulatory Enforcement, Public Engagement in Agency Rulemaking Under the Good Cause Exemption, and Nonlawyer Assistance and Re",
-      "comments_close_on": null,
-      "days_to_comment_close": null,
-      "effective_on": null,
-      "days_to_effective": null,
-      "html_url": "https://www.federalregister.gov/documents/2024/12/30/2024-31352/adoption-of-recommendations",
-      "cfr_references": []
-    },
-    {
-      "document_number": "2024-28270",
-      "title": "Foreign-Produced Direct Product Rule Additions, and Refinements to Controls for Advanced Computing and Semiconductor Manufacturing Items",
-      "type": "Rule",
-      "publication_date": "2024-12-05",
-      "agencies": [
-        "Commerce Department",
-        "Industry and Security Bureau"
-      ],
-      "track": "Compute & Export Control",
-      "abstract": "In this interim final rule (IFR), the Bureau of Industry and Security (BIS) makes changes to the Export Administration Regulations (EAR) controls for certain advanced computing items, supercomputers, and semiconductor manufacturing equipment, which includes adding new controls for certain semiconductor manufacturing eq",
-      "comments_close_on": "2025-01-31",
-      "days_to_comment_close": -699,
-      "effective_on": "2024-12-02",
-      "days_to_effective": -759,
-      "html_url": "https://www.federalregister.gov/documents/2024/12/05/2024-28270/foreign-produced-direct-product-rule-additions-and-refinements-to-controls-for-advanced-computing",
-      "cfr_references": [
-        "{'chapter': None, 'citation_url': None, 'part': '732', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '734', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '736', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '740', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '742', 'title': 15}"
-      ]
-    },
-    {
-      "document_number": "2024-28267",
-      "title": "Additions and Modifications to the Entity List; Removals From the Validated End-User (VEU) Program",
-      "type": "Rule",
-      "publication_date": "2024-12-05",
-      "agencies": [
-        "Commerce Department",
-        "Industry and Security Bureau"
-      ],
-      "track": "Compute & Export Control",
-      "abstract": "In this final rule, the Bureau of Industry and Security (BIS) amends the Export Administration Regulations (EAR) by adding 140 entities to the Entity List. These entries are listed on the Entity List under the destinations of China, People's Republic of (China), Japan, South Korea, and Singapore and have been determine",
-      "comments_close_on": null,
-      "days_to_comment_close": null,
-      "effective_on": "2024-12-02",
-      "days_to_effective": -759,
-      "html_url": "https://www.federalregister.gov/documents/2024/12/05/2024-28267/additions-and-modifications-to-the-entity-list-removals-from-the-validated-end-user-veu-program",
-      "cfr_references": [
-        "{'chapter': None, 'citation_url': None, 'part': '744', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '748', 'title': 15}"
-      ]
-    },
-    {
-      "document_number": "2024-28423",
-      "title": "Public Briefing on Changes to Advanced Computing and Semiconductor Manufacturing Items",
-      "type": "Rule",
-      "publication_date": "2024-12-04",
-      "agencies": [
-        "Commerce Department",
-        "Industry and Security Bureau"
-      ],
-      "track": "Compute & Export Control",
-      "abstract": "On December 2, 2024, the Office of the Federal Register posted for public inspection two related Bureau of Industry and Security (BIS) rules: an interim final rule, \"Foreign-Produced Direct Product Rule Additions, and Refinements to Controls for Advanced Computing and Semiconductor Manufacturing Items,\" (RIN 0694-AJ74)",
-      "comments_close_on": null,
-      "days_to_comment_close": null,
-      "effective_on": null,
-      "days_to_effective": null,
-      "html_url": "https://www.federalregister.gov/documents/2024/12/04/2024-28423/public-briefing-on-changes-to-advanced-computing-and-semiconductor-manufacturing-items",
-      "cfr_references": [
-        "{'chapter': None, 'citation_url': None, 'part': '732', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '734', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '736', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '740', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '742', 'title': 15}"
-      ]
-    },
-    {
-      "document_number": "2024-26099",
-      "title": "Consumer Financial Protection Circular 2024-06: Background Dossiers and Algorithmic Scores for Hiring, Promotion, and Other Employment Decisions",
-      "type": "Rule",
-      "publication_date": "2024-11-12",
-      "agencies": [
-        "Consumer Financial Protection Bureau"
-      ],
-      "track": "Consumer & Enforcement",
-      "abstract": "The Consumer Financial Protection Bureau (CFPB) has issued Consumer Financial Protection Circular 2024-06, titled, \"Background Dossiers and Algorithmic Scores for Hiring, Promotion, and Other Employment Decisions.\" In this circular, the CFPB responds to the question, \"Can an employer make employment decisions utilizing",
-      "comments_close_on": null,
-      "days_to_comment_close": null,
-      "effective_on": null,
-      "days_to_effective": null,
-      "html_url": "https://www.federalregister.gov/documents/2024/11/12/2024-26099/consumer-financial-protection-circular-2024-06-background-dossiers-and-algorithmic-scores-for-hiring",
-      "cfr_references": [
-        "{'chapter': '0', 'citation_url': None, 'part': None, 'title': 12}"
-      ]
-    },
-    {
-      "document_number": "2024-23857",
-      "title": "Advanced Manufacturing Investment Credit Rules Under Sections 48D and 50",
-      "type": "Rule",
-      "publication_date": "2024-10-23",
-      "agencies": [
-        "Treasury Department",
-        "Internal Revenue Service"
-      ],
-      "track": "Compute & Export Control",
-      "abstract": "This document contains final regulations to implement the advanced manufacturing investment credit established by the CHIPS Act of 2022 to incentivize the manufacture of semiconductors and semiconductor manufacturing equipment within the United States. The final regulations adopt with certain modifications rules propos",
-      "comments_close_on": null,
-      "days_to_comment_close": null,
-      "effective_on": "2024-12-23",
-      "days_to_effective": -738,
-      "html_url": "https://www.federalregister.gov/documents/2024/10/23/2024-23857/advanced-manufacturing-investment-credit-rules-under-sections-48d-and-50",
-      "cfr_references": [
-        "{'chapter': None, 'citation_url': None, 'part': '1', 'title': 26}"
-      ]
-    },
-    {
-      "document_number": "2024-22587",
-      "title": "Expansion of Validated End User Authorization: Data Center Validated End User Authorization",
-      "type": "Rule",
-      "publication_date": "2024-10-02",
-      "agencies": [
-        "Commerce Department",
-        "Industry and Security Bureau"
-      ],
-      "track": "Compute & Export Control",
-      "abstract": "In this rule, the Department of Commerce, Bureau of Industry and Security (BIS), amends the Export Administration Regulations (EAR) to expand the Validated End User Authorization (VEU) program to include VEU Authorization for data centers located in specified destinations (\"Data Center VEU\" or \"Data Center VEU Authoriz",
-      "comments_close_on": null,
-      "days_to_comment_close": null,
-      "effective_on": "2024-10-02",
-      "days_to_effective": -820,
-      "html_url": "https://www.federalregister.gov/documents/2024/10/02/2024-22587/expansion-of-validated-end-user-authorization-data-center-validated-end-user-authorization",
-      "cfr_references": [
-        "{'chapter': None, 'citation_url': None, 'part': '748', 'title': 15}"
-      ]
-    },
-    {
-      "document_number": "2024-19633",
-      "title": "Commerce Control List Additions and Revisions; Implementation of Controls on Advanced Technologies Consistent With Controls Implemented by International Partners",
-      "type": "Rule",
-      "publication_date": "2024-09-06",
-      "agencies": [
-        "Commerce Department",
-        "Industry and Security Bureau"
-      ],
-      "track": "Compute & Export Control",
-      "abstract": "The Bureau of Industry and Security (BIS) is implementing export controls on several semiconductor, quantum, and additive manufacturing items for national security and foreign policy reasons. This rule adds new Export Control Classification Numbers (ECCNs) to the Commerce Control List, revises existing ECCNs, adds a ne",
-      "comments_close_on": null,
-      "days_to_comment_close": null,
-      "effective_on": "2024-09-06",
-      "days_to_effective": -846,
-      "html_url": "https://www.federalregister.gov/documents/2024/09/06/2024-19633/commerce-control-list-additions-and-revisions-implementation-of-controls-on-advanced-technologies",
-      "cfr_references": [
-        "{'chapter': None, 'citation_url': None, 'part': '736', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '738', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '740', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '742', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '743', 'title': 15}"
-      ]
-    },
-    {
-      "document_number": "2024-10485",
-      "title": "Additions of Entities to the Entity List",
-      "type": "Rule",
-      "publication_date": "2024-05-14",
-      "agencies": [
-        "Commerce Department",
-        "Industry and Security Bureau"
-      ],
-      "track": "Compute & Export Control",
-      "abstract": "In this final rule, the Bureau of Industry and Security (BIS) amends the Export Administration Regulations (EAR) by adding 37 entities under 37 entries to the Entity List. These entries are listed on the Entity List under the destinations of the People's Republic of China (China) and have been determined by the U.S. Go",
-      "comments_close_on": null,
-      "days_to_comment_close": null,
-      "effective_on": "2024-05-09",
-      "days_to_effective": -966,
-      "html_url": "https://www.federalregister.gov/documents/2024/05/14/2024-10485/additions-of-entities-to-the-entity-list",
-      "cfr_references": [
-        "{'chapter': None, 'citation_url': None, 'part': '744', 'title': 15}"
-      ]
-    },
-    {
-      "document_number": "2024-09645",
-      "title": "Opportunities and Challenges of Artificial Intelligence (AI) in Transportation; Request for Information",
-      "type": "Notice",
-      "publication_date": "2024-05-03",
-      "agencies": [
-        "Transportation Department"
-      ],
-      "track": "General AI Policy",
-      "abstract": "The U.S. Department of Transportation's Advanced Research Projects Agency--Infrastructure (ARPA-I) is seeking input from interested parties on the potential applications of artificial intelligence (AI) in transportation, as well as emerging challenges and opportunities in creating and deploying AI technologies in appli",
-      "comments_close_on": null,
-      "days_to_comment_close": null,
-      "effective_on": null,
-      "days_to_effective": null,
-      "html_url": "https://www.federalregister.gov/documents/2024/05/03/2024-09645/opportunities-and-challenges-of-artificial-intelligence-ai-in-transportation-request-for-information",
-      "cfr_references": []
-    },
-    {
-      "document_number": "2024-07004",
-      "title": "Implementation of Additional Export Controls: Certain Advanced Computing Items; Supercomputer and Semiconductor End Use; Updates and Corrections; and Export Controls on Semiconductor Manufacturing Items; Corrections and Clarifications",
-      "type": "Rule",
-      "publication_date": "2024-04-04",
-      "agencies": [
-        "Commerce Department",
-        "Industry and Security Bureau"
-      ],
-      "track": "Compute & Export Control",
-      "abstract": "On October 25, 2023, the Bureau of Industry and Security (BIS) published in the Federal Register the interim final rules (IFR), \"Export Controls on Semiconductor Manufacturing Items\" (SME IFR) and \"Implementation of Additional Export Controls: Certain Advanced Computing Items; Supercomputer and Semiconductor End Use; U",
-      "comments_close_on": null,
-      "days_to_comment_close": null,
-      "effective_on": "2024-04-04",
-      "days_to_effective": -1001,
-      "html_url": "https://www.federalregister.gov/documents/2024/04/04/2024-07004/implementation-of-additional-export-controls-certain-advanced-computing-items-supercomputer-and",
-      "cfr_references": [
-        "{'chapter': None, 'citation_url': None, 'part': '732', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '734', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '736', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '740', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '742', 'title': 15}"
-      ]
-    },
-    {
-      "document_number": "2023-27588",
-      "title": "Export Controls on Semiconductor Manufacturing Items; Implementation of Additional Export Controls: Certain Advanced Computing Items; Supercomputer and Semiconductor End Use; Updates and Corrections; Extension of Comment Period",
-      "type": "Rule",
-      "publication_date": "2023-12-15",
-      "agencies": [
-        "Commerce Department",
-        "Industry and Security Bureau"
-      ],
-      "track": "Compute & Export Control",
-      "abstract": "On October 25, 2023, the Bureau of Industry and Security (BIS) published in the Federal Register the interim final rules (IFR), \"Export Controls on Semiconductor Manufacturing Items\" (SME IFR) and \"Implementation of Additional Export Controls: Certain Advanced Computing Items; Supercomputer and Semiconductor End Use; U",
-      "comments_close_on": "2024-01-17",
-      "days_to_comment_close": -1079,
-      "effective_on": null,
-      "days_to_effective": null,
-      "html_url": "https://www.federalregister.gov/documents/2023/12/15/2023-27588/export-controls-on-semiconductor-manufacturing-items-implementation-of-additional-export-controls",
-      "cfr_references": [
-        "{'chapter': None, 'citation_url': None, 'part': '732', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '734', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '736', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '740', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '742', 'title': 15}"
-      ]
-    },
-    {
-      "document_number": "2023-24283",
-      "title": "Safe, Secure, and Trustworthy Development and Use of Artificial Intelligence",
-      "type": "Presidential Document",
-      "publication_date": "2023-11-01",
-      "agencies": [
-        "Executive Office of the President"
-      ],
-      "track": "General AI Policy",
-      "abstract": "",
-      "comments_close_on": null,
-      "days_to_comment_close": null,
-      "effective_on": null,
-      "days_to_effective": null,
-      "html_url": "https://www.federalregister.gov/documents/2023/11/01/2023-24283/safe-secure-and-trustworthy-development-and-use-of-artificial-intelligence",
-      "cfr_references": []
-    },
-    {
-      "document_number": "2023-23810",
-      "title": "Procedures for Access to the Public Briefing on Additional Export Controls on Certain Advanced Computing and Supercomputing Items; and Semiconductor Manufacturing Items",
-      "type": "Proposed Rule",
-      "publication_date": "2023-10-27",
-      "agencies": [
-        "Commerce Department",
-        "Industry and Security Bureau"
-      ],
-      "track": "Compute & Export Control",
-      "abstract": "On October 25, 2023, the Bureau of Industry and Security (BIS) is publishing in the Federal Register two interim final rules, \"Implementation of Additional Export Controls: Certain Advanced Computing Items; Supercomputer and Semiconductor End Use; Updates and Corrections\" and \"Export Controls on Semiconductor Manufactu",
-      "comments_close_on": null,
-      "days_to_comment_close": null,
-      "effective_on": null,
-      "days_to_effective": null,
-      "html_url": "https://www.federalregister.gov/documents/2023/10/27/2023-23810/procedures-for-access-to-the-public-briefing-on-additional-export-controls-on-certain-advanced",
-      "cfr_references": [
-        "{'chapter': None, 'citation_url': None, 'part': '732', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '734', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '736', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '740', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '742', 'title': 15}"
-      ]
-    },
-    {
-      "document_number": "2023-23055",
-      "title": "Implementation of Additional Export Controls: Certain Advanced Computing Items; Supercomputer and Semiconductor End Use; Updates and Corrections",
-      "type": "Rule",
-      "publication_date": "2023-10-25",
-      "agencies": [
-        "Commerce Department",
-        "Industry and Security Bureau"
-      ],
-      "track": "Compute & Export Control",
-      "abstract": "On October 7, 2022, the Bureau of Industry and Security (BIS) released the interim final rule (IFR), \"Implementation of Additional Export Controls: Certain Advanced Computing and Semiconductor Manufacturing Items; Supercomputer and Semiconductor End Use; Entity List Modification\" (October 7 IFR), which amended the Expo",
-      "comments_close_on": null,
-      "days_to_comment_close": null,
-      "effective_on": "2023-11-17",
-      "days_to_effective": -1140,
-      "html_url": "https://www.federalregister.gov/documents/2023/10/25/2023-23055/implementation-of-additional-export-controls-certain-advanced-computing-items-supercomputer-and",
-      "cfr_references": [
-        "{'chapter': None, 'citation_url': None, 'part': '732', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '734', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '736', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '740', 'title': 15}",
-        "{'chapter': None, 'citation_url': None, 'part': '742', 'title': 15}"
-      ]
-    },
-    {
-      "document_number": "2023-07814",
-      "title": "Existence and Use of Large Datasets To Address Research Questions for Characterization and Autonomous Tuning of Semiconductor Quantum Dot Devices",
-      "type": "Notice",
-      "publication_date": "2023-04-13",
-      "agencies": [
-        "Commerce Department",
-        "National Institute of Standards and Technology"
-      ],
-      "track": "Compute & Export Control",
-      "abstract": "The National Institute of Standards and Technology (NIST) is seeking input regarding needs and gaps in data-sharing approaches to accelerate innovations in using artificial intelligence and machine learning techniques to improve the experimental characterization and control of semiconductor quantum dot devices. As part",
-      "comments_close_on": "2023-06-12",
-      "days_to_comment_close": -1298,
-      "effective_on": null,
-      "days_to_effective": null,
-      "html_url": "https://www.federalregister.gov/documents/2023/04/13/2023-07814/existence-and-use-of-large-datasets-to-address-research-questions-for-characterization-and",
-      "cfr_references": []
-    },
-    {
-      "document_number": "2023-07776",
-      "title": "AI Accountability Policy Request for Comment",
-      "type": "Notice",
-      "publication_date": "2023-04-13",
-      "agencies": [
-        "Commerce Department",
-        "National Telecommunications and Information Administration"
-      ],
-      "track": "General AI Policy",
-      "abstract": "The National Telecommunications and Information Administration (NTIA) hereby requests comments on Artificial Intelligence (\"AI\") system accountability measures and policies. This request focuses on self-regulatory, regulatory, and other measures and policies that are designed to provide reliable evidence to external st",
-      "comments_close_on": "2023-06-12",
-      "days_to_comment_close": -1298,
-      "effective_on": null,
-      "days_to_effective": null,
-      "html_url": "https://www.federalregister.gov/documents/2023/04/13/2023-07776/ai-accountability-policy-request-for-comment",
-      "cfr_references": []
     }
   ]
 }

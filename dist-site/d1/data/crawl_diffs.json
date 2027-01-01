@@ -1,5 +1,16 @@
 [
   {
+    "date": "2027-01-02",
+    "domain": "cursor.com",
+    "category": "ai_labs",
+    "prev_sha256": "7a573e1e39fc31d5482aa6edaf90cbff399a16b92615eb889ffbcfe7b4d93428",
+    "new_sha256": "b7db44a40dac3b23382b7f049fdf103099b8b8805298121e355c586acbe28f77",
+    "changed_fields": [
+      "llms_txt_content"
+    ],
+    "bot_changes": {}
+  },
+  {
     "date": "2026-12-31",
     "domain": "cursor.com",
     "category": "ai_labs",

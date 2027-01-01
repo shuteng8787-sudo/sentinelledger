@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import sys
 import unittest
-from datetime import date
+from datetime import date, datetime, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
@@ -79,6 +79,12 @@ class TestRegDiff(unittest.TestCase):
             "BIS amends Export Administration Regulations for advanced computing items.",
             ["Commerce Department", "Industry and Security Bureau"],
         ))
+
+    def test_shanghai_date_and_recent_query_window(self) -> None:
+        dt_utc = datetime(2027, 1, 1, 17, 5, 0, tzinfo=timezone.utc)
+        self.assertEqual(collector.shanghai_date_str(dt_utc), "2027-01-02")
+        url = collector._build_query_url('"artificial intelligence"', published_since="2026-10-04")
+        self.assertIn("conditions%5Bpublication_date%5D%5Bgte%5D=2026-10-04", url)
 
 
 if __name__ == "__main__":

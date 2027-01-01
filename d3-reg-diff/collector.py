@@ -9,7 +9,7 @@ import re
 import sys
 import urllib.parse
 import urllib.request
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
@@ -22,8 +22,21 @@ PUBLIC_DIR = BASE_DIR / "public"
 LATEST_FILE = DATA_DIR / "reg_latest.json"
 HISTORY_FILE = DATA_DIR / "reg_history.json"
 DIFFS_FILE = DATA_DIR / "reg_diffs.json"
+SHANGHAI_TZ = timezone(timedelta(hours=8))
 
 SCHEMA_VERSION = "d3-reg-v2"
+DEFAULT_LOOKBACK_DAYS = 90
+
+
+def shanghai_now(now_dt: datetime | None = None) -> datetime:
+    ref = now_dt or datetime.now(timezone.utc)
+    if ref.tzinfo is None:
+        ref = ref.replace(tzinfo=timezone.utc)
+    return ref.astimezone(SHANGHAI_TZ)
+
+
+def shanghai_date_str(now_dt: datetime | None = None) -> str:
+    return shanghai_now(now_dt).strftime("%Y-%m-%d")
 
 QUERIES = [
     '"artificial intelligence"',
@@ -74,7 +87,7 @@ def classify_track(title: str, abstract: str, agencies: list[str]) -> str:
 def days_until(date_str: str | None, today: date | None = None) -> int | None:
     if not date_str:
         return None
-    ref = today or datetime.now(timezone.utc).date()
+    ref = today or shanghai_now().date()
     try:
         target = date.fromisoformat(date_str[:10])
     except ValueError:
@@ -99,8 +112,8 @@ def detect_diffs(prev_history: dict[str, Any], docs: list[dict[str, Any]], date_
     return diffs
 
 
-def _fetch_query(opener: urllib.request.OpenerDirector, term: str) -> list[dict[str, Any]]:
-    params = urllib.parse.urlencode({
+def _build_query_url(term: str, published_since: str | None = None) -> str:
+    query_params: dict[str, Any] = {
         "per_page": 45,
         "order": "newest",
         "conditions[term]": term,
@@ -109,8 +122,15 @@ def _fetch_query(opener: urllib.request.OpenerDirector, term: str) -> list[dict[
             "agencies", "abstract", "comments_close_on", "effective_on",
             "html_url", "cfr_references",
         ],
-    }, doseq=True)
-    url = f"https://www.federalregister.gov/api/v1/documents.json?{params}"
+    }
+    if published_since:
+        query_params["conditions[publication_date][gte]"] = published_since
+    params = urllib.parse.urlencode(query_params, doseq=True)
+    return f"https://www.federalregister.gov/api/v1/documents.json?{params}"
+
+
+def _fetch_query(opener: urllib.request.OpenerDirector, term: str, published_since: str | None = None) -> list[dict[str, Any]]:
+    url = _build_query_url(term, published_since=published_since)
     req = urllib.request.Request(url, headers={"User-Agent": "SentinelLedger-RegDiff/1.0"})
     with opener.open(req, timeout=20) as resp:
         data = json.loads(resp.read().decode("utf-8", errors="replace"))
@@ -216,13 +236,15 @@ def main() -> int:
     PUBLIC_DIR.mkdir(parents=True, exist_ok=True)
     opener = _make_opener()
     now_utc = datetime.now(timezone.utc)
-    today = now_utc.date()
-    date_str = now_utc.strftime("%Y-%m-%d")
+    now_cst = shanghai_now(now_utc)
+    today = now_cst.date()
+    date_str = now_cst.strftime("%Y-%m-%d")
+    published_since = (today - timedelta(days=DEFAULT_LOOKBACK_DAYS)).isoformat()
 
     by_num: dict[str, dict[str, Any]] = {}
     for term in QUERIES:
         try:
-            for raw in _fetch_query(opener, term):
+            for raw in _fetch_query(opener, term, published_since=published_since):
                 num = str(raw.get("document_number") or "")
                 if num and num not in by_num:
                     doc = _normalize_doc(raw, today)
@@ -276,6 +298,7 @@ def main() -> int:
     }
     payload = {
         "generated_at": now_utc.strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "date_cst": date_str,
         "source": "US Federal Register API v1 (Public Domain)",
         "summary": summary,
         "documents": docs,

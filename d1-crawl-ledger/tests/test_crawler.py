@@ -4,7 +4,9 @@ from __future__ import annotations
 
 import sys
 import unittest
+from datetime import datetime, timezone
 from pathlib import Path
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import collector  # noqa: E402
@@ -137,6 +139,34 @@ class TestCrawlLedger(unittest.TestCase):
         }]
         self.assertEqual(collector.diff_snapshots(prev, cur, "2026-12-23"), [])
 
+    def test_empty_or_html_robots_and_shanghai_date(self) -> None:
+        dt_utc = datetime(2027, 1, 1, 17, 5, 0, tzinfo=timezone.utc)
+        self.assertEqual(collector.shanghai_date_str(dt_utc), "2027-01-02")
+        self.assertFalse(collector._is_valid_robots_txt(200, "", {"content-type": "text/plain"}))
+        self.assertFalse(collector._is_valid_robots_txt(200, "<!doctype html><body>wait</body>", {"content-type": "text/html"}))
+        self.assertTrue(collector._is_valid_robots_txt(200, "User-agent: *\nAllow: /\n", {"content-type": "text/plain"}))
+
+        def _fake_fetch(_opener, url: str, **_kw):
+            if url.endswith("/robots.txt"):
+                return 200, "", {"content-type": "text/plain"}
+            return 404, "", {}
+
+        with mock.patch.object(collector, "_fetch_url", side_effect=_fake_fetch):
+            rec = collector.audit_domain("deepmind.google", "ai_labs", collector._make_opener())
+        self.assertEqual(rec["robots_fetch_state"], "invalid_response")
+        prev = {
+            "deepmind.google": {
+                "policy_sha256": "oldhash",
+                "robots_fetch_state": "ok",
+                "bot_policies": {"GPTBot": "allow"},
+                "llms_txt_status": 404, "llms_txt_present": False, "llms_txt_sha256": None,
+                "tdmrep_status": 404, "tdmrep_present": False, "tdmrep_sha256": None,
+                "agent_json_status": 404, "agent_json_present": False, "agent_json_sha256": None,
+                "x_robots_tag": None, "content_signal": None,
+            }
+        }
+        self.assertEqual(collector.diff_snapshots(prev, [rec], "2027-01-02"), [])
+
     def test_403_and_429_never_emit_presence_loss_diff(self) -> None:
         prev = {
             "example.com": {
@@ -159,6 +189,34 @@ class TestCrawlLedger(unittest.TestCase):
             "x_robots_tag": None, "content_signal": None,
         }]
         self.assertEqual(collector.diff_snapshots(prev, cur, "2026-12-23"), [])
+
+    def test_empty_or_html_robots_and_shanghai_date(self) -> None:
+        dt_utc = datetime(2027, 1, 1, 17, 5, 0, tzinfo=timezone.utc)
+        self.assertEqual(collector.shanghai_date_str(dt_utc), "2027-01-02")
+        self.assertFalse(collector._is_valid_robots_txt(200, "", {"content-type": "text/plain"}))
+        self.assertFalse(collector._is_valid_robots_txt(200, "<!doctype html><body>wait</body>", {"content-type": "text/html"}))
+        self.assertTrue(collector._is_valid_robots_txt(200, "User-agent: *\nAllow: /\n", {"content-type": "text/plain"}))
+
+        def _fake_fetch(_opener, url: str, **_kw):
+            if url.endswith("/robots.txt"):
+                return 200, "", {"content-type": "text/plain"}
+            return 404, "", {}
+
+        with mock.patch.object(collector, "_fetch_url", side_effect=_fake_fetch):
+            rec = collector.audit_domain("deepmind.google", "ai_labs", collector._make_opener())
+        self.assertEqual(rec["robots_fetch_state"], "invalid_response")
+        prev = {
+            "deepmind.google": {
+                "policy_sha256": "oldhash",
+                "robots_fetch_state": "ok",
+                "bot_policies": {"GPTBot": "allow"},
+                "llms_txt_status": 404, "llms_txt_present": False, "llms_txt_sha256": None,
+                "tdmrep_status": 404, "tdmrep_present": False, "tdmrep_sha256": None,
+                "agent_json_status": 404, "agent_json_present": False, "agent_json_sha256": None,
+                "x_robots_tag": None, "content_signal": None,
+            }
+        }
+        self.assertEqual(collector.diff_snapshots(prev, [rec], "2027-01-02"), [])
 
 
 if __name__ == "__main__":

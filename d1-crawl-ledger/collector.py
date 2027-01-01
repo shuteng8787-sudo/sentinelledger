@@ -11,7 +11,7 @@ import time
 import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
@@ -24,6 +24,14 @@ PUBLIC_DIR = BASE_DIR / "public"
 LATEST_FILE = DATA_DIR / "crawl_latest.json"
 HISTORY_FILE = DATA_DIR / "snapshots_history.json"
 DIFFS_FILE = DATA_DIR / "crawl_diffs.json"
+SHANGHAI_TZ = timezone(timedelta(hours=8))
+
+
+def shanghai_date_str(now_dt: datetime | None = None) -> str:
+    ref = now_dt or datetime.now(timezone.utc)
+    if ref.tzinfo is None:
+        ref = ref.replace(tzinfo=timezone.utc)
+    return ref.astimezone(SHANGHAI_TZ).strftime("%Y-%m-%d")
 
 AI_BOTS = [
     "GPTBot",
@@ -304,17 +312,31 @@ def _parse_tdmrep(text: str) -> tuple[bool, bool]:
     return True, False
 
 
+def _is_valid_robots_txt(status: int | None, body: str, headers: dict[str, str]) -> bool:
+    if status != 200:
+        return False
+    ctype = (headers or {}).get("content-type", "").lower()
+    if "text/html" in ctype:
+        return False
+    stripped = (body or "").lstrip().lower()
+    if stripped.startswith("<!doctype html") or "<html" in stripped[:300]:
+        return False
+    return bool((body or "").strip())
+
+
 def audit_domain(domain: str, category: str, opener: urllib.request.OpenerDirector) -> dict[str, Any]:
-    r_status, r_body, r_hdr = _fetch_url(opener, f"https://{domain}/robots.txt")
+    r_status, r_body, r_hdr = _fetch_url(opener, f"https://{domain}/robots.txt", retries=2)
     t_status, t_body, _ = _fetch_url(opener, f"https://{domain}/.well-known/tdmrep.json")
     l_status, l_body, l_hdr = _fetch_url(opener, f"https://{domain}/llms.txt")
     a_status, a_body, _ = _fetch_url(opener, f"https://{domain}/.well-known/agent.json")
 
-    robots_ok = r_status == 200 and "<html" not in r_body[:200].lower()
+    robots_ok = _is_valid_robots_txt(r_status, r_body, r_hdr)
     if r_status is None:
         robots_fetch_state = "unreachable"
     elif robots_ok:
         robots_fetch_state = "ok"
+    elif r_status == 200:
+        robots_fetch_state = "invalid_response"
     else:
         robots_fetch_state = "http_error"
     bot_policies = parse_robots_txt(r_body) if robots_ok else {b: "unspecified" for b in AI_BOTS}
@@ -430,7 +452,7 @@ def main() -> int:
     PUBLIC_DIR.mkdir(parents=True, exist_ok=True)
     opener = _make_opener()
     now_utc = datetime.now(timezone.utc)
-    date_str = now_utc.strftime("%Y-%m-%d")
+    date_str = shanghai_date_str(now_utc)
 
     records: list[dict[str, Any]] = []
     with ThreadPoolExecutor(max_workers=10) as ex:
@@ -498,6 +520,7 @@ def main() -> int:
     }
     payload = {
         "generated_at": now_utc.strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "date_cst": date_str,
         "source_note": "Direct public web endpoints on a self-curated seed list (no non-commercial ranking lists redistributed).",
         "summary": summary,
         "domains": records,

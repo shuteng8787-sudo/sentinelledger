@@ -1,5 +1,6 @@
 {
-  "generated_at": "2026-12-31T17:06:39Z",
+  "generated_at": "2027-01-01T17:04:47Z",
+  "date_cst": "2027-01-02",
   "source_note": "Direct public web endpoints on a self-curated seed list (no non-commercial ranking lists redistributed).",
   "summary": {
     "domains_scanned": 45,
@@ -8,7 +9,7 @@
     "llms_txt_count": 18,
     "tdmrep_count": 1,
     "agent_json_count": 1,
-    "diffs_today": 2
+    "diffs_today": 1
   },
   "domains": [
     {
@@ -83,15 +84,15 @@
       "llms_txt": {
         "status": 200,
         "present": true,
-        "bytes": 75820,
-        "sha256": "1123b5b720e97710"
+        "bytes": 76059,
+        "sha256": "b9f15438bfbed63f"
       },
       "agent_json": {
         "status": 200,
         "present": false,
         "sha256": null
       },
-      "policy_sha256": "7a573e1e39fc31d5482aa6edaf90cbff399a16b92615eb889ffbcfe7b4d93428"
+      "policy_sha256": "b7db44a40dac3b23382b7f049fdf103099b8b8805298121e355c586acbe28f77"
     },
     {
       "domain": "deepmind.google",
