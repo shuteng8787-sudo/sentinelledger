@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "project": "SentinelLedger",
-  "generated_at": "2027-01-01T22:00:15Z",
+  "generated_at": "2027-01-02T17:07:01Z",
   "license": "MIT",
   "attributions": "CISA KEV (CC0 1.0, no endorsement implied), OSV.dev / GHSA (CC BY 4.0), FIRST EPSS (targeted API lookups with attribution), US Federal Register API v1 (Public Domain).",
   "disclaimer": "Informational open-data telemetry only; not legal, compliance, or security advice.",
@@ -13,7 +13,7 @@
       "llms_txt_count": 18,
       "tdmrep_count": 1,
       "agent_json_count": 1,
-      "diffs_today": 1
+      "diffs_today": 0
     },
     "d2_exploits": {
       "packages_monitored": 30,

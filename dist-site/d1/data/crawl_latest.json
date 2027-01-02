@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T17:04:47Z",
-  "date_cst": "2027-01-02",
+  "generated_at": "2027-01-02T17:05:39Z",
+  "date_cst": "2027-01-03",
   "source_note": "Direct public web endpoints on a self-curated seed list (no non-commercial ranking lists redistributed).",
   "summary": {
     "domains_scanned": 45,
@@ -9,7 +9,7 @@
     "llms_txt_count": 18,
     "tdmrep_count": 1,
     "agent_json_count": 1,
-    "diffs_today": 1
+    "diffs_today": 0
   },
   "domains": [
     {

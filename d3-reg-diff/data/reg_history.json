@@ -1,6 +1,6 @@
 {
   "2026-26009": {
-    "last_seen": "2027-01-02",
+    "last_seen": "2027-01-03",
     "sig": "Additions and Revisions to the Entity List|Rule|None|2026-12-18",
     "schema_version": "d3-reg-v2"
   },
@@ -15,7 +15,7 @@
     "schema_version": "d3-reg-v2"
   },
   "2026-25733": {
-    "last_seen": "2027-01-02",
+    "last_seen": "2027-01-03",
     "sig": "Forensic Practices in Deepfake Detection|Notice|2027-02-16|None",
     "schema_version": "d3-reg-v2"
   },
@@ -30,7 +30,7 @@
     "schema_version": "d3-reg-v2"
   },
   "2026-25447": {
-    "last_seen": "2027-01-02",
+    "last_seen": "2027-01-03",
     "sig": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies|Rule|2027-02-16|2026-12-15",
     "schema_version": "d3-reg-v2"
   },
@@ -55,7 +55,7 @@
     "schema_version": "d3-reg-v2"
   },
   "2026-25027": {
-    "last_seen": "2027-01-02",
+    "last_seen": "2027-01-03",
     "sig": "Revisions to Syria's Country Group Status Under the Export Administration Regulations|Rule|None|2026-12-08",
     "schema_version": "d3-reg-v2"
   },
@@ -75,7 +75,7 @@
     "schema_version": "d3-reg-v2"
   },
   "2026-24702": {
-    "last_seen": "2027-01-02",
+    "last_seen": "2027-01-03",
     "sig": "Self-Regulatory Organizations: Long-Term Stock Exchange, Inc.; Notice of Filing of Proposed Rule Change To Adopt a Voluntary Listing Segment With Standards Applicable To Operating Companies That Build or Rely Upon Artificial Intelligence Systems|Notice|None|None",
     "schema_version": "d3-reg-v2"
   },
@@ -130,12 +130,12 @@
     "schema_version": "d3-reg-v2"
   },
   "2026-23539": {
-    "last_seen": "2027-01-02",
+    "last_seen": "2027-01-03",
     "sig": "Policies on the Use of Generative Super Intelligence in Agency Adjudication; Request for Comments|Notice|2026-01-19|None",
     "schema_version": "d3-reg-v2"
   },
   "2026-23529": {
-    "last_seen": "2027-01-02",
+    "last_seen": "2027-01-03",
     "sig": "Addressing Remote Access to Advanced Semiconductors|Rule|2027-01-19|2026-11-19",
     "schema_version": "d3-reg-v2"
   },
@@ -195,7 +195,7 @@
     "schema_version": "d3-reg-v2"
   },
   "2026-22593": {
-    "last_seen": "2027-01-02",
+    "last_seen": "2027-01-03",
     "sig": "Medical Devices; Hematology and Pathology Devices; Classification of the Digital Cervical Cytology Slide Imaging System With Artificial Intelligence Algorithm|Rule|None|2026-11-05",
     "schema_version": "d3-reg-v2"
   },
