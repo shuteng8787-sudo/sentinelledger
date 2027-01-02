@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "project": "SentinelLedger",
-  "generated_at": "2027-01-02T17:07:01Z",
+  "generated_at": "2027-01-02T17:18:33Z",
   "license": "MIT",
   "attributions": "CISA KEV (CC0 1.0, no endorsement implied), OSV.dev / GHSA (CC BY 4.0), FIRST EPSS (targeted API lookups with attribution), US Federal Register API v1 (Public Domain).",
   "disclaimer": "Informational open-data telemetry only; not legal, compliance, or security advice.",

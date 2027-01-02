@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T17:05:39Z",
+  "generated_at": "2027-01-02T17:17:07Z",
   "date_cst": "2027-01-03",
   "source_note": "Direct public web endpoints on a self-curated seed list (no non-commercial ranking lists redistributed).",
   "summary": {
@@ -732,19 +732,19 @@
       "x_robots_tag": null,
       "content_signal": null,
       "tdmrep": {
-        "status": 404,
+        "status": 403,
         "valid_json": false,
         "present": false,
         "sha256": null
       },
       "llms_txt": {
-        "status": 404,
+        "status": 403,
         "present": false,
         "bytes": 0,
         "sha256": null
       },
       "agent_json": {
-        "status": 404,
+        "status": 403,
         "present": false,
         "sha256": null
       },

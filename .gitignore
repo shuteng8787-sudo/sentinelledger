@@ -9,3 +9,5 @@ node_modules/
 *.log
 .DS_Store
 Thumbs.db
+dist-site/packages/
+dist-site/top-10-ai-stack-risks/

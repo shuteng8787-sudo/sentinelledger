@@ -24,6 +24,9 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
+      - name: Build cloud-only longtail search pages (<=60 URLs)
+        run: python3 ops/build_longtail.py --dist-dir dist-site
+
       - name: Upload dist-site artifact
         uses: actions/upload-pages-artifact@v3
         with:
